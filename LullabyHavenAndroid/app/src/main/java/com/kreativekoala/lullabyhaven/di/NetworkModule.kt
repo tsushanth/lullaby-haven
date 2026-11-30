@@ -1,7 +1,11 @@
 package com.kreativekoala.lullabyhaven.di
 
 import com.kreativekoala.lullabyhaven.BuildConfig
+import android.content.Context
 import com.kreativekoala.lullabyhaven.data.DeviceIdProvider
+import com.kreativekoala.lullabyhaven.data.NarrationQuota
+import com.kreativekoala.lullabyhaven.data.PrefsQuotaStore
+import dagger.hilt.android.qualifiers.ApplicationContext
 import com.kreativekoala.lullabyhaven.data.api.VoiceApi
 import dagger.Module
 import dagger.Provides
@@ -32,6 +36,7 @@ object NetworkModule {
         Interceptor { chain ->
             val request = chain.request().newBuilder()
                 .addHeader("X-Device-ID", deviceIdProvider.deviceId)
+                .addHeader("X-App-Id", "lullaby-haven")
                 .build()
             chain.proceed(request)
         }
@@ -64,6 +69,11 @@ object NetworkModule {
             .addConverterFactory(GsonConverterFactory.create())
             .build()
     }
+
+    @Provides
+    @Singleton
+    fun provideNarrationQuota(@ApplicationContext context: Context): NarrationQuota =
+        NarrationQuota(PrefsQuotaStore(context), enforce = BuildConfig.NARRATION_QUOTA_ENFORCE)
 
     @Provides
     @Singleton

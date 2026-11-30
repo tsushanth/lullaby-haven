@@ -43,6 +43,8 @@ android {
         // TTS job endpoints (this is the SAME backend that powers Audexa/ReadAloud voice
         // cloning + Kokoro TTS on the shared Hetzner box) -- do not point this at a new backend.
         buildConfigField("String", "API_BASE_URL", "\"https://listenai-backend.fly.dev\"")
+        // Local daily narration limit (data/NarrationQuota.kt): false = count and log only, true = refuse. The gateway's own refusals are always honoured.
+        buildConfigField("boolean", "NARRATION_QUOTA_ENFORCE", "false")
     }
 
     buildTypes {

@@ -1,6 +1,10 @@
 package com.kreativekoala.lullabyhaven.data.repository
 
 import android.content.Context
+import android.util.Log
+import com.kreativekoala.lullabyhaven.data.NarrationBackoffException
+import com.kreativekoala.lullabyhaven.data.NarrationLimitException
+import com.kreativekoala.lullabyhaven.data.NarrationQuota
 import com.kreativekoala.lullabyhaven.data.api.VoiceApi
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
@@ -21,6 +25,7 @@ import javax.inject.Singleton
 @Singleton
 class StoryNarrationRepository @Inject constructor(
     private val api: VoiceApi,
+    private val quota: NarrationQuota,
     @ApplicationContext private val context: Context
 ) {
     /** Default Kokoro voice: "Bella" (af_bella) -- calm & soothing, a good bedtime-story fit. */
@@ -36,8 +41,17 @@ class StoryNarrationRepository @Inject constructor(
                 return@runCatching cacheFile
             }
 
+            // Only a real synthesis counts: the file above is the cache. The gateway enforces its own per-install quota.
+            when (val decision = quota.tryAcquire()) {
+                is NarrationQuota.Decision.BackedOff -> throw NarrationBackoffException(decision.untilMs)
+                is NarrationQuota.Decision.DailyLimit -> throw NarrationLimitException(decision.resetAtMs)
+                is NarrationQuota.Decision.Allowed ->
+                    if (decision.overLimit) Log.w(TAG, "narration daily limit (${quota.dailyLimit}) exceeded; not enforced yet")
+            }
+
             val response = api.synthesizeStoryAudio(
-                mapOf(
+                requestKey = "$storyId:$defaultVoiceId",
+                request = mapOf(
                     "text" to text,
                     "voice_id" to defaultVoiceId,
                     "provider" to "selfhosted"
@@ -45,6 +59,9 @@ class StoryNarrationRepository @Inject constructor(
             )
 
             if (!response.isSuccessful) {
+                if (response.code() == 429 || response.code() == 503) {
+                    quota.recordServerRefusal(response.headers()["Retry-After"]?.trim()?.toLongOrNull())
+                }
                 val errorBody = response.errorBody()?.string().orEmpty()
                 error("TTS request failed: HTTP ${response.code()} $errorBody")
             }
@@ -57,5 +74,9 @@ class StoryNarrationRepository @Inject constructor(
 
             cacheFile
         }
+    }
+
+    private companion object {
+        const val TAG = "StoryNarration"
     }
 }
