@@ -8,6 +8,7 @@ import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.DELETE
 import retrofit2.http.GET
+import retrofit2.http.Header
 import retrofit2.http.Path
 import retrofit2.http.POST
 import retrofit2.http.Query
@@ -57,5 +58,9 @@ interface VoiceApi {
      * middleware), so this works out of the box for an app with no user accounts yet.
      */
     @POST("api/tts")
-    suspend fun synthesizeStoryAudio(@Body request: Map<String, @JvmSuppressWildcards Any>): Response<ResponseBody>
+    suspend fun synthesizeStoryAudio(
+        /** Lets the gateway count a repeat of the same story for this install once (docs/tts-quota-contract.md). */
+        @Header("X-Request-Key") requestKey: String,
+        @Body request: Map<String, @JvmSuppressWildcards Any>
+    ): Response<ResponseBody>
 }
