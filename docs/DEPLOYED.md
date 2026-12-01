@@ -1,6 +1,15 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
-## Merged to main, NOT released 2026-11-30 22:50 UTC (PR #8, main c89f034)
+## 1.2.1 (5), 2026-12-01, production staged rollout at 10%
+- Built from origin/main a73786f56b6b1bedee514fce690d061f68cd5c8f (tag play/1.2.1-5), clean checkout, `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified (minify and resource shrinking off).
+- AAB sha256 06b32d05db72aab587e08af152cd2c7693014f35739eb75094a170076b7ce1d0, signed with the upload key (jarsigner verified; certificate SHA-256 ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7 equals the keystore alias).
+- Unit tests: 21 pass, 0 fail, 0 skipped. Merged manifest permissions: INTERNET, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, POST_NOTIFICATIONS, WAKE_LOCK (no READ_MEDIA_*); AndroidManifest.xml, dependencies and version catalog are unchanged since tag play/1.2.0-4.
+- Content: everything merged in #8 that 1.2.0 did not have: `X-App-Id: lullaby-haven` and `X-Request-Key` on narration requests, per-install narration count (`NARRATION_QUOTA_ENFORCE` false: counts and logs only), back-off on gateway 429 or 503 using Retry-After. Release notes (en-US only, the repo keeps only en-US changelogs): "Stability and reliability improvements."
+- Track after commit (read back via the Play API): production 1.2.1 [5] inProgress userFraction 0.1; 1.2.0 [4] completed. Other tracks unchanged (internal, alpha, beta: versionCode 1).
+- The server quota (ListenAI backend `appQuota`, flag `COST_GUARD_MODE_TTS_LULLABY`, default report) only sees this app's traffic from users who have updated to 1.2.1; 1.2.0 sends no `X-App-Id`.
+- Rollback: halt the 10% rollout in Play Console (or API status `halted`); 1.2.0 (4) stays completed for everyone else.
+
+## Merged 2026-11-30 22:50 UTC (PR #8, main c89f034); released in 1.2.1 (5), see above
 - Per-install narration limit (`NarrationQuota`, `BuildConfig.NARRATION_QUOTA_ENFORCE` false: counts and logs only), `X-App-Id` and `X-Request-Key` headers, back-off on gateway 429 or 503 using Retry-After, and `docs/tts-quota-contract.md` (what the ReadAloud gateway is expected to enforce) with `docs/tts-text-allowlist.txt`.
 - Android only; no gateway or server change here, no Play upload. It reaches users only in the next release (after 1.2.0 (4)). Unit tests 21 pass.
 - Until the gateway change ships (separate, in ReadAloudAI), the quota that matters does not exist; the app version only measures and honours refusals.
