@@ -1,5 +1,10 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-02 Android 1.2.1 (5): raised from 10% to 100% on Google Play production
+- Raised on the owner's go on 2026-12-02 ("just test on my phone and go 100 on all"; the 48 h floors waived by the owner). Play read back after the commit: production 1.2.1 (5) completed, 1.2.0 (4) replaced. AAB sha256 `06b32d05db72aab587e08af152cd2c7693014f35739eb75094a170076b7ce1d0` (the same file was installed on the phone).
+- Basis: Pixel 9 Pro, that AAB installed in place with bundletool (debug-key sideload over 1.0.0): cold start, Tonight and Stories tabs, background and foreground: 0 FATAL or ANR. No Play error cluster on the new versionCode (release-approvals evidence, 2026-12-02); Play crash and ANR rates are withheld at our volume, so no rate comparison was possible. The app does not report to the failure reporter. Exposure is very thin (about 23 device-days in 28 days).
+
+
 ## 1.2.1 (5), 2026-12-01, production staged rollout at 10%
 - Built from origin/main a73786f56b6b1bedee514fce690d061f68cd5c8f (tag play/1.2.1-5), clean checkout, `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified (minify and resource shrinking off).
 - AAB sha256 06b32d05db72aab587e08af152cd2c7693014f35739eb75094a170076b7ce1d0, signed with the upload key (jarsigner verified; certificate SHA-256 ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7 equals the keystore alias).
