@@ -1,8 +1,16 @@
 @file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class, androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 package com.kreativekoala.lullabyhaven.ui.night
 
+import android.app.Activity
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import com.kreativekoala.lullabyhaven.R
+import com.kreativekoala.ratingkit.RatingKit
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.delay
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -42,6 +50,7 @@ fun TonightScreen(
 ) {
     val mix by viewModel.mix.collectAsState()
     val timer by viewModel.timerState.collectAsState()
+    AskForReviewAfterASession()
 
     Column(
         modifier = Modifier
@@ -125,6 +134,22 @@ fun TonightScreen(
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+        }
+    }
+}
+
+/**
+ * If a story or sleep timer finished in the last 48 hours, tell RatingKit once Tonight has been in front for a moment.
+ * It runs on each visit or return to the app; the ask gate in the Application keeps it to quiet daytime.
+ */
+@Composable
+private fun AskForReviewAfterASession() {
+    val activity = LocalContext.current as? Activity
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(lifecycle) {
+        lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            delay(1_500)
+            RatingKit.askIfPending(activity)
         }
     }
 }

@@ -13,6 +13,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
 import com.kreativekoala.lullabyhaven.ui.navigation.LullabyHavenNavGraph
 import com.kreativekoala.lullabyhaven.ui.theme.LullabyHavenTheme
+import com.kreativekoala.ratingkit.RatingKit
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -31,6 +32,8 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        // Records the first-open date only; it never asks. Not repeated on a recreate.
+        if (savedInstanceState == null) RatingKit.trackAppOpen(this)
         requestNotificationPermission()
         setContent {
             LullabyHavenTheme {

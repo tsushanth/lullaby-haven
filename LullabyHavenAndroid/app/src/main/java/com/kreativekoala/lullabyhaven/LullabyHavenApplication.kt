@@ -1,7 +1,37 @@
 package com.kreativekoala.lullabyhaven
 
 import android.app.Application
+import android.util.Log
+import com.kreativekoala.lullabyhaven.audio.SleepTimer
+import com.kreativekoala.lullabyhaven.audio.SoundMixer
+import com.kreativekoala.lullabyhaven.player.PlayerManager
+import com.kreativekoala.lullabyhaven.rating.ReviewTiming
+import com.kreativekoala.ratingkit.RatingKit
+import dagger.Lazy
 import dagger.hilt.android.HiltAndroidApp
+import java.util.Calendar
+import javax.inject.Inject
 
 @HiltAndroidApp
-class LullabyHavenApplication : Application()
+class LullabyHavenApplication : Application() {
+    // Lazy: the player is only built once something needs it.
+    @Inject lateinit var player: Lazy<PlayerManager>
+    @Inject lateinit var mixer: Lazy<SoundMixer>
+    @Inject lateinit var sleepTimer: Lazy<SleepTimer>
+
+    override fun onCreate() {
+        super.onCreate()
+        // The app has no analytics service: review events go to the device log only (adb logcat -s RatingEvents).
+        RatingKit.setEventListener { Log.i("RatingEvents", "${it.analyticsName} ${it.analyticsParams}") }
+        RatingKit.init(this, appId = "lullabyhaven")
+        // Checked when an ask is due and again just before the card opens. "No" defers it; nothing is used up.
+        RatingKit.setAskGate {
+            ReviewTiming.mayAsk(
+                hourOfDay = Calendar.getInstance().get(Calendar.HOUR_OF_DAY),
+                storyPlaying = player.get().state.value.isPlaying,
+                soundsPlaying = mixer.get().state.value.isPlaying,
+                timerRunning = sleepTimer.get().state.value.active
+            )
+        }
+    }
+}

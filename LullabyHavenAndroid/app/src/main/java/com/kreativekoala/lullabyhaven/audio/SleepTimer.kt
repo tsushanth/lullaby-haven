@@ -1,7 +1,10 @@
 package com.kreativekoala.lullabyhaven.audio
 
+import android.content.Context
 import android.os.SystemClock
 import com.kreativekoala.lullabyhaven.player.PlayerManager
+import com.kreativekoala.ratingkit.RatingKit
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -47,6 +50,7 @@ data class SleepTimerState(
  */
 @Singleton
 class SleepTimer @Inject constructor(
+    @ApplicationContext private val context: Context,
     private val mixer: SoundMixer,
     private val player: PlayerManager
 ) {
@@ -72,6 +76,8 @@ class SleepTimer @Inject constructor(
                 if (remaining <= 0L) break
                 delay(250)
             }
+            // The timer faded something out as asked: a completed session. (A story that already ended was counted there.)
+            if (mixer.state.value.isPlaying || player.state.value.isPlaying) RatingKit.recordSuccess(context)
             mixer.stop()
             player.pause()
             mixer.setMasterGain(1f)

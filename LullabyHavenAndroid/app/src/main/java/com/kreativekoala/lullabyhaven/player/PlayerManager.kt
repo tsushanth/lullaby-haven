@@ -13,6 +13,7 @@ import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.google.common.util.concurrent.MoreExecutors
+import com.kreativekoala.ratingkit.RatingKit
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -74,6 +75,11 @@ class PlayerManager @Inject constructor(
                 _state.value = _state.value.copy(isPlaying = isPlaying)
                 handler.removeCallbacks(ticker)
                 if (isPlaying) handler.post(ticker)
+            }
+
+            override fun onPlaybackStateChanged(playbackState: Int) {
+                // A story heard to the end. Usually the screen is off, so only remember it; Tonight asks later.
+                if (playbackState == Player.STATE_ENDED) RatingKit.recordSuccess(context)
             }
 
             override fun onEvents(p: Player, events: Player.Events) {
