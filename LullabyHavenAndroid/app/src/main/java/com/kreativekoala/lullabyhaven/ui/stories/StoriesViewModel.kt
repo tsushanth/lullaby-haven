@@ -9,6 +9,7 @@ import com.kreativekoala.lullabyhaven.data.repository.StoryRepository
 import com.kreativekoala.lullabyhaven.domain.model.BedtimeStory
 import com.kreativekoala.lullabyhaven.player.PlaybackState
 import com.kreativekoala.lullabyhaven.player.PlayerManager
+import com.kreativekoala.ratingkit.RatingKit
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -88,6 +89,7 @@ class StoryPlayerViewModel @Inject constructor(
                     playerManager.play(storyId, file.toURI().toString(), story.title)
                 }
                 .onFailure { e ->
+                    RatingKit.reportError()
                     _narrationState.value = NarrationUiState(
                         NarrationStatus.FAILED,
                         e.message ?: "Narration is unavailable right now"
