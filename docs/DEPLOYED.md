@@ -1,5 +1,15 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-03 Android 1.2.2 (6): production staged rollout at 20%
+- Uploaded and staged on 2026-12-03 (10:49 PT). Built from origin/main 04b1bde744d63d7535b5f9ecbf1dedffefa40c86 (#13; tag play/1.2.2-6), `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified, jarsigner verified with the upload key (same certificate as 1.2.1).
+- AAB sha256 e70927eb3187c1e19be083bc16c0c60a59d8bc4d6d319d90742f3606dfc730f9. Merged permissions: INTERNET, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, POST_NOTIFICATIONS, WAKE_LOCK (no READ_MEDIA_*).
+- Content: the in-app review ask (RatingKit was linked but never initialised). Shared RatingKit (master c7509a0), default thresholds (2 successes, 2 days since first open, 3 asks, 60/120 days). Success = a story heard to the end or a sleep timer fading out something playing; asked on Tonight, only 07:00-18:59 with nothing playing or timed. Review events go to the device log (`adb logcat -s RatingEvents`); the app has no analytics service.
+- Unit tests: 24 tests, 0 failures.
+- Emulator (Android 14, no Play Store, debug build): story end gave rating_moment (twice), a 15-minute sleep timer gave a third; with the first-open date aged 3 days, Tonight at 03:32 gave rating_blocked ask_gate, and at 10:33 rating_eligible then rating_request_failed (no Play Store on the image). 0 FATAL.
+- Pixel 9 Pro: this AAB, re-signed with the debug key by bundletool, installed in place over 1.2.1 (5) (data kept): cold start, Stories, a story played to its end gave rating_moment, Tonight gave rating_blocked too_early (first day). 0 FATAL or ANR. The review card itself was not seen anywhere.
+- No release notes were sent with this version. Track after commit (read back via the Play API): production 1.2.2 [6] inProgress userFraction 0.2; 1.2.1 [5] completed. Other tracks unchanged.
+- Rollback: halt the 20% rollout in Play Console (or API status `halted`); 1.2.1 (5) stays completed for everyone else.
+
 ## 2026-12-02 Android 1.2.1 (5): raised from 10% to 100% on Google Play production
 - Raised on the owner's go on 2026-12-02 ("just test on my phone and go 100 on all"; the 48 h floors waived by the owner). Play read back after the commit: production 1.2.1 (5) completed, 1.2.0 (4) replaced. AAB sha256 `06b32d05db72aab587e08af152cd2c7693014f35739eb75094a170076b7ce1d0` (the same file was installed on the phone).
 - Basis: Pixel 9 Pro, that AAB installed in place with bundletool (debug-key sideload over 1.0.0): cold start, Tonight and Stories tabs, background and foreground: 0 FATAL or ANR. No Play error cluster on the new versionCode (release-approvals evidence, 2026-12-02); Play crash and ANR rates are withheld at our volume, so no rate comparison was possible. The app does not report to the failure reporter. Exposure is very thin (about 23 device-days in 28 days).
