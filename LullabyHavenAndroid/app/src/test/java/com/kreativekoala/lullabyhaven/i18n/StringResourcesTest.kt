@@ -54,7 +54,7 @@ class StringResourcesTest {
         val l = doc.getElementsByTagName("locale")
         val listed = (0 until l.length).map { (l.item(it) as Element).getAttribute("android:name").substringBefore("-").lowercase() }.toSet()
         val shipped = localeDirs.map { it.name.removePrefix("values-").substringBefore("-r") }
-            .map { if (it == "in") "id" else it }.toSet() + "en"
+            .map { when (it) { "in" -> "id"; "iw" -> "he"; else -> it } }.toSet() + "en"
         assertEquals(shipped, listed)
     }
 }
