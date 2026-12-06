@@ -1,5 +1,15 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-06 Android 1.2.3 (7): Google Play internal testing (completed), queued behind 1.2.2 (6) on production
+- Uploaded 2026-12-06 (about 11:10 PT) to the INTERNAL track only, completed. Production was not touched: 1.2.2 (6) stays inProgress at 20%, 1.2.1 (5) completed. Internal was 1.0.0 (1) completed; it now holds 1.2.3 (7). Alpha and beta unchanged (versionCode 1). The release engine is expected to stage 1.2.3 (7) on production at 20% once 1.2.2 (6) is completed (queue entry in the release-approvals repository).
+- Built from origin/main 9f0e590b1ba1e723accb6abadd1d780003864daf (#15, squash; tag play/1.2.3-7), clean detached checkout, `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified. The built tree equals origin/main for the shipped paths (later commits touch docs only).
+- AAB sha256 af248b8caa4c654158a4c3bd1d171840de6491b1c28accf0a1699e16857ed265, signed with the upload key (jarsigner verified; certificate SHA-256 ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7, same as 1.2.1). Manifest 1.2.3 (7). Merged permissions: INTERNET, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, POST_NOTIFICATIONS, WAKE_LOCK, plus the androidx dynamic-receiver permission (no READ_MEDIA_*).
+- Content: 47 more app languages (strings and the per-app language list), all machine translated and without native-speaker review. English source strings, stories and narration are unchanged (stories and narration stay English). Fixed the locale-config test so the legacy Hebrew folder values-iw counts as he.
+- Release note (en-US, sent with the upload): "More languages: the app now also supports 47 more languages." No store listing text was changed.
+- Unit tests: 24 tests, 0 failures (`:app:testDebugUnitTest`, on the branch and again on the merged commit). The resource compile and bundle build passed.
+- NOT verified: any device run of this build (no emulator or phone check), and the quality of the new translations.
+- Rollback: this is internal only. Production users are unaffected; a fix ships as a higher versionCode. If it reaches production later, halt the rollout in Play Console (or API status `halted`); 1.2.2 (6) or 1.2.1 (5) stays completed for everyone else.
+
 ## 2026-12-03 Android 1.2.2 (6): production staged rollout at 20%
 - Uploaded and staged on 2026-12-03 (10:49 PT). Built from origin/main 04b1bde744d63d7535b5f9ecbf1dedffefa40c86 (#13; tag play/1.2.2-6), `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified, jarsigner verified with the upload key (same certificate as 1.2.1).
 - AAB sha256 e70927eb3187c1e19be083bc16c0c60a59d8bc4d6d319d90742f3606dfc730f9. Merged permissions: INTERNET, ACCESS_NETWORK_STATE, FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, POST_NOTIFICATIONS, WAKE_LOCK (no READ_MEDIA_*).
