@@ -1,5 +1,14 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-07 Android 1.2.4 (9): Google Play internal testing (inProgress), queued behind 1.2.3 (8)
+- Uploaded 2026-12-07 (about 14:20 PT) to the INTERNAL track only, as an inProgress release at 99% so that 1.2.3 (8) stays completed there. Production was not touched: 1.2.2 (6) inProgress at 50%, 1.2.1 (5) completed. Alpha and beta unchanged (versionCode 1). The release engine stages 1.2.4 (9) after 1.2.3 (8) (queue entry in the release-approvals repository).
+- Built from origin/main 2593108ef587f07cee4fc9f55713f423a1ca2691 (#30, squash; tag play/1.2.4-9), clean detached worktree, `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified.
+- AAB sha256 453e9eea3fe41ef763568ae9d6b91962ec1749590db1fb79b1ab57eb46457eba, signed with the upload key (jarsigner verified; same certificate as 1.2.3). No manifest, permission, dependency or network change since 1.2.3 (8).
+- Content: the sleep timer countdown shows in the sound playback notification (#28); the last sound mix is remembered across restarts and comes back paused (#29). Release note (en-US, sent with the upload): "The sleep timer now shows in the sound notification, and your last mix comes back when you reopen the app."
+- Unit tests: 29 tests, 0 failures (`:app:testDebugUnitTest` on main before the version bump).
+- Not in this build: #27 (audio render freeze fix), open and held.
+- NOT verified: any device run of this build.
+
 ## 2026-12-06 Android 1.2.3 (8): Google Play internal testing (completed), queued behind 1.2.2 (6) on production; replaces 1.2.3 (7)
 - Uploaded 2026-12-06 (about 11:35 PT) to the INTERNAL track only, completed, replacing 1.2.3 (7) there. Production was not touched: 1.2.2 (6) stays inProgress at 20%, 1.2.1 (5) completed. Alpha and beta unchanged (versionCode 1). Play read back after the commit: internal 1.2.3 (8) completed; production unchanged. The release engine is expected to stage 1.2.3 (8) on production at 20% once 1.2.2 (6) is completed (queue entry in the release-approvals repository; the entry for 1.2.3 (7) was replaced). 1.2.3 (7) was never on production.
 - Why (8): 1.2.3 (7) was built before the fix that keeps every language in the bundle (`bundle { language { enableSplit = false } }`, `31b765d`). With language splits on, Play delivers only the phone's languages, so a language picked in the app could show English. 8 carries that fix.
