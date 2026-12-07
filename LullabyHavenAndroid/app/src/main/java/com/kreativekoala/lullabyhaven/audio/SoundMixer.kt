@@ -56,7 +56,12 @@ class SoundMixer @Inject constructor(
     private var focusRequest: AudioFocusRequest? = null
     private var duck = 1f
 
-    private val _state = MutableStateFlow(MixerState())
+    private val mixStore: MixStore = PrefsMixStore(context)
+
+    // Restore last night's layers paused: nothing plays (and no foreground service starts) until Play.
+    private val _state = MutableStateFlow(
+        MixerState(levels = runCatching { mixStore.load() }.getOrDefault(emptyMap()), paused = true)
+    )
     val state: StateFlow<MixerState> = _state.asStateFlow()
 
     private val focusListener = AudioManager.OnAudioFocusChangeListener { change ->
@@ -71,6 +76,7 @@ class SoundMixer @Inject constructor(
     @Synchronized
     fun setLevel(kind: SoundKind, level: Float) {
         _state.value = _state.value.withLevel(kind, level)
+        runCatching { mixStore.save(_state.value.levels) }
         if (level <= 0f) {
             tracks.remove(kind)?.let { runCatching { it.stop() }; it.release() }
             if (_state.value.activeKinds.isEmpty()) stop()
