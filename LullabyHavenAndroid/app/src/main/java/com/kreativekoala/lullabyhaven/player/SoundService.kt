@@ -15,7 +15,10 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import com.kreativekoala.lullabyhaven.MainActivity
 import com.kreativekoala.lullabyhaven.R
+import com.kreativekoala.lullabyhaven.audio.SleepTimer
+import com.kreativekoala.lullabyhaven.audio.SleepTimerMath
 import com.kreativekoala.lullabyhaven.audio.SoundMixer
+import com.kreativekoala.lullabyhaven.ui.night.formatCountdown
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -23,6 +26,8 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
@@ -31,6 +36,7 @@ import javax.inject.Inject
 class SoundService : Service() {
 
     @Inject lateinit var mixer: SoundMixer
+    @Inject lateinit var timer: SleepTimer
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var watcher: Job? = null
@@ -64,11 +70,23 @@ class SoundService : Service() {
                     }
                 }
             }
+            // Show the sleep timer on the lock screen; rounded to whole minutes so it reposts at most once a minute.
+            scope.launch {
+                timer.state.map { SleepTimerMath.notificationRemainingMs(it) }
+                    .distinctUntilChanged()
+                    .collect { remaining ->
+                        // Never repost after playback stopped, or the notification would outlive the service.
+                        if (mixer.state.value.isPlaying) {
+                            getSystemService(NotificationManager::class.java)
+                                .notify(NOTIF_ID, buildNotification(remaining))
+                        }
+                    }
+            }
         }
         return START_NOT_STICKY
     }
 
-    private fun buildNotification(): Notification {
+    private fun buildNotification(timerRemainingMs: Long? = null): Notification {
         val open = PendingIntent.getActivity(
             this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
@@ -80,10 +98,14 @@ class SoundService : Service() {
         return NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_moon)
             .setContentTitle(getString(R.string.app_name))
-            .setContentText(getString(R.string.notif_playing))
+            .setContentText(
+                if (timerRemainingMs != null) getString(R.string.timer_remaining, formatCountdown(timerRemainingMs))
+                else getString(R.string.notif_playing)
+            )
             .setContentIntent(open)
             .setOngoing(true)
             .setSilent(true)
+            .setOnlyAlertOnce(true)
             .setCategory(NotificationCompat.CATEGORY_TRANSPORT)
             .addAction(0, getString(R.string.notif_stop), stop)
             .build()

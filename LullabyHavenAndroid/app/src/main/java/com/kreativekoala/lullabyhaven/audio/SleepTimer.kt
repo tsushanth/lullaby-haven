@@ -34,6 +34,16 @@ object SleepTimerMath {
         val x = remainingMs.toFloat() / fadeMs.toFloat()
         return x * x
     }
+
+    /**
+     * Remaining time for the playback notification, rounded up to whole minutes so the
+     * notification changes at most once a minute. Null when the timer is off.
+     */
+    fun notificationRemainingMs(state: SleepTimerState): Long? {
+        if (!state.active) return null
+        val minutes = (state.remainingMs.coerceAtLeast(0L) + 59_999L) / 60_000L
+        return minutes * 60_000L
+    }
 }
 
 data class SleepTimerState(
