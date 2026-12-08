@@ -30,6 +30,16 @@ class AudioLogicTest {
         assertEquals(0.25f, SleepTimerMath.gain(30_000L, 60_000L), 1e-6f)
     }
 
+    @Test fun notificationRemainingRoundsUpToWholeMinutes() {
+        assertEquals(null, SleepTimerMath.notificationRemainingMs(SleepTimerState()))
+        val total = 30 * 60_000L
+        assertEquals(total, SleepTimerMath.notificationRemainingMs(SleepTimerState(true, total, total)))
+        assertEquals(total, SleepTimerMath.notificationRemainingMs(SleepTimerState(true, total, total - 250L)))
+        assertEquals(29 * 60_000L, SleepTimerMath.notificationRemainingMs(SleepTimerState(true, total, 29 * 60_000L)))
+        assertEquals(60_000L, SleepTimerMath.notificationRemainingMs(SleepTimerState(true, total, 1L)))
+        assertEquals(0L, SleepTimerMath.notificationRemainingMs(SleepTimerState(true, total, 0L)))
+    }
+
     @Test fun mixerLevelsClampAndZeroRemovesLayer() {
         var s = MixerState()
         s = s.withLevel(SoundKind.RAIN, 1.7f)
