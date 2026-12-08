@@ -17,6 +17,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import java.util.concurrent.ConcurrentHashMap
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -52,7 +53,7 @@ class SoundMixer @Inject constructor(
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
     private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
     private val tracks = mutableMapOf<SoundKind, AudioTrack>()
-    private val buffers = mutableMapOf<SoundKind, ShortArray>()
+    private val buffers = ConcurrentHashMap<SoundKind, ShortArray>()
     private var focusRequest: AudioFocusRequest? = null
     private var duck = 1f
 
@@ -83,7 +84,7 @@ class SoundMixer @Inject constructor(
             return
         }
         if (_state.value.paused) start()
-        scope.launch { ensureTrack(kind) }
+        scope.launch { prepareTrack(kind) }
         applyVolumes()
     }
 
@@ -93,7 +94,7 @@ class SoundMixer @Inject constructor(
         if (!requestFocus()) return
         _state.value = _state.value.copy(paused = false)
         ContextCompat.startForegroundService(context, Intent(context, SoundService::class.java))
-        scope.launch { _state.value.activeKinds.forEach { ensureTrack(it) } }
+        scope.launch { _state.value.activeKinds.forEach { prepareTrack(it) } }
         playTracks()
     }
 
@@ -112,10 +113,24 @@ class SoundMixer @Inject constructor(
         applyVolumes()
     }
 
+    /**
+     * Renders the PCM loop for [kind] WITHOUT holding the mixer lock, then attaches the track.
+     *
+     * Invariant: SoundSynth.render must never run inside a @Synchronized method. Rendering can take
+     * seconds (up to 24 s of audio), and setLevel/setMasterGain are called on the main thread, so
+     * holding the lock while rendering would freeze the UI. Two concurrent renders of the same kind
+     * are possible but harmless: the first result stored wins.
+     */
+    private fun prepareTrack(kind: SoundKind) {
+        if (kind !in _state.value.activeKinds) return
+        val pcm = buffers[kind] ?: SoundSynth.render(kind).let { buffers.putIfAbsent(kind, it) ?: it }
+        ensureTrack(kind, pcm)
+    }
+
     @Synchronized
-    private fun ensureTrack(kind: SoundKind) {
-        if (tracks.containsKey(kind)) return
-        val pcm = buffers.getOrPut(kind) { SoundSynth.render(kind) }
+    private fun ensureTrack(kind: SoundKind, pcm: ShortArray) {
+        // Re-check under the lock: the layer may have been turned off while it was rendering.
+        if (tracks.containsKey(kind) || kind !in _state.value.activeKinds) return
         val bytes = pcm.size * 2
         val track = AudioTrack.Builder()
             .setAudioAttributes(
