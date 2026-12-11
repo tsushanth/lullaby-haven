@@ -1,5 +1,8 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## Android 1.2.3 (8) 2026-12-11: production inProgress 20% (staged by the release-approvals engine; 1.2.2 stays completed)
+- Source: origin/main `1cf3bb3`, tag `play/1.2.3-8`. AAB sha256 `f4ea47824a45cf837e7bdc443273d9de93b1f9aa2e6c5d2ae9cda2498edcbacd`. [ra-staged play/1.2.3-8]
+- Every step of the rollout (time at each fraction, gate results, who changed it) is in the release-approvals ledger on the Mac mini; the earlier entry for this versionCode below records the internal upload and its checks.
 ## 2026-12-07 Android 1.2.4 (9): Google Play internal testing (inProgress), queued behind 1.2.3 (8)
 - Uploaded 2026-12-07 (about 14:20 PT) to the INTERNAL track only, as an inProgress release at 99% so that 1.2.3 (8) stays completed there. Production was not touched: 1.2.2 (6) inProgress at 50%, 1.2.1 (5) completed. Alpha and beta unchanged (versionCode 1). The release engine stages 1.2.4 (9) after 1.2.3 (8) (queue entry in the release-approvals repository).
 - Built from origin/main 2593108ef587f07cee4fc9f55713f423a1ca2691 (#30, squash; tag play/1.2.4-9), clean detached worktree, `LullabyHavenAndroid/`, `:app:testDebugUnitTest :app:bundleRelease`, unminified.
