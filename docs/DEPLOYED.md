@@ -1,5 +1,15 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## Android 1.2.5 (10) 2026-12-16: production completed 100% and internal completed, uploaded by hand through the Play edit API on the owner's instruction of 2026-12-17
+- Owner: "just go 100 we will fix forward any issues we see". Read back from Play right after the two commits: production 1.2.5 (10) `completed`, the only production release; internal 1.2.5 (10) `completed`, the only internal release. Writing the internal track replaced everything that was on it: the empty draft release named "2026-12-06", 1.2.4 (9) inProgress 0.99 and 1.2.3 (8) completed are gone from internal.
+- Ships #27 (merge `47ca8a2`, claudevin: sound synthesis moved out of the mixer lock, so turning a sound on or moving its level no longer blocks the UI while the sound renders). `git log play/1.2.4-9..origin/main` held only it plus docs records #32, #33, #34, #39, #40; #27 merged before the 1.2.4 (9) docs records but after the `play/1.2.4-9` build. Release note (en-US, translated to all 28 listing languages): "Turning a sound on or adjusting its volume no longer makes the app pause or freeze while the sound is being prepared."
+- Source: clean worktree of origin/main `6804e0a` plus the version bump (9 -> 10, 1.2.4 -> 1.2.5), built in `LullabyHavenAndroid/` with `:app:testDebugUnitTest :app:bundleRelease`; signing from ~/.gradle/gradle.properties; gitignored local.properties copied from the main checkout. Sibling modules by absolute path: PaywallKit-Android `7cc9b87`, RatingKit-Android `c7509a0`.
+- Tests: `:app:testDebugUnitTest` 29 tests, 0 failures, 0 errors, 0 skipped (the first compile and test run of #27, whose agent could not run Bash).
+- AAB sha256 `5c73685f76f12991d274fb75e148c9659b8f4402c78bdef1f12da7e5327d2ad5`, equal to the sha256 Play returned. Upload-key signature (certificate SHA-256 ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7), manifest 1.2.5 (10).
+- claudevin: `agentctl deploy-notes tsushanth/lullaby-haven` listed no PRs, so `agentctl deployed` was not run.
+- Not verified: the app on a device (in particular, toggling sounds quickly and switching a layer off while it renders).
+- Rollback: Play cannot lower a completed rollout; a fix goes out as a new versionCode above 10.
+
 ## Android 1.2.4 (9) 2026-12-16: production completed 100% (raised by the release-approvals engine on its normal 48 h ladder)
 - Source: origin/main `2593108`, tag `play/1.2.4-9`. AAB sha256 `453e9eea3fe41ef763568ae9d6b91962ec1749590db1fb79b1ab57eb46457eba`. [ra-completed play/1.2.4-9]
 - Every step of the rollout (time at each fraction, gate results, who changed it) is in the release-approvals ledger on the Mac mini; the earlier entry for this versionCode below records the internal upload and its checks.
