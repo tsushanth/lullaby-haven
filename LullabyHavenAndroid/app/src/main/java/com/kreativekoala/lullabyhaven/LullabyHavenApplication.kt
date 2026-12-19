@@ -24,6 +24,8 @@ class LullabyHavenApplication : Application() {
         // The app has no analytics service: review events go to the device log only (adb logcat -s RatingEvents).
         RatingKit.setEventListener { Log.i("RatingEvents", "${it.analyticsName} ${it.analyticsParams}") }
         RatingKit.init(this, appId = "lullabyhaven")
+        // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
+        com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_stat_moon))
         // Checked when an ask is due and again just before the card opens. "No" defers it; nothing is used up.
         RatingKit.setAskGate {
             ReviewTiming.mayAsk(
