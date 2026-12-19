@@ -149,6 +149,7 @@ dependencies {
 
     // RatingKit (Play In-App Review wrapper, matches iOS review-prompt behavior)
     implementation(project(":ratingkit"))
+    implementation(project(":whatsnew"))
 
     // Testing
     testImplementation("junit:junit:4.13.2")

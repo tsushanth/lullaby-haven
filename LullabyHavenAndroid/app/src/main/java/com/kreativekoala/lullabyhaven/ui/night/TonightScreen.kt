@@ -51,6 +51,16 @@ fun TonightScreen(
     val mix by viewModel.mix.collectAsState()
     val timer by viewModel.timerState.collectAsState()
     AskForReviewAfterASession()
+    // "Update available / What's new" card: only while nothing plays (no sounds, story or sleep timer).
+    val whatsNewActivity = LocalContext.current as? Activity
+    val idle = !mix.isPlaying && !timer.active
+    LaunchedEffect(idle) {
+        if (!idle || whatsNewActivity == null) return@LaunchedEffect
+        delay(1_500)
+        val storyPlaying = (whatsNewActivity.application as? com.kreativekoala.lullabyhaven.LullabyHavenApplication)
+            ?.player?.get()?.state?.value?.isPlaying == true
+        if (!storyPlaying) com.kreativekoala.whatsnew.WhatsNew.maybeShow(whatsNewActivity)
+    }
 
     Column(
         modifier = Modifier
