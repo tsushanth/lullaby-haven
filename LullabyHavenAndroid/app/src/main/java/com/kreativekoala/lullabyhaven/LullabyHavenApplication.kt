@@ -27,7 +27,7 @@ class LullabyHavenApplication : Application() {
         // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
         com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_stat_moon))
         // Checked when an ask is due and again just before the card opens. "No" defers it; nothing is used up.
-        RatingKit.setAskGate {
+        val quietDaytime = {
             ReviewTiming.mayAsk(
                 hourOfDay = Calendar.getInstance().get(Calendar.HOUR_OF_DAY),
                 storyPlaying = player.get().state.value.isPlaying,
@@ -35,5 +35,8 @@ class LullabyHavenApplication : Application() {
                 timerRunning = sleepTimer.get().state.value.active
             )
         }
+        RatingKit.setAskGate(quietDaytime)
+        // "Enjoying Lullaby Haven?" Yes/No (RatingKit-Android :enjoy): same quiet-daytime rule. Never gates the review card.
+        EnjoyPrompt.init(this, quietDaytime)
     }
 }

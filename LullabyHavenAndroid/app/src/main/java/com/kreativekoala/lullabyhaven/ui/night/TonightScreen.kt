@@ -160,6 +160,8 @@ private fun AskForReviewAfterASession() {
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             delay(1_500)
             RatingKit.askIfPending(activity)
+            // Then "Enjoying Lullaby Haven?" (same quiet-daytime gate; stays away if the review flow was requested).
+            com.kreativekoala.lullabyhaven.EnjoyPrompt.maybeShow(activity, com.kreativekoala.lullabyhaven.EnjoyPrompt.PLACEMENT_TONIGHT)
         }
     }
 }

@@ -79,7 +79,10 @@ class PlayerManager @Inject constructor(
 
             override fun onPlaybackStateChanged(playbackState: Int) {
                 // A story heard to the end. Usually the screen is off, so only remember it; Tonight asks later.
-                if (playbackState == Player.STATE_ENDED) RatingKit.recordSuccess(context)
+                if (playbackState == Player.STATE_ENDED) {
+                    RatingKit.recordSuccess(context)
+                    com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context)
+                }
             }
 
             override fun onEvents(p: Player, events: Player.Events) {
