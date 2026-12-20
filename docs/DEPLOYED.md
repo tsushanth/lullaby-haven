@@ -1,5 +1,12 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-19 Android 1.2.6 (11) submitted to Play production
+
+- Full rollout requested with ERROR_IF_IN_REVIEW. The production track returned completed for build 11. Google review and storefront availability are separate.
+- In-app feedback question from #44, commit `aceee8da40`, tag `play/1.2.6-11`.
+- Bundle SHA-256 `3d55e9212055eccde466e8bbb71712c13e1f20d474476e2b0e809827f0a49573`.
+- Signed release launched in emulator. Isolated feedback stayed quiet at night on S22 and opened Gmail by day in emulator. No email sent.
+
 ## Android 1.2.5 (10) 2026-12-16: production completed 100% and internal completed, uploaded by hand through the Play edit API on the owner's instruction of 2026-12-17
 - Owner: "just go 100 we will fix forward any issues we see". Read back from Play right after the two commits: production 1.2.5 (10) `completed`, the only production release; internal 1.2.5 (10) `completed`, the only internal release. Writing the internal track replaced everything that was on it: the empty draft release named "2026-12-06", 1.2.4 (9) inProgress 0.99 and 1.2.3 (8) completed are gone from internal.
 - Ships #27 (merge `47ca8a2`, claudevin: sound synthesis moved out of the mixer lock, so turning a sound on or moving its level no longer blocks the UI while the sound renders). `git log play/1.2.4-9..origin/main` held only it plus docs records #32, #33, #34, #39, #40; #27 merged before the 1.2.4 (9) docs records but after the `play/1.2.4-9` build. Release note (en-US, translated to all 28 listing languages): "Turning a sound on or adjusting its volume no longer makes the app pause or freeze while the sound is being prepared."
