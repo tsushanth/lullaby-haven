@@ -14,7 +14,6 @@ import com.kreativekoala.usersignal.FieldMode
 import com.kreativekoala.usersignal.FormConfig
 import com.kreativekoala.usersignal.FormFamily
 import com.kreativekoala.usersignal.HostState
-import com.kreativekoala.usersignal.Localized
 import com.kreativekoala.usersignal.Option
 import com.kreativekoala.usersignal.Origin
 import com.kreativekoala.usersignal.PromptContext
@@ -63,9 +62,10 @@ object ExitFeedback {
 
     private val NOTE_MODE = FieldMode.OFF
 
+    /** English here; every other language the app ships comes from [ExitFeedbackText]. */
     private fun chips(id: String, prompt: String, options: List<Pair<String, String>>) = Question(
-        id = id, type = QuestionType.CHIPS, prompt = Localized.en(prompt),
-        options = options.map { (oid, label) -> Option(oid, Localized.en(label)) },
+        id = id, type = QuestionType.CHIPS, prompt = ExitFeedbackText.localized("q_$id", prompt),
+        options = options.map { (oid, label) -> Option(oid, ExitFeedbackText.localized(oid, label)) },
     )
 
     val NOT_WORKING_REASONS: List<Pair<String, String>> = listOf(
@@ -98,6 +98,11 @@ object ExitFeedback {
         ),
         ctxKeys = emptyList(),
         sendSigId = false,
+        locales = listOf("en") + ExitFeedbackText.BY_LOCALE.keys,
+        strings = ExitFeedbackText.chrome(
+            send = "Send", notNow = "Not now", never = "Don't ask again", // i18n-ok: English source, translated in ExitFeedbackText
+            note = "Anything else? (optional, no personal details)", // i18n-ok
+        ),
     )
 
     private val _pending = MutableStateFlow<PromptHandle?>(null)
