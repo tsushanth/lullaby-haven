@@ -38,5 +38,7 @@ class LullabyHavenApplication : Application() {
         RatingKit.setAskGate(quietDaytime)
         // "Enjoying Lullaby Haven?" Yes/No (RatingKit-Android :enjoy): same quiet-daytime rule. Never gates the review card.
         EnjoyPrompt.init(this, quietDaytime)
+        // "What kept you away?" (feedback/ExitFeedback.kt): same quiet-daytime rule, never at bedtime or while anything plays.
+        com.kreativekoala.lullabyhaven.feedback.ExitFeedback.busy = { !quietDaytime() }
     }
 }

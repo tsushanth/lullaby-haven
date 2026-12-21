@@ -34,13 +34,26 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         // Records the first-open date only; it never asks. Not repeated on a recreate.
         if (savedInstanceState == null) RatingKit.trackAppOpen(this)
+        // "What kept you away?" after 14+ days away (asked once, dismissible; daytime with nothing playing only).
+        if (savedInstanceState == null) com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onColdStart(this)
         requestNotificationPermission()
         setContent {
             LullabyHavenTheme {
+                com.kreativekoala.lullabyhaven.feedback.ExitFeedbackHost()
                 Surface(modifier = Modifier.fillMaxSize()) {
                     LullabyHavenNavGraph()
                 }
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onVisible(this, true)
+    }
+
+    override fun onPause() {
+        com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onVisible(this, false)
+        super.onPause()
     }
 }
