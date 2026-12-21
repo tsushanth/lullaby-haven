@@ -1,10 +1,27 @@
-Lullaby Haven is a small library of calm, original bedtime stories, narrated and ready to play. No screens full of ads, no complicated setup — pick a story and press play.
+Lullaby Haven helps kids and grown-ups wind down at night. Pick a calm bedtime story, mix soft sleep sounds, set a timer and let the night take over. No account, no sign-up, no ads.
 
-FEATURES
-- A growing library of original bedtime stories, each with an age range and estimated length so you know what you're picking before you start
-- Real narration for every story, streamed and ready to play in seconds
-- Simple playback controls — play, pause, and a progress bar so you always know where you left off
+BEDTIME STORIES
+- Original bedtime stories, each with an age range and estimated length so you know what you're picking
+- Narrated and ready to play in seconds. Narration is saved on your phone, so a story you have played once plays again offline
+- Stories keep playing with the screen off, with controls on the lock screen
 - Save your favorites so the stories your family loves are easy to find again
-- No account required, no sign-up
 
-Whether it's the same three books every night or you're looking for something new to add to the rotation, Lullaby Haven keeps bedtime simple: pick a story, press play, wind down.
+SLEEP SOUNDS
+- Eight calming sounds: white noise, pink noise, brown noise, rain, ocean, fan, heartbeat and music box
+- Layer as many as you like to make your own mix
+- Sounds are made on your device, so they work without internet
+- Your last mix is remembered, ready for the next night
+
+SLEEP TIMER
+- Choose 15, 30, 45, 60 or 90 minutes
+- Stories and sounds fade out gently when the timer ends
+- See the time left in the notification, without unlocking your phone
+
+SIMPLE AT BEDTIME
+- Three tabs: Tonight, Sounds and Stories
+- Simple playback controls: play, pause and a progress bar so you always know where you left off
+
+Whether it's the same story every night or you want a steady rain and a music box while you drift off, Lullaby Haven keeps bedtime simple: pick a story or a sound, set the timer, wind down.
+
+LANGUAGES
+The app is available in more than 70 languages (most are machine translated).
