@@ -30,8 +30,11 @@ android {
         applicationId = "com.kreativekoala.lullabyhaven"
         minSdk = 26
         targetSdk = 36
-        versionCode = 11
-        versionName = "1.2.6"
+        versionCode = 12
+        versionName = "1.2.7"
+        // Check-in questions (feedback/ExitFeedback.kt): the per-app key for the lifecycle server. Blank = nothing is sent.
+        // Release: ORG_GRADLE_PROJECT_exitFeedbackKey="$(security find-generic-password -s LIFECYCLE_KEY_LULLABYHAVEN -a app-lifecycle -w)"
+        buildConfigField("String", "EXIT_FEEDBACK_KEY", "\"${(project.findProperty("exitFeedbackKey") as String?) ?: ""}\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -93,6 +96,8 @@ android {
 }
 
 dependencies {
+    // UserSignalKit: the check-in questions (feedback/ExitFeedback.kt)
+    implementation(project(":usersignal"))
     // Core Android
     implementation(libs.androidx.core.ktx)
     implementation("androidx.appcompat:appcompat:1.7.0")
@@ -159,4 +164,12 @@ dependencies {
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+}
+
+// A release bundle without the exit-feedback key would ship the questions switched off: refuse to build it.
+val exitFeedbackKeyForRelease = (project.findProperty("exitFeedbackKey") as String?).orEmpty()
+tasks.matching { it.name == "bundleRelease" }.configureEach {
+    doFirst {
+        if (exitFeedbackKeyForRelease.isBlank()) throw GradleException("exitFeedbackKey is not set (Keychain LIFECYCLE_KEY_LULLABYHAVEN, account app-lifecycle)")
+    }
 }
