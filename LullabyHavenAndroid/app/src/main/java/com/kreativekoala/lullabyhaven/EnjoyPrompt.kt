@@ -26,7 +26,7 @@ object EnjoyPrompt {
 
     fun init(app: Application, gate: () -> Boolean) {
         this.gate = gate
-        Enjoy.init(app, Enjoy.Config(appName = app.getString(R.string.app_name), sink = EmailSink("support@kreativekoala.llc")))
+        Enjoy.init(app, Enjoy.Config(appName = app.getString(R.string.app_name), sink = EmailSink("support@kreativekoala.llc"), replyEmail = "support@kreativekoala.llc"))
         // No analytics service in this app: events go to the device log only (adb logcat -s EnjoyEvents).
         Enjoy.setEventListener { name, params -> Log.i("EnjoyEvents", "$name $params") }
     }
