@@ -58,4 +58,5 @@
     <string name="notif_channel_name">צלילי שינה</string>
     <string name="notif_playing">מושמעים צלילי שינה</string>
     <string name="notif_stop">עצירה</string>
+    <string name="feedback_send">שליחת משוב</string>
 </resources>

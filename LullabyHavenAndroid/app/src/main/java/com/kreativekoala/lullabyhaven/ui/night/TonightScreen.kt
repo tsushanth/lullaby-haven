@@ -145,6 +145,17 @@ fun TonightScreen(
                 )
             }
         }
+        Spacer(Modifier.height(24.dp))
+        // "Send feedback": one quick question (feedback/ExitFeedback.kt, exit_settings form).
+        val feedbackContext = LocalContext.current
+        androidx.compose.material3.TextButton(
+            onClick = { com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onSettingsFeedback(feedbackContext) }
+        ) { Text(stringResource(R.string.feedback_send)) }
+        Text(
+            stringResource(R.string.app_version_line, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_NAME, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_CODE),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
     }
 }
 

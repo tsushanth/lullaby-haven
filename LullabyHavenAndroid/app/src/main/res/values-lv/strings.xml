@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Miega skaņas</string>
     <string name="notif_playing">Atskaņo miega skaņas</string>
     <string name="notif_stop">Apturēt</string>
+    <string name="feedback_send">Sūtīt atsauksmi</string>
 </resources>

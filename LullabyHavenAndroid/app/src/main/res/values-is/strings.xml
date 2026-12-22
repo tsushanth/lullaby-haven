@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Svefnhljóð</string>
     <string name="notif_playing">Spila svefnhljóð</string>
     <string name="notif_stop">Stöðva</string>
+    <string name="feedback_send">Senda ábendingu</string>
 </resources>

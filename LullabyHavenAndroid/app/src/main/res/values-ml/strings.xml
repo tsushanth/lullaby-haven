@@ -58,4 +58,5 @@
     <string name="notif_channel_name">ഉറക്ക ശബ്ദങ്ങൾ</string>
     <string name="notif_playing">ഉറക്ക ശബ്ദങ്ങൾ പ്ലേ ചെയ്യുന്നു</string>
     <string name="notif_stop">നിർത്തുക</string>
+    <string name="feedback_send">ഫീഡ്‌ബാക്ക് അയയ്ക്കുക</string>
 </resources>

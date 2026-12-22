@@ -58,4 +58,5 @@
     <string name="notif_channel_name">නින්ද ශබ්ද</string>
     <string name="notif_playing">නින්ද ශබ්ද ධාවනය වෙමින්</string>
     <string name="notif_stop">නවත්වන්න</string>
+    <string name="feedback_send">ප්‍රතිපෝෂණ යවන්න</string>
 </resources>

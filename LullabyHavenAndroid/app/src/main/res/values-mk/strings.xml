@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Звуци за спиење</string>
     <string name="notif_playing">Се пуштаат звуци за спиење</string>
     <string name="notif_stop">Стоп</string>
+    <string name="feedback_send">Испрати повратни информации</string>
 </resources>

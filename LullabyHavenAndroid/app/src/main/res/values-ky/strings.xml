@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Уйку үндөрү</string>
     <string name="notif_playing">Уйку үндөрү ойноп жатат</string>
     <string name="notif_stop">Токтотуу</string>
+    <string name="feedback_send">Пикир жөнөтүү</string>
 </resources>

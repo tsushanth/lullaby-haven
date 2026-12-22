@@ -58,4 +58,5 @@
     <string name="notif_channel_name">အိပ်စက်ရေးအသံများ</string>
     <string name="notif_playing">အိပ်စက်ရေးအသံများ ဖွင့်နေသည်</string>
     <string name="notif_stop">ရပ်ရန်</string>
+    <string name="feedback_send">အကြံပြုချက် ပို့ရန်</string>
 </resources>

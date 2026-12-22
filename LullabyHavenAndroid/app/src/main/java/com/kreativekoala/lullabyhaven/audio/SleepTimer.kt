@@ -88,7 +88,7 @@ class SleepTimer @Inject constructor(
             }
             // The timer faded something out as asked: a completed session. (A story that already ended was counted there.)
             if (mixer.state.value.isPlaying || player.state.value.isPlaying) {
-                RatingKit.recordSuccess(context)
+                com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                 com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context)
             }
             mixer.stop()

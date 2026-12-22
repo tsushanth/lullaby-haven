@@ -58,4 +58,5 @@
     <string name="notif_channel_name">સ્લીપ અવાજો</string>
     <string name="notif_playing">સ્લીપ અવાજો ચાલી રહ્યા છે</string>
     <string name="notif_stop">બંધ કરો</string>
+    <string name="feedback_send">પ્રતિસાદ મોકલો</string>
 </resources>

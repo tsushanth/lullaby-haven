@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Քնի հնչյուններ</string>
     <string name="notif_playing">Նվագարկվում են քնի հնչյուններ</string>
     <string name="notif_stop">Կանգնեցնել</string>
+    <string name="feedback_send">Ուղարկել կարծիք</string>
 </resources>

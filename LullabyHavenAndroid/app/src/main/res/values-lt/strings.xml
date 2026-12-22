@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Miego garsai</string>
     <string name="notif_playing">Leidžiami miego garsai</string>
     <string name="notif_stop">Stabdyti</string>
+    <string name="feedback_send">Siųsti atsiliepimą</string>
 </resources>

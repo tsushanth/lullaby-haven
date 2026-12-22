@@ -58,4 +58,5 @@
     <string name="notif_channel_name">صداهای خواب</string>
     <string name="notif_playing">در حال پخش صداهای خواب</string>
     <string name="notif_stop">توقف</string>
+    <string name="feedback_send">ارسال بازخورد</string>
 </resources>

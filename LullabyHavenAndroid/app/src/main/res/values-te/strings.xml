@@ -58,4 +58,5 @@
     <string name="notif_channel_name">నిద్ర శబ్దాలు</string>
     <string name="notif_playing">నిద్ర శబ్దాలు ప్లే అవుతున్నాయి</string>
     <string name="notif_stop">ఆపండి</string>
+    <string name="feedback_send">అభిప్రాయం పంపండి</string>
 </resources>

@@ -57,4 +57,5 @@
     <string name="notif_channel_name">स्लीप साउंड</string>
     <string name="notif_playing">स्लीप साउंड चल रहे हैं</string>
     <string name="notif_stop">रोकें</string>
+    <string name="feedback_send">फ़ीडबैक भेजें</string>
 </resources>
