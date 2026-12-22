@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Tingujt e gjumit</string>
     <string name="notif_playing">Po luhen tingujt e gjumit</string>
     <string name="notif_stop">Ndalo</string>
+    <string name="feedback_send">Dërgo komente</string>
 </resources>

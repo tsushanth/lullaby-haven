@@ -57,4 +57,5 @@
     <string name="notif_channel_name">أصوات النوم</string>
     <string name="notif_playing">يتم تشغيل أصوات النوم</string>
     <string name="notif_stop">إيقاف</string>
+    <string name="feedback_send">إرسال ملاحظات</string>
 </resources>

@@ -57,4 +57,5 @@
     <string name="notif_channel_name">Uyku sesleri</string>
     <string name="notif_playing">Uyku sesleri çalıyor</string>
     <string name="notif_stop">Durdur</string>
+    <string name="feedback_send">Geri bildirim gönder</string>
 </resources>

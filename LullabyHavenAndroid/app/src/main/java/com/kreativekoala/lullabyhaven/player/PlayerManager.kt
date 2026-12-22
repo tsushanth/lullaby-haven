@@ -78,9 +78,10 @@ class PlayerManager @Inject constructor(
             }
 
             override fun onPlaybackStateChanged(playbackState: Int) {
-                // A story heard to the end. Usually the screen is off, so only remember it; Tonight asks later.
+                // A story heard to the end. Usually the screen is off, so only remember it; Tonight asks later (a night
+                // session is kept until the first daytime open, see NightSuccess).
                 if (playbackState == Player.STATE_ENDED) {
-                    RatingKit.recordSuccess(context)
+                    com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                     com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context)
                 }
             }

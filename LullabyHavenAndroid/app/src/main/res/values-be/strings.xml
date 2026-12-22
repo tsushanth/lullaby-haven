@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Гукі для сну</string>
     <string name="notif_playing">Прайграюцца гукі для сну</string>
     <string name="notif_stop">Спыніць</string>
+    <string name="feedback_send">Адправіць водгук</string>
 </resources>

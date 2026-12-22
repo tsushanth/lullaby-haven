@@ -23,7 +23,8 @@ class LullabyHavenApplication : Application() {
         super.onCreate()
         // The app has no analytics service: review events go to the device log only (adb logcat -s RatingEvents).
         RatingKit.setEventListener { Log.i("RatingEvents", "${it.analyticsName} ${it.analyticsParams}") }
-        RatingKit.init(this, appId = "lullabyhaven")
+        // 2 moments and 1 day since the first open (library default: 2 days).
+        RatingKit.init(this, appId = "lullabyhaven", config = ReviewTiming.CONFIG)
         // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
         com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_stat_moon))
         // Checked when an ask is due and again just before the card opens. "No" defers it; nothing is used up.

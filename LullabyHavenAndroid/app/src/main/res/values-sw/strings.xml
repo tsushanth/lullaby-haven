@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Sauti za kulala</string>
     <string name="notif_playing">Inacheza sauti za kulala</string>
     <string name="notif_stop">Simamisha</string>
+    <string name="feedback_send">Tuma maoni</string>
 </resources>

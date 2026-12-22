@@ -58,4 +58,5 @@
     <string name="notif_channel_name">សំឡេងសម្រាប់គេង</string>
     <string name="notif_playing">កំពុងចាក់សំឡេងសម្រាប់គេង</string>
     <string name="notif_stop">បញ្ឈប់</string>
+    <string name="feedback_send">ផ្ញើមតិកែលម្អ</string>
 </resources>

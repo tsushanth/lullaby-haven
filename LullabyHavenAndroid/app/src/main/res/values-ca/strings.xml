@@ -58,4 +58,5 @@
     <string name="notif_playing">Reproduint sons per dormir</string>
     <string name="notif_stop">Atura</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
+    <string name="feedback_send">Envia comentaris</string>
 </resources>

@@ -58,4 +58,5 @@
     <string name="notif_channel_name">ਨੀਂਦ ਦੀਆਂ ਆਵਾਜ਼ਾਂ</string>
     <string name="notif_playing">ਨੀਂਦ ਦੀਆਂ ਆਵਾਜ਼ਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</string>
     <string name="notif_stop">ਬੰਦ ਕਰੋ</string>
+    <string name="feedback_send">ਫੀਡਬੈਕ ਭੇਜੋ</string>
 </resources>

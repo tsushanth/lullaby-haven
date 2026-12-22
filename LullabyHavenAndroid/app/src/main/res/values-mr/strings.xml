@@ -58,4 +58,5 @@
     <string name="notif_channel_name">झोपेचे आवाज</string>
     <string name="notif_playing">झोपेचे आवाज वाजत आहेत</string>
     <string name="notif_stop">थांबवा</string>
+    <string name="feedback_send">अभिप्राय पाठवा</string>
 </resources>

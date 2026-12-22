@@ -57,4 +57,5 @@
     <string name="notif_channel_name">Sunete pentru somn</string>
     <string name="notif_playing">Se redau sunete pentru somn</string>
     <string name="notif_stop">Oprește</string>
+    <string name="feedback_send">Trimite feedback</string>
 </resources>

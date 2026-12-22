@@ -58,4 +58,5 @@
     <string name="notif_channel_name">Uyqu tovushlari</string>
     <string name="notif_playing">Uyqu tovushlari ijro etilmoqda</string>
     <string name="notif_stop">To\'xtatish</string>
+    <string name="feedback_send">Fikr yuborish</string>
 </resources>

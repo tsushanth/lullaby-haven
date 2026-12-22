@@ -57,4 +57,5 @@
     <string name="notif_channel_name">Звуки для сна</string>
     <string name="notif_playing">Воспроизводятся звуки для сна</string>
     <string name="notif_stop">Стоп</string>
+    <string name="feedback_send">Отправить отзыв</string>
 </resources>
