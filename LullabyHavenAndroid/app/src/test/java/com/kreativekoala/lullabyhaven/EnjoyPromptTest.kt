@@ -23,4 +23,16 @@ class EnjoyPromptTest {
             assertTrue(p, Regex("[a-z0-9_]{1,40}").matches(p))
         }
     }
+
+    /** Every finished session that feeds the review card is also an Enjoy success, including the daytime replay of night ones. */
+    @Test fun everySuccessHookAlsoRecordsEnjoy() {
+        for (name in listOf("player/PlayerManager.kt", "audio/SleepTimer.kt")) {
+            val t = File(src, name).readText()
+            val i = t.indexOf("NightSuccess.record(context)")
+            assertTrue(name, i > 0)
+            assertTrue(name, t.indexOf("EnjoyPrompt.recordSuccess(context)", i) in i..(i + 200))
+        }
+        val main = File(src, "MainActivity.kt").readText()
+        assertTrue(main.contains("if (com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this) > 0) EnjoyPrompt.recordSuccess(this)"))
+    }
 }

@@ -7,13 +7,16 @@ import com.kreativekoala.enjoy.EmailSink
 import com.kreativekoala.enjoy.Enjoy
 
 /**
- * App glue for "Enjoying Lullaby Haven?" (RatingKit-Android `:enjoy`). The module owns eligibility (3 finished sessions on 3
- * different days, or 5 in total; once per install; never after an answer or two dismissals) and keeps apart from the Play
- * review ask and the WhatsNew card (one prompt per session).
+ * App glue for "Enjoying Lullaby Haven?" (RatingKit-Android `:enjoy`). The module owns eligibility: any finished session counts,
+ * from the first one; at most once per app session and only in an app session with a success; after Yes 14 days, after No
+ * 3 days, after a dismissal the next session. Never in a session where the Play review card was asked or the WhatsNew card
+ * showed.
  *
- * Successes are the moments RatingKit remembers (a story heard to the end, a sleep timer that faded the sound out). The
- * question is offered only on Tonight, right after RatingKit.askIfPending, and only when the review card itself would be
- * allowed: daytime, with nothing playing and no timer running ([gate], the same ReviewTiming check). Never at night.
+ * Successes: a story heard to the end (PlayerManager) and a sleep timer that faded the sound out (SleepTimer), next to
+ * NightSuccess.record; and, because those usually happen at night with the screen off, the first daytime open that hands kept
+ * night sessions to RatingKit (MainActivity.onResume, NightSuccess.replayIfDaytime). The question is offered only on Tonight,
+ * right after RatingKit.askIfPending, and only when the review card itself would be allowed: daytime, with nothing playing and
+ * no timer running ([gate], the same ReviewTiming check). Never at night.
  *
  * Sink: EmailSink. Play Data safety declares only device IDs for this app, so nothing is sent by the app; a "No" with text
  * opens the person's mail app addressed to support, and they decide whether to send it.
