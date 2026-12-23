@@ -3,7 +3,6 @@ package com.kreativekoala.lullabyhaven
 import android.app.Activity
 import android.app.Application
 import android.content.Context
-import android.util.Log
 import com.kreativekoala.enjoy.EmailSink
 import com.kreativekoala.enjoy.Enjoy
 
@@ -27,8 +26,8 @@ object EnjoyPrompt {
     fun init(app: Application, gate: () -> Boolean) {
         this.gate = gate
         Enjoy.init(app, Enjoy.Config(appName = app.getString(R.string.app_name), sink = EmailSink("support@kreativekoala.llc"), replyEmail = "support@kreativekoala.llc"))
-        // No analytics service in this app: events go to the device log only (adb logcat -s EnjoyEvents).
-        Enjoy.setEventListener { name, params -> Log.i("EnjoyEvents", "$name $params") }
+        // The one Enjoy event listener is set in feedback.RatingCounters.init (device log "EnjoyEvents" + id-free counters).
+        // Enjoy keeps only the last listener, so none is set here.
     }
 
     fun recordSuccess(context: Context) = Enjoy.recordSuccess(context)
