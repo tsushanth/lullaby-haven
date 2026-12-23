@@ -49,8 +49,9 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        // The first daytime open after a night session: hand that session to RatingKit so Tonight can ask (quiet daytime only).
-        com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this)
+        // The first daytime open after a night session: hand that session to RatingKit so Tonight can ask (quiet daytime only),
+        // and to "Enjoying Lullaby Haven?", which only offers itself in an app session with a finished session.
+        if (com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this) > 0) EnjoyPrompt.recordSuccess(this)
         com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onVisible(this, true)
     }
 
