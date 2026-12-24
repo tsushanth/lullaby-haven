@@ -33,7 +33,7 @@ object EnjoyPrompt {
         // Enjoy keeps only the last listener, so none is set here.
     }
 
-    fun recordSuccess(context: Context) = Enjoy.recordSuccess(context)
+    fun recordSuccess(context: Context, action: String? = null) = Enjoy.recordSuccess(context, action)
 
     fun maybeShow(activity: Activity?, placement: String) {
         if (activity == null || !runCatching { gate() }.getOrDefault(false)) return
