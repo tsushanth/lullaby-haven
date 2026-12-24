@@ -6,10 +6,10 @@ package com.kreativekoala.lullabyhaven.rating
  */
 object ReviewTiming {
     /**
-     * The first finished story or sleep timer (owner, 2026-12-23: ask at the first success), at least 1 day since the first open, then
+     * The first finished story or sleep timer (owner, 2026-12-23: ask at the first success), on the first day too (minDays 0), then
      * the library's gaps and 3 lifetime asks. A night session is asked about at the first quiet daytime visit (NightSuccess).
      */
-    val CONFIG = com.kreativekoala.ratingkit.RatingPolicy.Config(minMoments = 1, minDaysSinceFirstOpen = 1)
+    val CONFIG = com.kreativekoala.ratingkit.RatingPolicy.Config(minMoments = 1, minDaysSinceFirstOpen = 0)
 
     /** Local hours, 07:00 to 18:59. */
     val DAYTIME_HOURS = 7..18
