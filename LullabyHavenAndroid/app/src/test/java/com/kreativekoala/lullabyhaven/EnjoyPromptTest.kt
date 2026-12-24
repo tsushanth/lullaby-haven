@@ -30,9 +30,9 @@ class EnjoyPromptTest {
             val t = File(src, name).readText()
             val i = t.indexOf("NightSuccess.record(context)")
             assertTrue(name, i > 0)
-            assertTrue(name, t.indexOf("EnjoyPrompt.recordSuccess(context)", i) in i..(i + 200))
+            assertTrue(name, t.indexOf("EnjoyPrompt.recordSuccess(context, \"", i) in i..(i + 200))
         }
         val main = File(src, "MainActivity.kt").readText()
-        assertTrue(main.contains("if (com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this) > 0) EnjoyPrompt.recordSuccess(this)"))
+        assertTrue(main.contains("if (com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this) > 0) EnjoyPrompt.recordSuccess(this, \"night_session\")"))
     }
 }

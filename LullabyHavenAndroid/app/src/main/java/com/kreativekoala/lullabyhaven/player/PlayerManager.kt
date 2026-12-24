@@ -82,7 +82,7 @@ class PlayerManager @Inject constructor(
                 // session is kept until the first daytime open, see NightSuccess).
                 if (playbackState == Player.STATE_ENDED) {
                     com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
-                    com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context)
+                    com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "story_finished")
                 }
             }
 
