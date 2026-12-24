@@ -30,8 +30,8 @@ class NightSuccessTest {
         assertEquals(0, NightSuccess.toReplay(night + day, 0L, 3, 10))
     }
 
-    @Test fun reviewScheduleIsTheFirstMomentAfterOneDay() {
+    @Test fun reviewScheduleIsTheFirstMomentFromDayZero() {
         assertEquals(1, ReviewTiming.CONFIG.minMoments)
-        assertEquals(1, ReviewTiming.CONFIG.minDaysSinceFirstOpen)
+        assertEquals(0, ReviewTiming.CONFIG.minDaysSinceFirstOpen)
     }
 }
