@@ -35,4 +35,11 @@ class EnjoyPromptTest {
         val main = File(src, "MainActivity.kt").readText()
         assertTrue(main.contains("if (com.kreativekoala.lullabyhaven.rating.NightSuccess.replayIfDaytime(this) > 0) EnjoyPrompt.recordSuccess(this, \"night_session\")"))
     }
+
+    /** Kids app: the No step is reasons-only, so no text box is shown and no typed text is ever sent. */
+    @Test fun noStepIsReasonsOnly() {
+        val cfg = EnjoyPrompt.config("Lullaby Haven")
+        assertFalse(cfg.allowText)
+        assertTrue(File(src, "EnjoyPrompt.kt").readText().contains("Enjoy.init(app, config("))
+    }
 }

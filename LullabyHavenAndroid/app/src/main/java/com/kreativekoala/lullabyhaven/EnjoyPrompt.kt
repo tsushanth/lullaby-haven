@@ -18,8 +18,9 @@ import com.kreativekoala.enjoy.Enjoy
  * right after RatingKit.askIfPending, and only when the review card itself would be allowed: daytime, with nothing playing and
  * no timer running ([gate], the same ReviewTiming check). Never at night.
  *
- * Sink: EmailSink. Play Data safety declares only device IDs for this app, so nothing is sent by the app; a "No" with text
- * opens the person's mail app addressed to support, and they decide whether to send it.
+ * Sink: EmailSink. Play Data safety declares only device IDs for this app, so nothing is sent by the app. After "No" the card
+ * shows reasons and Send only (allowText = false, no text box); Send opens the person's mail app addressed to support with
+ * the picked reasons, and they decide whether to send it.
  */
 object EnjoyPrompt {
     const val PLACEMENT_TONIGHT = "tonight"
@@ -28,10 +29,18 @@ object EnjoyPrompt {
 
     fun init(app: Application, gate: () -> Boolean) {
         this.gate = gate
-        Enjoy.init(app, Enjoy.Config(appName = app.getString(R.string.app_name), sink = EmailSink("support@kreativekoala.llc"), replyEmail = "support@kreativekoala.llc"))
+        Enjoy.init(app, config(app.getString(R.string.app_name)))
         // The one Enjoy event listener is set in feedback.RatingCounters.init (device log "EnjoyEvents" + id-free counters).
         // Enjoy keeps only the last listener, so none is set here.
     }
+
+    /** allowText = false: a kids app, so the No step shows reasons and Send only, never a text box (owner-approved 2026-12-24). */
+    internal fun config(appName: String) = Enjoy.Config(
+        appName = appName,
+        sink = EmailSink("support@kreativekoala.llc"),
+        replyEmail = "support@kreativekoala.llc",
+        allowText = false,
+    )
 
     fun recordSuccess(context: Context, action: String? = null) = Enjoy.recordSuccess(context, action)
 
