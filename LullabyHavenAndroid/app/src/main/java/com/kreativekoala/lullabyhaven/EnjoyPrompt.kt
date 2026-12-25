@@ -3,7 +3,7 @@ package com.kreativekoala.lullabyhaven
 import android.app.Activity
 import android.app.Application
 import android.content.Context
-import com.kreativekoala.enjoy.EmailSink
+import com.kreativekoala.enjoy.HttpSink
 import com.kreativekoala.enjoy.Enjoy
 
 /**
@@ -18,9 +18,11 @@ import com.kreativekoala.enjoy.Enjoy
  * right after RatingKit.askIfPending, and only when the review card itself would be allowed: daytime, with nothing playing and
  * no timer running ([gate], the same ReviewTiming check). Never at night.
  *
- * Sink: EmailSink. Play Data safety declares only device IDs for this app, so nothing is sent by the app. After "No" the card
- * shows reasons and Send only (allowText = false, no text box); Send opens the person's mail app addressed to support with
- * the picked reasons, and they decide whether to send it.
+ * Sink: HttpSink from 1.2.15 (coverage gap 2026-12-25; Play Data safety declares app interactions and optional user-generated
+ * content, privacy page updated). After "No" the card shows reasons and Send only (allowText = false, no text box, kids app):
+ * Send posts the answer and the tapped reason ids (never text) to kreativekoala.llc/api/feedback with the app version, locale,
+ * placement, last finished action and device facts (no install, account or advertising ID). "Email us for a reply" stays
+ * (replyEmail). Up to 1.2.14: EmailSink (Send opened the mail app).
  */
 object EnjoyPrompt {
     const val PLACEMENT_TONIGHT = "tonight"
@@ -37,7 +39,7 @@ object EnjoyPrompt {
     /** allowText = false: a kids app, so the No step shows reasons and Send only, never a text box (owner-approved 2026-12-24). */
     internal fun config(appName: String) = Enjoy.Config(
         appName = appName,
-        sink = EmailSink("support@kreativekoala.llc"),
+        sink = HttpSink(),
         replyEmail = "support@kreativekoala.llc",
         allowText = false,
     )

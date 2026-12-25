@@ -42,4 +42,11 @@ class EnjoyPromptTest {
         assertFalse(cfg.allowText)
         assertTrue(File(src, "EnjoyPrompt.kt").readText().contains("Enjoy.init(app, config("))
     }
+
+    /** Answers and tapped reasons reach our server (HttpSink, like the other apps); the email option for a reply stays. */
+    @Test fun answersGoToTheServerAndReplyEmailStays() {
+        val cfg = EnjoyPrompt.config("Lullaby Haven")
+        assertTrue(cfg.sink is com.kreativekoala.enjoy.HttpSink)
+        assertEquals("support@kreativekoala.llc", cfg.replyEmail)
+    }
 }
