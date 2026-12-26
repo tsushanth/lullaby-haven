@@ -37,6 +37,7 @@ object NightSuccess {
 
     /** A story ended or the sleep timer faded out. Safe from any thread. */
     fun record(context: Context) {
+        com.kreativekoala.lullabyhaven.feedback.Activation.coreDone()
         if (isDaytime(hourNow())) {
             RatingKit.recordSuccess(context)
             return
