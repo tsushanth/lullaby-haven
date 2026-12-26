@@ -19,8 +19,9 @@ import java.util.concurrent.TimeUnit
 /**
  * Which features are used? Id-free feature counters (owner Yes 2026-12-26, feature events). Each use adds 1 to a local count
  * per feature name; the counts are sent in batches as `fe_<name>` counters (family pulse, event shown) to the same endpoint and
- * key as [Activation] and [RatingCounters] (Supabase app_lifecycle.prompt_counters, app [ExitFeedback.APP_ID]). The server keeps
- * only (day, counter name, count): no install id, no version, no content, no free text. Names are fixed codes from this app.
+ * key as [Activation] and [RatingCounters] (Supabase app_lifecycle.prompt_counters, app [ExitFeedback.APP_ID]). The body holds
+ * the counter name, the count and the WireExtras device facts (for robot filtering): no install id, no content, no free text.
+ * Names are fixed codes from this app.
  *
  * Debug builds send nothing; robots and non-Play installs are tagged ".robot" on the trigger (RobotDevice). Counts that cannot be
  * sent (offline) stay on the phone and go with the next batch, so nothing is lost. At most 50 per counter per request.
