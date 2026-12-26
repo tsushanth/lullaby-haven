@@ -46,10 +46,21 @@ private val TABS = listOf(
  * not registered -- billing is skipped for the initial launch.
  */
 @Composable
-fun LullabyHavenNavGraph(navController: NavHostController = rememberNavController()) {
+fun LullabyHavenNavGraph(
+    navController: NavHostController = rememberNavController(),
+    pendingStoryId: String? = null,
+    onPendingStoryOpened: () -> Unit = {},
+) {
     val backStack by navController.currentBackStackEntryAsState()
     val current = backStack?.destination?.route
     val showBar = current in TABS.map { it.route }
+    // A tap on the bedtime notice for a story: open its player (which starts playing) once the graph is ready.
+    androidx.compose.runtime.LaunchedEffect(pendingStoryId, backStack != null) {
+        if (pendingStoryId != null && backStack != null) {
+            navController.navigate(Routes.storyPlayer(pendingStoryId)) { launchSingleTop = true }
+            onPendingStoryOpened()
+        }
+    }
 
     fun goTab(route: String) = navController.navigate(route) {
         popUpTo(navController.graph.findStartDestination().id) { saveState = true }

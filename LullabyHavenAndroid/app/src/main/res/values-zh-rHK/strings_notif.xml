@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">需要就寢提醒嗎？</string>
+    <string name="notif_bedtime_offer_body">每晚 %1$s 前 15 分鐘發送一則通知。你可以在「今晚」分頁更改時間或關閉提醒。</string>
+    <string name="notif_offer_remind_me">提醒我</string>
+    <string name="notif_offer_not_now">稍後再說</string>
+    <string name="notif_bedtime_title">快到睡覺時間了</string>
+    <string name="notif_bedtime_body">輕按即可開始 %1$s，計時 %2$d 分鐘。</string>
+    <string name="notif_bedtime_setting">就寢提醒</string>
+    <string name="notif_bedtime_time">就寢時間</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">உறங்கும் நேர நினைவூட்டல் வேண்டுமா?</string>
+    <string name="notif_bedtime_offer_body">ஒவ்வொரு இரவும் %1$s-க்கு 15 நிமிடங்களுக்கு முன் ஒரு அறிவிப்பு. ‘இன்றிரவு’ தாவலில் நேரத்தை மாற்றலாம் அல்லது முடக்கலாம்.</string>
+    <string name="notif_offer_remind_me">நினைவூட்டு</string>
+    <string name="notif_offer_not_now">இப்போது வேண்டாம்</string>
+    <string name="notif_bedtime_title">விரைவில் உறங்கும் நேரம்</string>
+    <string name="notif_bedtime_body">%2$d நிமிட டைமருடன் %1$s-ஐத் தொடங்க தட்டவும்.</string>
+    <string name="notif_bedtime_setting">உறங்கும் நேர நினைவூட்டல்</string>
+    <string name="notif_bedtime_time">உறங்கும் நேரம்</string>
+</resources>

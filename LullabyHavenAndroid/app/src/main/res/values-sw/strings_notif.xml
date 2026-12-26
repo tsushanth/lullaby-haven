@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Ungependa kikumbusho cha wakati wa kulala?</string>
+    <string name="notif_bedtime_offer_body">Arifa moja dakika 15 kabla ya %1$s kila usiku. Unaweza kubadilisha muda au kuizima kwenye kichupo cha “Usiku huu”.</string>
+    <string name="notif_offer_remind_me">Nikumbushe</string>
+    <string name="notif_offer_not_now">Si sasa</string>
+    <string name="notif_bedtime_title">Wakati wa kulala unakaribia</string>
+    <string name="notif_bedtime_body">Gusa ili uanzishe %1$s ukiwa na kipima muda cha dakika %2$d.</string>
+    <string name="notif_bedtime_setting">Kikumbusho cha wakati wa kulala</string>
+    <string name="notif_bedtime_time">Wakati wa kulala</string>
+</resources>

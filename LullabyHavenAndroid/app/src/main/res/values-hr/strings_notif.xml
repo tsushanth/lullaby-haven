@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Želite li podsjetnik za spavanje?</string>
+    <string name="notif_bedtime_offer_body">Jedna obavijest 15 minuta prije %1$s svake večeri. Vrijeme možete promijeniti ili isključiti podsjetnik na kartici Večeras.</string>
+    <string name="notif_offer_remind_me">Podsjeti me</string>
+    <string name="notif_offer_not_now">Ne sada</string>
+    <string name="notif_bedtime_title">Uskoro je vrijeme za spavanje</string>
+    <string name="notif_bedtime_body">Dodirnite da biste pokrenuli %1$s s mjeračem vremena od %2$d min.</string>
+    <string name="notif_bedtime_setting">Podsjetnik za spavanje</string>
+    <string name="notif_bedtime_time">Vrijeme za spavanje</string>
+</resources>

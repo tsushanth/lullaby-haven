@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Нагадувати про час сну?</string>
+    <string name="notif_bedtime_offer_body">Одне сповіщення щовечора за 15 хвилин до %1$s. Змінити час або вимкнути його можна на вкладці «Сьогодні».</string>
+    <string name="notif_offer_remind_me">Нагадати</string>
+    <string name="notif_offer_not_now">Не зараз</string>
+    <string name="notif_bedtime_title">Скоро час спати</string>
+    <string name="notif_bedtime_body">Торкніться, щоб увімкнути %1$s із таймером на %2$d хв.</string>
+    <string name="notif_bedtime_setting">Нагадування про сон</string>
+    <string name="notif_bedtime_time">Час сну</string>
+</resources>

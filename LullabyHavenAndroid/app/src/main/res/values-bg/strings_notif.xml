@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Искате ли напомняне за лягане?</string>
+    <string name="notif_bedtime_offer_body">Едно известие 15 минути преди %1$s всяка вечер. Можете да промените часа или да го изключите в раздела „Тази вечер“.</string>
+    <string name="notif_offer_remind_me">Напомни ми</string>
+    <string name="notif_offer_not_now">Не сега</string>
+    <string name="notif_bedtime_title">Скоро е време за сън</string>
+    <string name="notif_bedtime_body">Докоснете, за да пуснете %1$s с таймер за %2$d мин.</string>
+    <string name="notif_bedtime_setting">Напомняне за лягане</string>
+    <string name="notif_bedtime_time">Час за лягане</string>
+</resources>

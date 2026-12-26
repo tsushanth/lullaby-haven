@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Uyku vakti hatırlatıcısı ister misiniz?</string>
+    <string name="notif_bedtime_offer_body">Her gece, %1$s saatinden 15 dakika önce bir bildirim. Saati Bu Gece sekmesinden değiştirebilir veya kapatabilirsiniz.</string>
+    <string name="notif_offer_remind_me">Hatırlat</string>
+    <string name="notif_offer_not_now">Şimdi değil</string>
+    <string name="notif_bedtime_title">Uyku vakti yaklaşıyor</string>
+    <string name="notif_bedtime_body">%2$d dakikalık zamanlayıcıyla %1$s başlatmak için dokunun.</string>
+    <string name="notif_bedtime_setting">Uyku vakti hatırlatıcısı</string>
+    <string name="notif_bedtime_time">Uyku vakti</string>
+</resources>

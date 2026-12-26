@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">ঘুমের সময়ের রিমাইন্ডার চান?</string>
+    <string name="notif_bedtime_offer_body">প্রতি রাতে %1$s-এর 15 মিনিট আগে একটি বিজ্ঞপ্তি। আজ রাত ট্যাবে সময় বদলাতে বা এটি বন্ধ করতে পারবেন।</string>
+    <string name="notif_offer_remind_me">মনে করিয়ে দিন</string>
+    <string name="notif_offer_not_now">এখন নয়</string>
+    <string name="notif_bedtime_title">ঘুমের সময় হয়ে আসছে</string>
+    <string name="notif_bedtime_body">%2$d মিনিটের টাইমারসহ %1$s শুরু করতে ট্যাপ করুন।</string>
+    <string name="notif_bedtime_setting">ঘুমের সময়ের রিমাইন্ডার</string>
+    <string name="notif_bedtime_time">ঘুমের সময়</string>
+</resources>

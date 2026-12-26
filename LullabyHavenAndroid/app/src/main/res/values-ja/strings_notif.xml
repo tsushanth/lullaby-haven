@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">就寝リマインダーを設定しますか？</string>
+    <string name="notif_bedtime_offer_body">毎晩%1$sの15分前に1回お知らせします。時刻の変更やオフは「今夜」タブでできます。</string>
+    <string name="notif_offer_remind_me">通知する</string>
+    <string name="notif_offer_not_now">今はしない</string>
+    <string name="notif_bedtime_title">もうすぐおやすみの時間</string>
+    <string name="notif_bedtime_body">タップして%2$d分タイマーで%1$sを開始</string>
+    <string name="notif_bedtime_setting">就寝リマインダー</string>
+    <string name="notif_bedtime_time">就寝時刻</string>
+</resources>

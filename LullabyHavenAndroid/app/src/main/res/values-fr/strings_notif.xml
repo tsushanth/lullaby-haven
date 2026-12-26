@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Un rappel pour l\'heure du coucher ?</string>
+    <string name="notif_bedtime_offer_body">Une notification 15 minutes avant %1$s chaque soir. Vous pouvez modifier l\'heure ou désactiver le rappel dans l\'onglet Ce soir.</string>
+    <string name="notif_offer_remind_me">Me le rappeler</string>
+    <string name="notif_offer_not_now">Pas maintenant</string>
+    <string name="notif_bedtime_title">Bientôt l\'heure du coucher</string>
+    <string name="notif_bedtime_body">Appuyez pour lancer %1$s avec un minuteur de %2$d minutes.</string>
+    <string name="notif_bedtime_setting">Rappel du coucher</string>
+    <string name="notif_bedtime_time">Heure du coucher</string>
+</resources>
