@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">ຕ້ອງການການແຈ້ງເຕືອນເວລານອນບໍ?</string>
+    <string name="notif_bedtime_offer_body">ແຈ້ງເຕືອນໜຶ່ງຄັ້ງ 15 ນາທີກ່ອນ %1$s ທຸກຄືນ. ທ່ານສາມາດປ່ຽນເວລາ ຫຼື ປິດໄດ້ໃນແຖບ ຄືນນີ້.</string>
+    <string name="notif_offer_remind_me">ແຈ້ງເຕືອນຂ້ອຍ</string>
+    <string name="notif_offer_not_now">ບໍ່ແມ່ນຕອນນີ້</string>
+    <string name="notif_bedtime_title">ໃກ້ຮອດເວລານອນແລ້ວ</string>
+    <string name="notif_bedtime_body">ແຕະເພື່ອເລີ່ມ %1$s ພ້ອມຕົວຈັບເວລາ %2$d ນາທີ.</string>
+    <string name="notif_bedtime_setting">ການແຈ້ງເຕືອນເວລານອນ</string>
+    <string name="notif_bedtime_time">ເວລານອນ</string>
+</resources>

@@ -90,12 +90,38 @@ class SleepTimer @Inject constructor(
             if (mixer.state.value.isPlaying || player.state.value.isPlaying) {
                 com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                 com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "timer_finished")
+                recordForBedtime(total)
             }
             mixer.stop()
             player.pause()
             mixer.setMasterGain(1f)
             player.setMasterGain(1f)
             _state.value = SleepTimerState()
+        }
+    }
+
+    /** Bedtime reminder: remember what played (story or sounds), the timer length and when the session started. */
+    private fun recordForBedtime(totalMs: Long) {
+        try {
+            val minutes = ((totalMs + 30_000L) / 60_000L).toInt().coerceAtLeast(1)
+            val storyId = player.state.value.currentStoryId
+            val session = if (player.state.value.isPlaying && storyId != null) {
+                com.kreativekoala.lullabyhaven.bedtime.LastSession(
+                    com.kreativekoala.lullabyhaven.bedtime.LastSession.STORY, storyId,
+                    player.player.mediaMetadata.title?.toString().orEmpty(), minutes,
+                )
+            } else {
+                val kinds = mixer.state.value.activeKinds
+                if (kinds.isEmpty()) return
+                com.kreativekoala.lullabyhaven.bedtime.LastSession(
+                    com.kreativekoala.lullabyhaven.bedtime.LastSession.SOUNDS, kinds.joinToString(",") { it.name }, "", minutes,
+                )
+            }
+            val startCal = java.util.Calendar.getInstance().apply { timeInMillis = System.currentTimeMillis() - totalMs }
+            com.kreativekoala.lullabyhaven.bedtime.BedtimeReminder.onTimerFinished(
+                context, session, com.kreativekoala.lullabyhaven.bedtime.BedtimeReminder.minuteOfDay(startCal),
+            )
+        } catch (_: Throwable) {
         }
     }
 

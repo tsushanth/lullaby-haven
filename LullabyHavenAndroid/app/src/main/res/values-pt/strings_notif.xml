@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Quer um lembrete da hora de dormir?</string>
+    <string name="notif_bedtime_offer_body">Uma notificação 15 minutos antes das %1$s todas as noites. Pode alterar a hora ou desativá-la no separador Esta noite.</string>
+    <string name="notif_offer_remind_me">Lembrar-me</string>
+    <string name="notif_offer_not_now">Agora não</string>
+    <string name="notif_bedtime_title">Está quase na hora de dormir</string>
+    <string name="notif_bedtime_body">Toque para iniciar %1$s com um temporizador de %2$d min.</string>
+    <string name="notif_bedtime_setting">Lembrete da hora de dormir</string>
+    <string name="notif_bedtime_time">Hora de dormir</string>
+</resources>

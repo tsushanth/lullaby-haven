@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Möchtest du eine Schlafenszeit-Erinnerung?</string>
+    <string name="notif_bedtime_offer_body">Jeden Abend eine Benachrichtigung 15 Minuten vor %1$s. Im Tab „Heute Nacht“ kannst du die Uhrzeit ändern oder die Erinnerung ausschalten.</string>
+    <string name="notif_offer_remind_me">Erinnere mich</string>
+    <string name="notif_offer_not_now">Nicht jetzt</string>
+    <string name="notif_bedtime_title">Bald ist Schlafenszeit</string>
+    <string name="notif_bedtime_body">Tippe, um %1$s mit einem %2$d-Minuten-Timer zu starten.</string>
+    <string name="notif_bedtime_setting">Schlafenszeit-Erinnerung</string>
+    <string name="notif_bedtime_time">Schlafenszeit</string>
+</resources>

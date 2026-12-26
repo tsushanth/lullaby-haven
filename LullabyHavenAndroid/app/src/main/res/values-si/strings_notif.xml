@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">නින්දට යන වේලාව සිහිකැඳවීමක් අවශ්‍යද?</string>
+    <string name="notif_bedtime_offer_body">සෑම රාත්‍රියකම %1$s ට මිනිත්තු 15කට පෙර එක් දැනුම්දීමක්. ‘අද රාත්‍රිය’ ටැබයෙන් ඔබට වේලාව වෙනස් කිරීමට හෝ එය අක්‍රිය කිරීමට හැක.</string>
+    <string name="notif_offer_remind_me">මට මතක් කරන්න</string>
+    <string name="notif_offer_not_now">දැන් නොවේ</string>
+    <string name="notif_bedtime_title">ඉක්මනින් නින්දට වේලාව</string>
+    <string name="notif_bedtime_body">මිනිත්තු %2$d ක ටයිමරයක් සමඟ %1$s ආරම්භ කිරීමට තට්ටු කරන්න.</string>
+    <string name="notif_bedtime_setting">නින්දට යන වේලාව සිහිකැඳවීම</string>
+    <string name="notif_bedtime_time">නින්දට යන වේලාව</string>
+</resources>

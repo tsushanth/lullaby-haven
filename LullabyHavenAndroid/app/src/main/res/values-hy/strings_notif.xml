@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Ուզո՞ւմ եք քնելու ժամի հիշեցում։</string>
+    <string name="notif_bedtime_offer_body">Ամեն երեկո մեկ ծանուցում %1$s-ից 15 րոպե առաջ։ Ժամը կարող եք փոխել կամ անջատել Այս երեկո ներդիրում։</string>
+    <string name="notif_offer_remind_me">Հիշեցնել</string>
+    <string name="notif_offer_not_now">Ոչ հիմա</string>
+    <string name="notif_bedtime_title">Շուտով քնելու ժամն է</string>
+    <string name="notif_bedtime_body">Հպեք՝ %1$s-ը %2$d րոպեանոց ժամաչափով սկսելու համար։</string>
+    <string name="notif_bedtime_setting">Քնելու ժամի հիշեցում</string>
+    <string name="notif_bedtime_time">Քնելու ժամ</string>
+</resources>

@@ -53,6 +53,8 @@ android {
     buildTypes {
         debug {
             isDebuggable = true
+            // Phone tests: -PAPP_ID_SUFFIX=.prtest installs next to the store app instead of over it.
+            providers.gradleProperty("APP_ID_SUFFIX").orNull?.let { applicationIdSuffix = it }
         }
         release {
             isMinifyEnabled = false

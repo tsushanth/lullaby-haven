@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">רוצים תזכורת לשעת השינה?</string>
+    <string name="notif_bedtime_offer_body">התראה אחת 15 דקות לפני %1$s בכל ערב. אפשר לשנות את השעה או לכבות אותה בכרטיסייה הלילה.</string>
+    <string name="notif_offer_remind_me">להזכיר לי</string>
+    <string name="notif_offer_not_now">לא עכשיו</string>
+    <string name="notif_bedtime_title">עוד מעט שעת השינה</string>
+    <string name="notif_bedtime_body">הקישו כדי להפעיל את %1$s עם טיימר של %2$d דקות.</string>
+    <string name="notif_bedtime_setting">תזכורת לשעת השינה</string>
+    <string name="notif_bedtime_time">שעת השינה</string>
+</resources>

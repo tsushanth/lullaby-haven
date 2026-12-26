@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Bạn có muốn nhắc giờ đi ngủ không?</string>
+    <string name="notif_bedtime_offer_body">Một thông báo trước %1$s 15 phút mỗi tối. Bạn có thể đổi giờ hoặc tắt trong tab Tối nay.</string>
+    <string name="notif_offer_remind_me">Nhắc tôi</string>
+    <string name="notif_offer_not_now">Để sau</string>
+    <string name="notif_bedtime_title">Sắp đến giờ ngủ</string>
+    <string name="notif_bedtime_body">Nhấn để bắt đầu %1$s với hẹn giờ %2$d phút.</string>
+    <string name="notif_bedtime_setting">Nhắc giờ đi ngủ</string>
+    <string name="notif_bedtime_time">Giờ đi ngủ</string>
+</resources>

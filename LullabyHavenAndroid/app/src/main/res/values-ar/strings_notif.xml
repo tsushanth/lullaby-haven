@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">هل تريد تذكيرًا بموعد النوم؟</string>
+    <string name="notif_bedtime_offer_body">إشعار واحد قبل %1$s بـ 15 دقيقة كل ليلة. يمكنك تغيير الوقت أو إيقافه من علامة تبويب «الليلة».</string>
+    <string name="notif_offer_remind_me">ذكّرني</string>
+    <string name="notif_offer_not_now">ليس الآن</string>
+    <string name="notif_bedtime_title">اقترب موعد النوم</string>
+    <string name="notif_bedtime_body">انقر لبدء %1$s مع مؤقّت مدته %2$d دقيقة.</string>
+    <string name="notif_bedtime_setting">تذكير بموعد النوم</string>
+    <string name="notif_bedtime_time">موعد النوم</string>
+</resources>

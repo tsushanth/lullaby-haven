@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">ต้องการการแจ้งเตือนเวลานอนไหม</string>
+    <string name="notif_bedtime_offer_body">แจ้งเตือนหนึ่งครั้ง 15 นาทีก่อน %1$s ทุกคืน คุณเปลี่ยนเวลาหรือปิดได้ที่แท็บคืนนี้</string>
+    <string name="notif_offer_remind_me">เตือนฉัน</string>
+    <string name="notif_offer_not_now">ไว้ทีหลัง</string>
+    <string name="notif_bedtime_title">ใกล้เวลานอนแล้ว</string>
+    <string name="notif_bedtime_body">แตะเพื่อเริ่ม %1$s พร้อมตัวจับเวลา %2$d นาที</string>
+    <string name="notif_bedtime_setting">การแจ้งเตือนเวลานอน</string>
+    <string name="notif_bedtime_time">เวลานอน</string>
+</resources>

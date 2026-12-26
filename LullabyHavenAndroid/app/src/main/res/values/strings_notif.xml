@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bedtime reminder. Wording proposed 2026-12-25, awaiting owner OK. -->
+    <string name="notif_bedtime_offer_title">Want a bedtime reminder?</string>
+    <!-- %1$s = bedtime, e.g. 8:00 PM -->
+    <string name="notif_bedtime_offer_body">One notification 15 minutes before %1$s each night. You can change the time or turn it off on the Tonight tab.</string>
+    <string name="notif_offer_remind_me">Remind me</string>
+    <string name="notif_offer_not_now">Not now</string>
+    <string name="notif_bedtime_title">Bedtime soon</string>
+    <!-- %1$s = last sounds (e.g. Rain + Fan) or story title; %2$d = timer minutes -->
+    <string name="notif_bedtime_body">Tap to start %1$s with a %2$d-minute timer.</string>
+    <!-- Switch label (also the notification channel name) and the time row under it. -->
+    <string name="notif_bedtime_setting">Bedtime reminder</string>
+    <string name="notif_bedtime_time">Bedtime</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Yatma vaxtı xatırlatması istəyirsiniz?</string>
+    <string name="notif_bedtime_offer_body">Hər gecə %1$s vaxtından 15 dəqiqə əvvəl bir bildiriş. Vaxtı «Bu gecə» tabında dəyişə və ya bildirişi söndürə bilərsiniz.</string>
+    <string name="notif_offer_remind_me">Xatırlat</string>
+    <string name="notif_offer_not_now">İndi yox</string>
+    <string name="notif_bedtime_title">Yatma vaxtı yaxınlaşır</string>
+    <string name="notif_bedtime_body">%2$d dəqiqəlik taymerlə %1$s başlatmaq üçün toxunun.</string>
+    <string name="notif_bedtime_setting">Yatma vaxtı xatırlatması</string>
+    <string name="notif_bedtime_time">Yatma vaxtı</string>
+</resources>

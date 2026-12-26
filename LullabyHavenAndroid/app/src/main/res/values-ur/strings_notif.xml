@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">کیا سونے کے وقت کی یاد دہانی چاہیے؟</string>
+    <string name="notif_bedtime_offer_body">ہر رات %1$s سے 15 منٹ پہلے ایک اطلاع۔ آپ آج رات ٹیب پر وقت تبدیل یا اسے بند کر سکتے ہیں۔</string>
+    <string name="notif_offer_remind_me">یاد دلائیں</string>
+    <string name="notif_offer_not_now">ابھی نہیں</string>
+    <string name="notif_bedtime_title">سونے کا وقت قریب ہے</string>
+    <string name="notif_bedtime_body">%2$d منٹ کے ٹائمر کے ساتھ %1$s شروع کرنے کے لیے تھپتھپائیں۔</string>
+    <string name="notif_bedtime_setting">سونے کے وقت کی یاد دہانی</string>
+    <string name="notif_bedtime_time">سونے کا وقت</string>
+</resources>
