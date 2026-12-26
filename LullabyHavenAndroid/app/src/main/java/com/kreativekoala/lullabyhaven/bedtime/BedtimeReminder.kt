@@ -200,10 +200,14 @@ object BedtimeReminder {
             var mins = delayMinutesOverride ?: BedtimeRules.minutesUntil(minuteOfDay(now), BedtimeRules.noticeMinute(p.bedtime))
             if (mins == 0 && delayMinutesOverride == null && p.lastPostedDay == today(now)) mins = 24 * 60
             val at = System.currentTimeMillis() + mins * 60_000L - now.get(Calendar.SECOND) * 1000L
-            am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at.coerceAtLeast(System.currentTimeMillis() + 5_000L), alarmIntent(c))
+            // A 10-minute window (no exact-alarm permission needed): the notice comes 15 to 5 minutes before bedtime. setAndAllowWhileIdle
+            // was tried first, but the system gave it a 1-hour window, so the "before bedtime" notice could come up to 45 minutes after it.
+            am.setWindow(AlarmManager.RTC_WAKEUP, at.coerceAtLeast(System.currentTimeMillis() + 5_000L), WINDOW_MS, alarmIntent(c))
         } catch (_: Throwable) {
         }
     }
+
+    private const val WINDOW_MS = 10 * 60_000L
 
     /** Debug builds only (phone tests): fire the alarm in [seconds] s with the time window skipped (switch and permission still apply). */
     fun scheduleDebug(c: Context, seconds: Int = 20) {
