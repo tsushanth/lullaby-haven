@@ -50,6 +50,10 @@ fun LullabyHavenNavGraph(navController: NavHostController = rememberNavControlle
     val backStack by navController.currentBackStackEntryAsState()
     val current = backStack?.destination?.route
     val showBar = current in TABS.map { it.route }
+    // Feature counter: which screen is opened (route name only, e.g. "story_player"; never the story id).
+    androidx.compose.runtime.LaunchedEffect(current) {
+        current?.let { com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("screen_" + it.substringBefore('/')) }
+    }
 
     fun goTab(route: String) = navController.navigate(route) {
         popUpTo(navController.graph.findStartDestination().id) { saveState = true }

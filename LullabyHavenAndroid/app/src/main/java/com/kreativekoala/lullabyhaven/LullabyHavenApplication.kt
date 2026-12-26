@@ -45,6 +45,8 @@ class LullabyHavenApplication : Application() {
         com.kreativekoala.lullabyhaven.feedback.RatingCounters.init(this)
         // First open and first core action (a story that played to the end or a sleep timer that faded out) as two once-per-install, id-free counters (Activation.kt, dashboard row 26).
         com.kreativekoala.lullabyhaven.feedback.Activation.start(this)
+        // Feature counters (tab opened, mix started, story played/finished, sleep timer) as id-free daily counts (FeatureEvents.kt).
+        com.kreativekoala.lullabyhaven.feedback.FeatureEvents.start(this)
         // "What kept you away?" (feedback/ExitFeedback.kt): same quiet-daytime rule, never at bedtime or while anything plays.
         com.kreativekoala.lullabyhaven.feedback.ExitFeedback.busy = { !quietDaytime() }
     }
