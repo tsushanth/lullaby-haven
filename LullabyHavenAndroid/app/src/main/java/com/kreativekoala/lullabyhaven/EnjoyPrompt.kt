@@ -8,7 +8,7 @@ import com.kreativekoala.enjoy.Enjoy
 
 /**
  * App glue for "Enjoying Lullaby Haven?" (RatingKit-Android `:enjoy`). The module owns eligibility: any finished session counts,
- * from the first one; at most once per app session and only in an app session with a success; after Yes 14 days, after No
+ * from the first one; at most once per app session and only in an app session with a success; after Yes 3 days, after No
  * 3 days, after a dismissal the next session. Never in a session where the Play review card was asked or the WhatsNew card
  * showed.
  *
