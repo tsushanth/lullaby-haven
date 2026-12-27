@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Kérsz emlékeztetőt lefekvéshez?</string>
+    <string name="notif_bedtime_offer_body">Minden este egy értesítés %1$s előtt 15 perccel. Az időpontot a Ma este lapon módosíthatod vagy kikapcsolhatod.</string>
+    <string name="notif_offer_remind_me">Emlékeztess</string>
+    <string name="notif_offer_not_now">Most nem</string>
+    <string name="notif_bedtime_title">Hamarosan lefekvés</string>
+    <string name="notif_bedtime_body">Koppints, és indul a(z) %1$s %2$d perces időzítővel.</string>
+    <string name="notif_bedtime_setting">Lefekvési emlékeztető</string>
+    <string name="notif_bedtime_time">Lefekvés ideje</string>
+</resources>

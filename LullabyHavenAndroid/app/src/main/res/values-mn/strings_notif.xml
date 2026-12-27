@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Унтах цагийн сануулга авах уу?</string>
+    <string name="notif_bedtime_offer_body">Орой бүр %1$s-аас 15 минутын өмнө нэг мэдэгдэл ирнэ. Цагийг өөрчлөх эсвэл унтраахыг Өнөө шөнө табаас хийнэ.</string>
+    <string name="notif_offer_remind_me">Сануулах</string>
+    <string name="notif_offer_not_now">Одоо биш</string>
+    <string name="notif_bedtime_title">Унтах цаг ойртлоо</string>
+    <string name="notif_bedtime_body">%2$d минутын таймертайгаар %1$s-г эхлүүлэхийн тулд товшино уу.</string>
+    <string name="notif_bedtime_setting">Унтах цагийн сануулга</string>
+    <string name="notif_bedtime_time">Унтах цаг</string>
+</resources>

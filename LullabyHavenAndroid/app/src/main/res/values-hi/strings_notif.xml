@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">सोने के समय का रिमाइंडर चाहिए?</string>
+    <string name="notif_bedtime_offer_body">हर रात %1$s से 15 मिनट पहले एक सूचना. आप आज रात टैब में समय बदल सकते हैं या इसे बंद कर सकते हैं.</string>
+    <string name="notif_offer_remind_me">मुझे याद दिलाएं</string>
+    <string name="notif_offer_not_now">अभी नहीं</string>
+    <string name="notif_bedtime_title">सोने का समय होने वाला है</string>
+    <string name="notif_bedtime_body">%2$d मिनट के टाइमर के साथ %1$s शुरू करने के लिए टैप करें.</string>
+    <string name="notif_bedtime_setting">सोने के समय का रिमाइंडर</string>
+    <string name="notif_bedtime_time">सोने का समय</string>
+</resources>

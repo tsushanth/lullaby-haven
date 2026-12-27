@@ -77,6 +77,12 @@ object RatingCounters {
         false
     }
 
+    /** Any other id-free counter on the same pipeline (used by bedtime.NotifEvents). Same robot tagging; debug builds send nothing. */
+    fun count(trigger: String, event: LifecycleEvent) {
+        android.util.Log.i("NotifEvents", "$trigger $event")
+        send(trigger to event)
+    }
+
     private fun send(counter: Pair<String, LifecycleEvent>) {
         if (!enabled) return
         val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply { timeZone = TimeZone.getTimeZone("UTC") }.format(Date())

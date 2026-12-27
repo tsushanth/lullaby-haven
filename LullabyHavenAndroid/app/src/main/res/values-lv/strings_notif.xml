@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Vai vēlaties atgādinājumu pirms gulētiešanas?</string>
+    <string name="notif_bedtime_offer_body">Viens paziņojums katru vakaru 15 minūtes pirms %1$s. Laiku var mainīt vai atgādinājumu izslēgt cilnē “Šovakar”.</string>
+    <string name="notif_offer_remind_me">Atgādināt</string>
+    <string name="notif_offer_not_now">Ne tagad</string>
+    <string name="notif_bedtime_title">Drīz laiks gulēt</string>
+    <string name="notif_bedtime_body">Pieskarieties, lai sāktu %1$s ar %2$d min. taimeri.</string>
+    <string name="notif_bedtime_setting">Gulētiešanas atgādinājums</string>
+    <string name="notif_bedtime_time">Gulētiešanas laiks</string>
+</resources>

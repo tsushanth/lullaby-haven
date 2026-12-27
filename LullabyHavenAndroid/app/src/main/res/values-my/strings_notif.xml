@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">အိပ်ချိန် သတိပေးချက် လိုချင်ပါသလား။</string>
+    <string name="notif_bedtime_offer_body">ညတိုင်း %1$s မတိုင်မီ 15 မိနစ်တွင် အကြောင်းကြားချက်တစ်ခု ပို့ပါမည်။ ယနေ့ည တဘ်တွင် အချိန်ပြောင်းနိုင်သည် သို့မဟုတ် ပိတ်နိုင်သည်။</string>
+    <string name="notif_offer_remind_me">သတိပေးပါ</string>
+    <string name="notif_offer_not_now">ယခု မလုပ်ပါ</string>
+    <string name="notif_bedtime_title">အိပ်ချိန် နီးပါပြီ</string>
+    <string name="notif_bedtime_body">%2$d မိနစ် အချိန်တိုင်းကိရိယာဖြင့် %1$s ကို စတင်ရန် တို့ပါ။</string>
+    <string name="notif_bedtime_setting">အိပ်ချိန် သတိပေးချက်</string>
+    <string name="notif_bedtime_time">အိပ်ချိန်</string>
+</resources>

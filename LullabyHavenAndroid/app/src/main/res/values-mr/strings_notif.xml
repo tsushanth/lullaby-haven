@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">झोपण्याच्या वेळेचे स्मरणपत्र हवे आहे का?</string>
+    <string name="notif_bedtime_offer_body">दररोज रात्री %1$s च्या 15 मिनिटे आधी एक सूचना. तुम्ही आज रात्री टॅबवर वेळ बदलू शकता किंवा ते बंद करू शकता.</string>
+    <string name="notif_offer_remind_me">मला आठवण करून द्या</string>
+    <string name="notif_offer_not_now">आता नको</string>
+    <string name="notif_bedtime_title">लवकरच झोपण्याची वेळ</string>
+    <string name="notif_bedtime_body">%2$d मिनिटांच्या टायमरसह %1$s सुरू करण्यासाठी टॅप करा.</string>
+    <string name="notif_bedtime_setting">झोपण्याच्या वेळेचे स्मरणपत्र</string>
+    <string name="notif_bedtime_time">झोपण्याची वेळ</string>
+</resources>

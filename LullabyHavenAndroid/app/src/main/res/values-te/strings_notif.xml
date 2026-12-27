@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">నిద్ర సమయ రిమైండర్ కావాలా?</string>
+    <string name="notif_bedtime_offer_body">ప్రతి రాత్రి %1$sకి 15 నిమిషాల ముందు ఒక నోటిఫికేషన్. ‘ఈ రాత్రి’ ట్యాబ్‌లో సమయాన్ని మార్చవచ్చు లేదా ఆఫ్ చేయవచ్చు.</string>
+    <string name="notif_offer_remind_me">నాకు గుర్తు చేయి</string>
+    <string name="notif_offer_not_now">ఇప్పుడు కాదు</string>
+    <string name="notif_bedtime_title">త్వరలో నిద్ర సమయం</string>
+    <string name="notif_bedtime_body">%2$d నిమిషాల టైమర్‌తో %1$s ప్రారంభించడానికి నొక్కండి.</string>
+    <string name="notif_bedtime_setting">నిద్ర సమయ రిమైండర్</string>
+    <string name="notif_bedtime_time">నిద్ర సమయం</string>
+</resources>

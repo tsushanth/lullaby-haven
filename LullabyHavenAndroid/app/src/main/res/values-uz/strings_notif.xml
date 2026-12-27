@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Uxlash vaqti eslatmasi kerakmi?</string>
+    <string name="notif_bedtime_offer_body">Har kecha soat %1$s dan 15 daqiqa oldin bitta bildirishnoma. Vaqtni Bugun kechqurun bo‘limida o‘zgartirish yoki o‘chirish mumkin.</string>
+    <string name="notif_offer_remind_me">Eslatish</string>
+    <string name="notif_offer_not_now">Hozir emas</string>
+    <string name="notif_bedtime_title">Uxlash vaqti yaqin</string>
+    <string name="notif_bedtime_body">%1$s ni %2$d daqiqalik taymer bilan boshlash uchun bosing.</string>
+    <string name="notif_bedtime_setting">Uxlash vaqti eslatmasi</string>
+    <string name="notif_bedtime_time">Uxlash vaqti</string>
+</resources>

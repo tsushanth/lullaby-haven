@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">یادآور زمان خواب می‌خواهید؟</string>
+    <string name="notif_bedtime_offer_body">هر شب یک اعلان، ۱۵ دقیقه قبل از %1$s. می‌توانید زمان را در برگه امشب تغییر دهید یا یادآور را خاموش کنید.</string>
+    <string name="notif_offer_remind_me">یادآوری کن</string>
+    <string name="notif_offer_not_now">الان نه</string>
+    <string name="notif_bedtime_title">به‌زودی وقت خواب است</string>
+    <string name="notif_bedtime_body">برای شروع %1$s با تایمر %2$d دقیقه‌ای ضربه بزنید.</string>
+    <string name="notif_bedtime_setting">یادآور زمان خواب</string>
+    <string name="notif_bedtime_time">زمان خواب</string>
+</resources>

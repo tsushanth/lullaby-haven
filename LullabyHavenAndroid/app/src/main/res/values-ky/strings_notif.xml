@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Уктаар алдында эскертүү керекпи?</string>
+    <string name="notif_bedtime_offer_body">Ар түнү %1$s убактысынан 15 мүнөт мурун бир билдирме. Убакытты «Бүгүн кечинде» өтмөгүнөн өзгөртүп же өчүрүп койсоңуз болот.</string>
+    <string name="notif_offer_remind_me">Эскертүү</string>
+    <string name="notif_offer_not_now">Азыр эмес</string>
+    <string name="notif_bedtime_title">Уктай турган убак жакындады</string>
+    <string name="notif_bedtime_body">%1$s ойнотууну %2$d мүнөттүк таймер менен баштоо үчүн басыңыз.</string>
+    <string name="notif_bedtime_setting">Уктоо убактысы эскертмеси</string>
+    <string name="notif_bedtime_time">Уктоо убактысы</string>
+</resources>

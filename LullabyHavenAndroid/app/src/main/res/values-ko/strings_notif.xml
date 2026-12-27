@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">취침 알림을 받으시겠어요?</string>
+    <string name="notif_bedtime_offer_body">매일 밤 %1$s 15분 전에 알림을 한 번 보내드려요. 시간 변경이나 알림 끄기는 오늘 밤 탭에서 할 수 있어요.</string>
+    <string name="notif_offer_remind_me">알림 받기</string>
+    <string name="notif_offer_not_now">나중에</string>
+    <string name="notif_bedtime_title">곧 잘 시간이에요</string>
+    <string name="notif_bedtime_body">탭하면 %2$d분 타이머와 함께 %1$s이(가) 시작돼요.</string>
+    <string name="notif_bedtime_setting">취침 알림</string>
+    <string name="notif_bedtime_time">취침 시간</string>
+</resources>

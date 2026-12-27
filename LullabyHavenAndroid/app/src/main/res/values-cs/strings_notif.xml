@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Chcete připomínku večerky?</string>
+    <string name="notif_bedtime_offer_body">Jedno upozornění každý večer 15 minut před %1$s. Čas můžete změnit nebo připomínku vypnout na kartě Dnes večer.</string>
+    <string name="notif_offer_remind_me">Připomenout</string>
+    <string name="notif_offer_not_now">Teď ne</string>
+    <string name="notif_bedtime_title">Brzy je čas spát</string>
+    <string name="notif_bedtime_body">Klepnutím spustíte %1$s s časovačem na %2$d min.</string>
+    <string name="notif_bedtime_setting">Připomínka večerky</string>
+    <string name="notif_bedtime_time">Čas spánku</string>
+</resources>

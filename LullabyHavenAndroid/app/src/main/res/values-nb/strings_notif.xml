@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Vil du ha en leggetidspåminnelse?</string>
+    <string name="notif_bedtime_offer_body">Ett varsel 15 minutter før %1$s hver kveld. Du kan endre tidspunktet eller slå det av i fanen I kveld.</string>
+    <string name="notif_offer_remind_me">Minn meg på det</string>
+    <string name="notif_offer_not_now">Ikke nå</string>
+    <string name="notif_bedtime_title">Snart leggetid</string>
+    <string name="notif_bedtime_body">Trykk for å starte %1$s med en tidtaker på %2$d min.</string>
+    <string name="notif_bedtime_setting">Leggetidspåminnelse</string>
+    <string name="notif_bedtime_time">Leggetid</string>
+</resources>

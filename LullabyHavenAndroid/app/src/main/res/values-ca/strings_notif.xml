@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Vols un recordatori per anar a dormir?</string>
+    <string name="notif_bedtime_offer_body">Una notificació 15 minuts abans de %1$s cada nit. Pots canviar l\'hora o desactivar-la a la pestanya Aquesta nit.</string>
+    <string name="notif_offer_remind_me">Recorda-m\'ho</string>
+    <string name="notif_offer_not_now">Ara no</string>
+    <string name="notif_bedtime_title">Aviat és hora de dormir</string>
+    <string name="notif_bedtime_body">Toca per iniciar %1$s amb un temporitzador de %2$d minuts.</string>
+    <string name="notif_bedtime_setting">Recordatori per dormir</string>
+    <string name="notif_bedtime_time">Hora de dormir</string>
+</resources>

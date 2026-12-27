@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">ಮಲಗುವ ಸಮಯದ ಜ್ಞಾಪನೆ ಬೇಕೇ?</string>
+    <string name="notif_bedtime_offer_body">ಪ್ರತಿ ರಾತ್ರಿ %1$s ಕ್ಕಿಂತ 15 ನಿಮಿಷ ಮೊದಲು ಒಂದು ಅಧಿಸೂಚನೆ. ಇಂದು ರಾತ್ರಿ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸಮಯವನ್ನು ಬದಲಾಯಿಸಬಹುದು ಅಥವಾ ಆಫ್ ಮಾಡಬಹುದು.</string>
+    <string name="notif_offer_remind_me">ನೆನಪಿಸಿ</string>
+    <string name="notif_offer_not_now">ಈಗ ಬೇಡ</string>
+    <string name="notif_bedtime_title">ಮಲಗುವ ಸಮಯ ಹತ್ತಿರವಾಗಿದೆ</string>
+    <string name="notif_bedtime_body">%2$d ನಿಮಿಷದ ಟೈಮರ್‌ನೊಂದಿಗೆ %1$s ಪ್ರಾರಂಭಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="notif_bedtime_setting">ಮಲಗುವ ಸಮಯದ ಜ್ಞಾಪನೆ</string>
+    <string name="notif_bedtime_time">ಮಲಗುವ ಸಮಯ</string>
+</resources>

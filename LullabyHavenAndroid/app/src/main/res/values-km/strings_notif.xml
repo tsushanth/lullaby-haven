@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">ចង់បានការរំលឹកពេលចូលគេងទេ?</string>
+    <string name="notif_bedtime_offer_body">ការជូនដំណឹងមួយ 15 នាទីមុនម៉ោង %1$s រៀងរាល់យប់។ អ្នកអាចប្ដូរម៉ោង ឬបិទវានៅផ្ទាំង យប់នេះ។</string>
+    <string name="notif_offer_remind_me">រំលឹកខ្ញុំ</string>
+    <string name="notif_offer_not_now">មិនមែនឥឡូវទេ</string>
+    <string name="notif_bedtime_title">ជិតដល់ម៉ោងគេងហើយ</string>
+    <string name="notif_bedtime_body">ចុចដើម្បីចាប់ផ្ដើម %1$s ជាមួយកម្មវិធីកំណត់ម៉ោង %2$d នាទី។</string>
+    <string name="notif_bedtime_setting">ការរំលឹកម៉ោងគេង</string>
+    <string name="notif_bedtime_time">ម៉ោងគេង</string>
+</resources>

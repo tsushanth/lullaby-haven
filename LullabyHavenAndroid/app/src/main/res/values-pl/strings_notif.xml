@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Chcesz przypomnienie o porze snu?</string>
+    <string name="notif_bedtime_offer_body">Jedno powiadomienie co wieczór, 15 minut przed %1$s. Możesz zmienić godzinę lub je wyłączyć na karcie Dziś w nocy.</string>
+    <string name="notif_offer_remind_me">Przypominaj mi</string>
+    <string name="notif_offer_not_now">Nie teraz</string>
+    <string name="notif_bedtime_title">Wkrótce pora snu</string>
+    <string name="notif_bedtime_body">Kliknij, aby włączyć %1$s z timerem na %2$d min.</string>
+    <string name="notif_bedtime_setting">Przypomnienie o porze snu</string>
+    <string name="notif_bedtime_time">Pora snu</string>
+</resources>

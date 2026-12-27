@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Wil je een bedtijdherinnering?</string>
+    <string name="notif_bedtime_offer_body">Elke avond één melding, 15 minuten voor %1$s. Je kunt de tijd wijzigen of de melding uitzetten op het tabblad Vannacht.</string>
+    <string name="notif_offer_remind_me">Herinner me</string>
+    <string name="notif_offer_not_now">Niet nu</string>
+    <string name="notif_bedtime_title">Bijna bedtijd</string>
+    <string name="notif_bedtime_body">Tik om %1$s te starten met een timer van %2$d min.</string>
+    <string name="notif_bedtime_setting">Bedtijdherinnering</string>
+    <string name="notif_bedtime_time">Bedtijd</string>
+</resources>

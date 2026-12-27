@@ -54,6 +54,10 @@ fun TonightScreen(
     // "Update available / What's new" card: only while nothing plays (no sounds, story or sleep timer).
     val whatsNewActivity = LocalContext.current as? Activity
     val idle = !mix.isPlaying && !timer.active
+    // Bedtime reminder: offer once after the first finished sleep timer (shown only while nothing plays), plus its settings card.
+    val bedtime = com.kreativekoala.lullabyhaven.bedtime.rememberBedtimeUiState()
+    val bedtimeContext = LocalContext.current
+    LaunchedEffect(idle) { bedtime.refresh(bedtimeContext) }
     LaunchedEffect(idle) {
         if (!idle || whatsNewActivity == null) return@LaunchedEffect
         delay(1_500)
@@ -80,6 +84,7 @@ fun TonightScreen(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.fillMaxWidth()
         )
+        if (idle) com.kreativekoala.lullabyhaven.bedtime.BedtimeOfferCard(bedtime, Modifier.padding(top = 16.dp))
         Spacer(Modifier.height(24.dp))
 
         TimerDial(timer.active, timer.fraction, timer.remainingMs)
@@ -145,6 +150,8 @@ fun TonightScreen(
                 )
             }
         }
+        Spacer(Modifier.height(12.dp))
+        com.kreativekoala.lullabyhaven.bedtime.BedtimeSettingsCard(bedtime)
         Spacer(Modifier.height(24.dp))
         // "Send feedback": one quick question (feedback/ExitFeedback.kt, exit_settings form).
         val feedbackContext = LocalContext.current

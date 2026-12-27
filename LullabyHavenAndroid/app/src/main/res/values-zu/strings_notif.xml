@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Ufuna isikhumbuzi sokulala?</string>
+    <string name="notif_bedtime_offer_body">Isaziso esisodwa imizuzu eyi-15 ngaphambi kuka-%1$s njalo ebusuku. Ungashintsha isikhathi noma usivale kuthebhu ethi Namhlanje ebusuku.</string>
+    <string name="notif_offer_remind_me">Ngikhumbuze</string>
+    <string name="notif_offer_not_now">Hhayi manje</string>
+    <string name="notif_bedtime_title">Isikhathi sokulala sesiseduze</string>
+    <string name="notif_bedtime_body">Thepha ukuze uqale i-%1$s ngesibali-sikhathi semizuzu engu-%2$d.</string>
+    <string name="notif_bedtime_setting">Isikhumbuzi sokulala</string>
+    <string name="notif_bedtime_time">Isikhathi sokulala</string>
+</resources>

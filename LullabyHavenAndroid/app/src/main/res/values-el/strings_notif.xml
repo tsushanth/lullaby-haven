@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Θέλετε υπενθύμιση για την ώρα του ύπνου;</string>
+    <string name="notif_bedtime_offer_body">Μία ειδοποίηση 15 λεπτά πριν από τις %1$s κάθε βράδυ. Μπορείτε να αλλάξετε την ώρα ή να την απενεργοποιήσετε στην καρτέλα Απόψε.</string>
+    <string name="notif_offer_remind_me">Υπενθύμισέ μου</string>
+    <string name="notif_offer_not_now">Όχι τώρα</string>
+    <string name="notif_bedtime_title">Σε λίγο ώρα για ύπνο</string>
+    <string name="notif_bedtime_body">Πατήστε για έναρξη: %1$s με χρονόμετρο %2$d λεπτών.</string>
+    <string name="notif_bedtime_setting">Υπενθύμιση ώρας ύπνου</string>
+    <string name="notif_bedtime_time">Ώρα ύπνου</string>
+</resources>

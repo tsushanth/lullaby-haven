@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">Gusto mo ba ng paalala sa oras ng tulog?</string>
+    <string name="notif_bedtime_offer_body">Isang notification 15 minuto bago ang %1$s gabi-gabi. Mababago mo ang oras o maio-off ito sa tab na Ngayong Gabi.</string>
+    <string name="notif_offer_remind_me">Paalalahanan ako</string>
+    <string name="notif_offer_not_now">Hindi muna</string>
+    <string name="notif_bedtime_title">Malapit na ang oras ng tulog</string>
+    <string name="notif_bedtime_body">I-tap para simulan ang %1$s na may %2$d-minutong timer.</string>
+    <string name="notif_bedtime_setting">Paalala sa oras ng tulog</string>
+    <string name="notif_bedtime_time">Oras ng tulog</string>
+</resources>

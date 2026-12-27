@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- proposed 2026-12-25, awaiting owner OK (machine translation of values/strings_notif.xml) -->
+    <string name="notif_bedtime_offer_title">የመኝታ ሰዓት ማስታወሻ ይፈልጋሉ?</string>
+    <string name="notif_bedtime_offer_body">በየምሽቱ ከ%1$s 15 ደቂቃ በፊት አንድ ማሳወቂያ። ሰዓቱን በ«ዛሬ ምሽት» ትር ላይ መቀየር ወይም ማጥፋት ይችላሉ።</string>
+    <string name="notif_offer_remind_me">አስታውሰኝ</string>
+    <string name="notif_offer_not_now">አሁን አይደለም</string>
+    <string name="notif_bedtime_title">የመኝታ ሰዓት ቀርቧል</string>
+    <string name="notif_bedtime_body">%1$sን በ%2$d ደቂቃ ሰዓት ቆጣሪ ለመጀመር መታ ያድርጉ።</string>
+    <string name="notif_bedtime_setting">የመኝታ ሰዓት ማስታወሻ</string>
+    <string name="notif_bedtime_time">የመኝታ ሰዓት</string>
+</resources>
