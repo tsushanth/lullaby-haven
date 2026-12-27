@@ -76,6 +76,7 @@ class StoryPlayerViewModel @Inject constructor(
      */
     fun playStory(storyId: String) {
         val story = storyRepository.story(storyId) ?: run {
+            com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.STORY_LOAD_FAILED)
             _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Story not found")
             return
         }
@@ -89,6 +90,8 @@ class StoryPlayerViewModel @Inject constructor(
                     playerManager.play(storyId, file.toURI().toString(), story.title)
                 }
                 .onFailure { e ->
+                    // Failure counts: narration did not load (network, quota, backend down). No error text is sent.
+                    com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.STORY_LOAD_FAILED)
                     RatingKit.reportError()
                     _narrationState.value = NarrationUiState(
                         NarrationStatus.FAILED,

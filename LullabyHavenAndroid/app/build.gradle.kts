@@ -30,8 +30,8 @@ android {
         applicationId = "com.kreativekoala.lullabyhaven"
         minSdk = 26
         targetSdk = 36
-        versionCode = 23
-        versionName = "1.2.18"
+        versionCode = 24
+        versionName = "1.2.19"
         // Check-in questions (feedback/ExitFeedback.kt): the per-app key for the lifecycle server. Blank = nothing is sent.
         // Release: ORG_GRADLE_PROJECT_exitFeedbackKey="$(security find-generic-password -s LIFECYCLE_KEY_LULLABYHAVEN -a app-lifecycle -w)"
         buildConfigField("String", "EXIT_FEEDBACK_KEY", "\"${(project.findProperty("exitFeedbackKey") as String?) ?: ""}\"")
