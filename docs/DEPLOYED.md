@@ -122,3 +122,6 @@
 - Track after commit: production 1.2.0 [4] inProgress 0.2; 1.1.0 [3] completed.
 - Content: UI in 27 languages + per-app language list. Stories and narration remain English.
 - Rollback: halt the rollout, or re-upload versionCode 3 as the completed release via the Play API.
+
+
+| 2026-12-27 | 1.2.20 | 25 | Production completed 100% (edit 07663802769443203001; read back = 25 only; previous 24). Enjoying? waits 3 days after a Yes (was 14; owner 2026-12-27) via RatingKit-Android master be20d12 (#19); no wording change. PR #71; built from a tree identical to main; `:app:testDebugUnitTest :app:bundleRelease` passed, R8 as configured. Release note: "Small fixes and improvements." | 005d0a3a82 | ca0f5d5d284e917e38bcd16350a54694a3237bb20be4cd4f66acc11809ccd412 |
