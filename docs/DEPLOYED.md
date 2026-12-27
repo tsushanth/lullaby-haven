@@ -1,5 +1,13 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## Android 1.2.19 (24) 2026-12-26: production completed 100% (failure counts)
+
+- Ships #69 (squash `35ea588`): fe_story_load_failed, fe_voice_recorded / fe_voice_record_fail (voice recording screen is not reachable from navigation yet).
+- Built from origin/main `35ea588` (tree-identical), R8 on, signed. Unit tests passed in the same build. AAB sha256 83a4c4f39d00d823c983cd2aa5471f09a445524b0dbd71643b69ef31bf59efec.
+- Play edit `10871749503293848959`. Read back: production 1.2.19 (24) completed, the only production release.
+- S22 test on the `.prtest` copy (uninstalled after): package-only network block, story narration failed, fe_story_load_failed.robot.prtest arrived after network restore.
+- Privacy: kreative-koala-legal #359.
+
 ## Android 1.2.18 (23) 2026-12-26: production completed 100% (bedtime reminder)
 
 - Ships #65 (squash `151ccb1`, owner approved the wording 26 Dec): optional bedtime reminder, offered on Tonight after a finished timer (no ask at launch), switch + time in Settings. Notice: "Bedtime soon" / "Tap to start Rain with a 15-minute timer."
