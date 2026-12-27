@@ -92,6 +92,8 @@ class SoundMixer @Inject constructor(
     fun start() {
         if (_state.value.activeKinds.isEmpty()) return
         if (!requestFocus()) return
+        // Feature counter: a sound mix starts playing (from paused only; level changes while playing are not counted).
+        if (_state.value.paused) com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("mix_started")
         _state.value = _state.value.copy(paused = false)
         ContextCompat.startForegroundService(context, Intent(context, SoundService::class.java))
         scope.launch { _state.value.activeKinds.forEach { prepareTrack(it) } }

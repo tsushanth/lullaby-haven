@@ -81,6 +81,7 @@ class PlayerManager @Inject constructor(
                 // A story heard to the end. Usually the screen is off, so only remember it; Tonight asks later (a night
                 // session is kept until the first daytime open, see NightSuccess).
                 if (playbackState == Player.STATE_ENDED) {
+                    com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_finished")
                     com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                     com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "story_finished")
                 }
@@ -107,6 +108,8 @@ class PlayerManager @Inject constructor(
     fun play(storyId: String, uri: String, title: String? = null) {
         connectToService()
         if (_state.value.currentStoryId != storyId) {
+            // Feature counter: a story was started (no story id or title is sent).
+            com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_played")
             val item = MediaItem.Builder()
                 .setUri(uri)
                 .setMediaMetadata(

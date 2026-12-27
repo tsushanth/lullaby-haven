@@ -72,6 +72,7 @@ class SleepTimer @Inject constructor(
 
     fun start(durationMs: Long) {
         cancel()
+        com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("timer_started")
         val total = durationMs.coerceAtLeast(1_000L)
         val fade = SleepTimerMath.fadeWindowMs(total)
         val endAt = SystemClock.elapsedRealtime() + total
@@ -88,6 +89,7 @@ class SleepTimer @Inject constructor(
             }
             // The timer faded something out as asked: a completed session. (A story that already ended was counted there.)
             if (mixer.state.value.isPlaying || player.state.value.isPlaying) {
+                com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("timer_finished")
                 com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                 com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "timer_finished")
                 recordForBedtime(total)
