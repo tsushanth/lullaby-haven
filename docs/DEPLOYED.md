@@ -1,5 +1,13 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## Android 1.2.17 (22) 2026-12-26: production completed 100% (feature counters)
+
+- Uploaded through the Play edit API (edit 03798562694889337554) on the owner's low-usage straight-to-100% rule. Read back after the commit: production 1.2.17 (22) completed, the only production release. Release note (en-US): "Improvements and fixes."
+- Ships #66 (squash `56e9eaa`): id-free feature counters `fe_<name>` (screen_home/sounds/stories/story_player, mix_started, story_played, story_finished, timer_started, timer_finished) through the existing lifecycle endpoint (app_lifecycle.prompt_counters, family pulse). No install id, no story id or title, no new UI text. Privacy page: kreativekoala.llc/privacy (kreative-koala-legal #313/#314).
+- Source: detached worktree of origin/main `56e9eaa` (tree `7a339b59`, identical to the built tree), `:app:testReleaseUnitTest :app:bundleRelease` built against private copies of RatingKit/UserSignalKit/PaywallKit (rule 10, repo settings unchanged). Kit classes checked inside the AAB. AAB sha256 `7ae4e85fc3a65679176eddd7947c5690a190ed6302565b144084152a2a66b84b` (as returned by Play).
+- Device (Pixel 9): non-debuggable `.prtest` package-rename build, fresh install: timer 15 min, Rain on/off, Stories, a story narrated. Rows on the server (tagged .robot.prtest): fe_screen_home, fe_screen_sounds, fe_screen_stories, fe_screen_story_player, fe_mix_started, fe_timer_started, fe_story_played, fe_story_finished, plus act_first_open/act_core_done. .prtest uninstalled afterwards.
+- Rollback: Play cannot lower a completed rollout; fix forward as 23.
+
 ## 2026-12-19 Android 1.2.6 (11) submitted to Play production
 
 - Full rollout requested with ERROR_IF_IN_REVIEW. The production track returned completed for build 11. Google review and storefront availability are separate.
