@@ -46,6 +46,7 @@ fun VoiceRecordingScreen(
 
     var isRecording by remember { mutableStateOf(false) }
     val recorder = remember { VoiceRecorder(context) }
+    var startedAt by remember { mutableStateOf(0L) }
 
     DisposableEffect(Unit) {
         onDispose { if (isRecording) recorder.cancel() }
@@ -80,10 +81,21 @@ fun VoiceRecordingScreen(
                     if (isRecording) {
                         val file = recorder.stop()
                         isRecording = false
+                        // Failure counts: a usable sample (non-empty, long enough) or a failed recording. No audio is sent.
+                        com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(
+                            com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.voiceRecording(file?.length(), System.currentTimeMillis() - startedAt)
+                        )
                         if (file != null) onRecorded(file)
                     } else {
-                        recorder.start()
-                        isRecording = true
+                        try {
+                            recorder.start()
+                            startedAt = System.currentTimeMillis()
+                            isRecording = true
+                        } catch (e: Exception) {
+                            // The microphone could not start (busy or unavailable): count it instead of crashing.
+                            recorder.cancel()
+                            com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.VOICE_RECORD_FAIL)
+                        }
                     }
                 }) {
                     Icon(
