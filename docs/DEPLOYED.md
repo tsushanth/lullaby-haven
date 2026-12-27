@@ -1,5 +1,13 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## Android 1.2.18 (23) 2026-12-26: production completed 100% (bedtime reminder)
+
+- Ships #65 (squash `151ccb1`, owner approved the wording 26 Dec): optional bedtime reminder, offered on Tonight after a finished timer (no ask at launch), switch + time in Settings. Notice: "Bedtime soon" / "Tap to start Rain with a 15-minute timer."
+- Built from origin/main `151ccb1` with private kit copies (rule 10), R8 on, signed. Unit tests passed in the same build.
+- Play edit `10264077247095301431`. Read back: production 1.2.18 (23) completed, the only production release. Rollback: fix forward as 24.
+- Pixel 9 test on the non-debuggable `.prtest` copy (uninstalled after): no ask at launch; offer "Want a bedtime reminder?" after a 15-min timer finished; Remind me -> permission; bedtime 9:55 PM posted the notice; switch off cancelled the alarm.
+- Privacy: kreativekoala.llc/privacy section 18 (kreative-koala-legal #333/#334).
+
 ## Android 1.2.17 (22) 2026-12-26: production completed 100% (feature counters)
 
 - Uploaded through the Play edit API (edit 03798562694889337554) on the owner's low-usage straight-to-100% rule. Read back after the commit: production 1.2.17 (22) completed, the only production release. Release note (en-US): "Improvements and fixes."
