@@ -59,4 +59,14 @@
     <string name="notif_playing">Spiller av sovelyder</string>
     <string name="notif_stop">Stopp</string>
     <string name="feedback_send">Send tilbakemelding</string>
+    <string name="narration_offline">Kunne ikke laste inn opplesningen. Sjekk internettforbindelsen og prøv igjen.</string>
+    <string name="narration_limit">Du har nådd dagens grense for opplesninger. Historier du allerede har spilt av, fungerer fortsatt. Prøv nye i morgen.</string>
+    <string name="narration_busy">Opplesningstjenesten er opptatt akkurat nå. Prøv igjen om noen minutter.</string>
+    <string name="narration_playback_failed">Denne opplesningen kunne ikke spilles av. Trykk på Prøv igjen for å laste den ned på nytt.</string>
+    <string name="story_not_found">Denne historien er ikke lenger tilgjengelig. Gå tilbake og velg en annen.</string>
+    <string name="action_try_again">Prøv igjen</string>
+    <string name="sounds_audio_busy">Lyder kan ikke starte mens en annen app bruker lyd, for eksempel en samtale. Prøv igjen når den er ferdig.</string>
+    <string name="sounds_start_failed">En lyd kunne ikke starte på denne telefonen. Sett på pause og spill av igjen.</string>
+    <string name="bedtime_notif_denied">Varsler er slått av for Lullaby Haven, så påminnelsen kan ikke vises. Slå dem på i Innstillinger på telefonen.</string>
+    <string name="feedback_no_email">Fant ingen e-postapp. Skriv til oss på %1$s.</string>
 </resources>

@@ -58,4 +58,14 @@
     <string name="notif_playing">Slaapgeluiden worden afgespeeld</string>
     <string name="notif_stop">Stop</string>
     <string name="feedback_send">Feedback sturen</string>
+    <string name="narration_offline">Kan de vertelling niet laden. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="narration_limit">Je hebt de limiet voor vertellingen van vandaag bereikt. Verhalen die je al hebt afgespeeld, werken nog steeds. Probeer morgen nieuwe.</string>
+    <string name="narration_busy">De vertelservice is nu druk. Probeer het over een paar minuten opnieuw.</string>
+    <string name="narration_playback_failed">Deze vertelling kan niet worden afgespeeld. Tik op Opnieuw proberen om hem opnieuw te downloaden.</string>
+    <string name="story_not_found">Dit verhaal is niet meer beschikbaar. Ga terug en kies een ander verhaal.</string>
+    <string name="action_try_again">Opnieuw proberen</string>
+    <string name="sounds_audio_busy">Geluiden kunnen niet starten terwijl een andere app audio gebruikt, zoals bij een gesprek. Probeer het opnieuw als dat voorbij is.</string>
+    <string name="sounds_start_failed">Een geluid kan niet starten op deze telefoon. Pauzeer en speel opnieuw af.</string>
+    <string name="bedtime_notif_denied">Meldingen staan uit voor Lullaby Haven, dus de herinnering kan niet worden getoond. Zet ze aan in de Instellingen van je telefoon.</string>
+    <string name="feedback_no_email">Geen e-mailapp gevonden. Schrijf ons op %1$s.</string>
 </resources>

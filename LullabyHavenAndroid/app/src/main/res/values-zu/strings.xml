@@ -59,4 +59,14 @@
     <string name="notif_playing">Kudlala imisindo yokulala</string>
     <string name="notif_stop">Misa</string>
     <string name="feedback_send">Thumela impendulo</string>
+    <string name="narration_offline">Ayikwazanga ukulayisha ukulandisa. Hlola ukuxhumeka kwakho ku-inthanethi bese uzama futhi.</string>
+    <string name="narration_limit">Ufinyelele umkhawulo wokulandisa wanamuhla. Izindaba osuzidlalile zisasebenza. Zama ezintsha kusasa.</string>
+    <string name="narration_busy">Isevisi yokulandisa imatasa njengamanje. Zama futhi emizuzwini embalwa.</string>
+    <string name="narration_playback_failed">Lokhu kulandisa akukwazanga ukudlalwa. Thepha Zama futhi ukuze ukulande kabusha.</string>
+    <string name="story_not_found">Le ndaba ayisatholakali. Buyela emuva ukhethe enye.</string>
+    <string name="action_try_again">Zama futhi</string>
+    <string name="sounds_audio_busy">Imisindo ayikwazi ukuqala uma enye i-app isebenzisa umsindo, njengekholi. Zama futhi uma isiphelile.</string>
+    <string name="sounds_start_failed">Omunye umsindo awukwazanga ukuqala kule foni. Misa kancane bese udlala futhi.</string>
+    <string name="bedtime_notif_denied">Izaziso zivaliwe ku-Lullaby Haven, ngakho isikhumbuzi asikwazi ukuvela. Zivule kokuthi Amasethingi kwefoni yakho.</string>
+    <string name="feedback_no_email">Ayikho i-app ye-imeyili etholakele. Sibhalele ku-%1$s.</string>
 </resources>

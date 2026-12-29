@@ -58,4 +58,14 @@
     <string name="notif_playing">กำลังเล่นเสียงสำหรับนอนหลับ</string>
     <string name="notif_stop">หยุด</string>
     <string name="feedback_send">ส่งความคิดเห็น</string>
+    <string name="narration_offline">โหลดเสียงเล่าเรื่องไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="narration_limit">คุณใช้เสียงเล่าเรื่องครบจำนวนของวันนี้แล้ว นิทานที่เคยเล่นแล้วยังฟังได้ตามปกติ ลองเรื่องใหม่ได้พรุ่งนี้</string>
+    <string name="narration_busy">บริการเสียงเล่าเรื่องไม่ว่างในขณะนี้ ลองอีกครั้งในอีกสักครู่</string>
+    <string name="narration_playback_failed">เล่นเสียงเล่าเรื่องนี้ไม่ได้ แตะ ลองอีกครั้ง เพื่อดาวน์โหลดใหม่</string>
+    <string name="story_not_found">นิทานเรื่องนี้ไม่มีให้บริการแล้ว กลับไปเลือกเรื่องอื่น</string>
+    <string name="action_try_again">ลองอีกครั้ง</string>
+    <string name="sounds_audio_busy">เปิดเสียงไม่ได้ขณะที่แอปอื่นกำลังใช้เสียงอยู่ เช่น การโทร ลองอีกครั้งเมื่อจบแล้ว</string>
+    <string name="sounds_start_failed">เปิดเสียงบนโทรศัพท์เครื่องนี้ไม่ได้ หยุดชั่วคราวแล้วเล่นอีกครั้ง</string>
+    <string name="bedtime_notif_denied">การแจ้งเตือนของ Lullaby Haven ปิดอยู่ จึงแสดงการเตือนไม่ได้ เปิดได้ในการตั้งค่าของโทรศัพท์</string>
+    <string name="feedback_no_email">ไม่พบแอปอีเมล เขียนถึงเราได้ที่ %1$s</string>
 </resources>

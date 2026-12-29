@@ -18,6 +18,8 @@ class NightViewModel @Inject constructor(
 ) : ViewModel() {
     val mix: StateFlow<MixerState> = mixer.state
     val timerState: StateFlow<SleepTimerState> = timer.state
+    /** Messages from the mixer when Play could not start (string resource ids). */
+    val notices = mixer.notices
 
     fun toggleSound(kind: SoundKind) {
         val on = mixer.state.value.levels.containsKey(kind)

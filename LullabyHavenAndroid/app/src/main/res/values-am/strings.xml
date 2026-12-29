@@ -59,4 +59,14 @@
     <string name="notif_playing">የእንቅልፍ ድምፆች እየተጫወቱ ነው</string>
     <string name="notif_stop">አቁም</string>
     <string name="feedback_send">አስተያየት ላክ</string>
+    <string name="narration_offline">ትረካውን መጫን አልተቻለም። የበይነመረብ ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።</string>
+    <string name="narration_limit">የዛሬውን የትረካ ገደብ ደርሰዋል። አስቀድመው ያጫወቷቸው ታሪኮች አሁንም ይሰራሉ። አዳዲሶችን ነገ ይሞክሩ።</string>
+    <string name="narration_busy">የትረካ አገልግሎቱ አሁን ተጨናንቋል። ከጥቂት ደቂቃዎች በኋላ እንደገና ይሞክሩ።</string>
+    <string name="narration_playback_failed">ይህን ትረካ ማጫወት አልተቻለም። እንደገና ለማውረድ «እንደገና ይሞክሩ»ን ይንኩ።</string>
+    <string name="story_not_found">ይህ ታሪክ ከአሁን በኋላ አይገኝም። ወደ ኋላ ተመልሰው ሌላ ይምረጡ።</string>
+    <string name="action_try_again">እንደገና ይሞክሩ</string>
+    <string name="sounds_audio_busy">ሌላ መተግበሪያ ድምጽ እየተጠቀመ እያለ (ለምሳሌ ጥሪ) ድምጾች መጀመር አይችሉም። ሲያልቅ እንደገና ይሞክሩ።</string>
+    <string name="sounds_start_failed">በዚህ ስልክ ላይ አንድ ድምጽ መጀመር አልቻለም። ባለበት ያቁሙና እንደገና ያጫውቱ።</string>
+    <string name="bedtime_notif_denied">ለLullaby Haven ማሳወቂያዎች ጠፍተዋል፣ ስለዚህ አስታዋሹ ሊታይ አይችልም። በስልክዎ ቅንብሮች ውስጥ ያብሯቸው።</string>
+    <string name="feedback_no_email">ምንም የኢሜይል መተግበሪያ አልተገኘም። በ%1$s ይጻፉልን።</string>
 </resources>

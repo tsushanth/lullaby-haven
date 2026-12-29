@@ -43,6 +43,11 @@ fun formatMinuteOfDay(c: Context, minute: Int): String {
     return android.text.format.DateFormat.getTimeFormat(c).format(cal.time)
 }
 
+/** Turned on, but the app's notifications are blocked in phone settings: the reminder would never show, so say so. */
+private fun warnIfBlocked(c: Context) {
+    if (!BedtimeReminder.canPost(c)) com.kreativekoala.lullabyhaven.ui.TapFeedback.show(c, R.string.bedtime_notif_denied)
+}
+
 /** Shared state for the offer card and the settings card on Tonight, so turning it on in one shows in the other. */
 class BedtimeUiState(c: Context) {
     private val prefs = BedtimePrefs(c)
@@ -70,6 +75,7 @@ fun BedtimeOfferCard(state: BedtimeUiState, modifier: Modifier = Modifier) {
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         NotifEvents.permission(granted, "offer")
         if (granted) BedtimeReminder.setEnabled(c, true) else BedtimePrefs(c).offerDone = true
+        if (!granted) com.kreativekoala.lullabyhaven.ui.TapFeedback.show(c, R.string.bedtime_notif_denied)
         state.refresh(c)
     }
     if (!state.offerVisible) return
@@ -84,7 +90,7 @@ fun BedtimeOfferCard(state: BedtimeUiState, modifier: Modifier = Modifier) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 Button(onClick = {
                     if (BedtimeReminder.needsRuntimePermission(c)) launcher.launch(Manifest.permission.POST_NOTIFICATIONS)
-                    else { BedtimeReminder.setEnabled(c, true); state.refresh(c) }
+                    else { BedtimeReminder.setEnabled(c, true); warnIfBlocked(c); state.refresh(c) }
                 }) { Text(stringResource(R.string.notif_offer_remind_me)) }
                 TextButton(onClick = { BedtimePrefs(c).offerDone = true; state.refresh(c) }) {
                     Text(stringResource(R.string.notif_offer_not_now))
@@ -101,6 +107,8 @@ fun BedtimeSettingsCard(state: BedtimeUiState, modifier: Modifier = Modifier) {
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         NotifEvents.permission(granted, "settings")
         if (granted) BedtimeReminder.setEnabled(c, true)
+        // Denied (or denied for good, when the system no longer even asks): the switch stays off, so say why.
+        else com.kreativekoala.lullabyhaven.ui.TapFeedback.show(c, R.string.bedtime_notif_denied)
         state.refresh(c)
     }
     Card(modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
@@ -111,7 +119,7 @@ fun BedtimeSettingsCard(state: BedtimeUiState, modifier: Modifier = Modifier) {
                     .heightIn(min = 48.dp)
                     .toggleable(value = state.enabled, role = Role.Switch) { on ->
                         if (on && BedtimeReminder.needsRuntimePermission(c)) launcher.launch(Manifest.permission.POST_NOTIFICATIONS)
-                        else { BedtimeReminder.setEnabled(c, on); state.refresh(c) }
+                        else { BedtimeReminder.setEnabled(c, on); if (on) warnIfBlocked(c); state.refresh(c) }
                     }
                     .padding(vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,

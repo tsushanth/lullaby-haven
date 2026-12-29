@@ -58,4 +58,14 @@
     <string name="notif_playing">Uyku sesleri çalıyor</string>
     <string name="notif_stop">Durdur</string>
     <string name="feedback_send">Geri bildirim gönder</string>
+    <string name="narration_offline">Anlatım yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="narration_limit">Bugünkü anlatım sınırına ulaştınız. Daha önce oynattığınız hikayeler çalışmaya devam eder. Yenilerini yarın deneyin.</string>
+    <string name="narration_busy">Anlatım hizmeti şu anda yoğun. Birkaç dakika sonra tekrar deneyin.</string>
+    <string name="narration_playback_failed">Bu anlatım oynatılamadı. Yeniden indirmek için Tekrar dene\'ye dokunun.</string>
+    <string name="story_not_found">Bu hikaye artık mevcut değil. Geri dönüp başka bir tane seçin.</string>
+    <string name="action_try_again">Tekrar dene</string>
+    <string name="sounds_audio_busy">Başka bir uygulama sesi kullanırken (ör. bir arama) sesler başlatılamaz. Bittiğinde tekrar deneyin.</string>
+    <string name="sounds_start_failed">Bu telefonda bir ses başlatılamadı. Duraklatıp tekrar oynatın.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven bildirimleri kapalı olduğu için hatırlatıcı gösterilemiyor. Bildirimleri telefonunuzun Ayarlar bölümünden açın.</string>
+    <string name="feedback_no_email">E-posta uygulaması bulunamadı. Bize %1$s adresinden yazın.</string>
 </resources>

@@ -58,4 +58,14 @@
     <string name="notif_playing">Αναπαραγωγή ήχων ύπνου</string>
     <string name="notif_stop">Διακοπή</string>
     <string name="feedback_send">Αποστολή σχολίων</string>
+    <string name="narration_offline">Δεν ήταν δυνατή η φόρτωση της αφήγησης. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</string>
+    <string name="narration_limit">Φτάσατε το σημερινό όριο αφηγήσεων. Οι ιστορίες που έχετε ήδη ακούσει εξακολουθούν να λειτουργούν. Δοκιμάστε νέες αύριο.</string>
+    <string name="narration_busy">Η υπηρεσία αφήγησης είναι απασχολημένη αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγα λεπτά.</string>
+    <string name="narration_playback_failed">Δεν ήταν δυνατή η αναπαραγωγή αυτής της αφήγησης. Πατήστε «Δοκιμάστε ξανά» για να την κατεβάσετε ξανά.</string>
+    <string name="story_not_found">Αυτή η ιστορία δεν είναι πλέον διαθέσιμη. Επιστρέψτε και επιλέξτε μια άλλη.</string>
+    <string name="action_try_again">Δοκιμάστε ξανά</string>
+    <string name="sounds_audio_busy">Οι ήχοι δεν μπορούν να ξεκινήσουν όσο μια άλλη εφαρμογή χρησιμοποιεί τον ήχο, π.χ. μια κλήση. Δοκιμάστε ξανά όταν τελειώσει.</string>
+    <string name="sounds_start_failed">Δεν ήταν δυνατή η έναρξη ενός ήχου σε αυτό το τηλέφωνο. Πατήστε παύση και αναπαραγωγή ξανά.</string>
+    <string name="bedtime_notif_denied">Οι ειδοποιήσεις είναι απενεργοποιημένες για το Lullaby Haven, οπότε η υπενθύμιση δεν μπορεί να εμφανιστεί. Ενεργοποιήστε τις στις Ρυθμίσεις του τηλεφώνου σας.</string>
+    <string name="feedback_no_email">Δεν βρέθηκε εφαρμογή email. Γράψτε μας στο %1$s.</string>
 </resources>

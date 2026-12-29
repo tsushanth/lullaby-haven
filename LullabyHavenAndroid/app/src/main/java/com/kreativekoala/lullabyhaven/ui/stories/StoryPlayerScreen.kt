@@ -100,12 +100,19 @@ fun StoryPlayerScreen(
                     )
                 }
                 NarrationStatus.FAILED -> {
+                    val failure = narrationState.failure ?: NarrationFailure.OTHER
                     Text(
-                        stringResource(R.string.narration_unavailable),
+                        stringResource(narrationFailureText(failure)),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.error,
                         modifier = Modifier.padding(top = 24.dp)
                     )
+                    // Every failure but a missing story can be tried again; before this the screen was a dead end.
+                    if (failure != NarrationFailure.NOT_FOUND) {
+                        OutlinedButton(onClick = { viewModel.playStory(storyId) }, modifier = Modifier.padding(top = 12.dp)) {
+                            Text(stringResource(R.string.action_try_again))
+                        }
+                    }
                 }
                 NarrationStatus.READY -> {
                     Slider(
@@ -159,4 +166,14 @@ fun StoryPlayerScreen(
             }
         }
     }
+}
+
+/** What the person is told for each narration failure: what happened and what to do next. */
+internal fun narrationFailureText(failure: NarrationFailure): Int = when (failure) {
+    NarrationFailure.OFFLINE -> R.string.narration_offline
+    NarrationFailure.DAILY_LIMIT -> R.string.narration_limit
+    NarrationFailure.BUSY -> R.string.narration_busy
+    NarrationFailure.NOT_FOUND -> R.string.story_not_found
+    NarrationFailure.PLAYBACK -> R.string.narration_playback_failed
+    NarrationFailure.OTHER -> R.string.narration_unavailable
 }

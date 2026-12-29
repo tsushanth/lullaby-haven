@@ -58,4 +58,14 @@
     <string name="notif_playing">Memutar suara tidur</string>
     <string name="notif_stop">Berhenti</string>
     <string name="feedback_send">Kirim masukan</string>
+    <string name="narration_offline">Tidak dapat memuat narasi. Periksa koneksi internet Anda, lalu coba lagi.</string>
+    <string name="narration_limit">Anda telah mencapai batas narasi hari ini. Cerita yang sudah pernah diputar tetap bisa didengar. Coba cerita baru besok.</string>
+    <string name="narration_busy">Layanan narasi sedang sibuk. Coba lagi dalam beberapa menit.</string>
+    <string name="narration_playback_failed">Narasi ini tidak dapat diputar. Ketuk Coba lagi untuk mendownloadnya ulang.</string>
+    <string name="story_not_found">Cerita ini sudah tidak tersedia. Kembali dan pilih cerita lain.</string>
+    <string name="action_try_again">Coba lagi</string>
+    <string name="sounds_audio_busy">Suara tidak dapat dimulai saat aplikasi lain sedang menggunakan audio, seperti panggilan telepon. Coba lagi setelah selesai.</string>
+    <string name="sounds_start_failed">Suara tidak dapat dimulai di ponsel ini. Jeda, lalu putar lagi.</string>
+    <string name="bedtime_notif_denied">Notifikasi untuk Lullaby Haven nonaktif, jadi pengingat tidak dapat muncul. Aktifkan di Setelan ponsel Anda.</string>
+    <string name="feedback_no_email">Aplikasi email tidak ditemukan. Kirim email kepada kami di %1$s.</string>
 </resources>

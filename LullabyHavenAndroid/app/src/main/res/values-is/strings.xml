@@ -59,4 +59,14 @@
     <string name="notif_playing">Spila svefnhljóð</string>
     <string name="notif_stop">Stöðva</string>
     <string name="feedback_send">Senda ábendingu</string>
+    <string name="narration_offline">Ekki tókst að hlaða upplestrinum. Athugaðu nettenginguna og reyndu aftur.</string>
+    <string name="narration_limit">Þú hefur náð upplestrarhámarki dagsins. Sögur sem þú hefur þegar spilað virka áfram. Prófaðu nýjar á morgun.</string>
+    <string name="narration_busy">Upplestrarþjónustan er upptekin núna. Reyndu aftur eftir nokkrar mínútur.</string>
+    <string name="narration_playback_failed">Ekki tókst að spila þennan upplestur. Ýttu á Reyna aftur til að sækja hann aftur.</string>
+    <string name="story_not_found">Þessi saga er ekki lengur í boði. Farðu til baka og veldu aðra.</string>
+    <string name="action_try_again">Reyna aftur</string>
+    <string name="sounds_audio_busy">Ekki er hægt að spila hljóð á meðan annað forrit notar hljóðið, t.d. símtal. Reyndu aftur þegar því lýkur.</string>
+    <string name="sounds_start_failed">Ekki tókst að spila hljóð í þessum síma. Gerðu hlé og spilaðu aftur.</string>
+    <string name="bedtime_notif_denied">Slökkt er á tilkynningum fyrir Lullaby Haven svo áminningin birtist ekki. Kveiktu á þeim í Stillingum símans.</string>
+    <string name="feedback_no_email">Ekkert tölvupóstforrit fannst. Skrifaðu okkur á %1$s.</string>
 </resources>

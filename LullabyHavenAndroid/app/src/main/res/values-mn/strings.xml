@@ -59,4 +59,14 @@
     <string name="notif_playing">Нойрны дуу чимээ тоглуулж байна</string>
     <string name="notif_stop">Зогсоох</string>
     <string name="feedback_send">Санал хүсэлт илгээх</string>
+    <string name="narration_offline">Уншлагыг ачаалж чадсангүй. Интернэт холболтоо шалгаад дахин оролдоно уу.</string>
+    <string name="narration_limit">Та өнөөдрийн уншлагын хязгаарт хүрлээ. Өмнө нь тоглуулсан үлгэрүүд ажилласаар байна. Шинийг маргааш туршаарай.</string>
+    <string name="narration_busy">Уншлагын үйлчилгээ одоогоор завгүй байна. Хэдэн минутын дараа дахин оролдоно уу.</string>
+    <string name="narration_playback_failed">Энэ уншлагыг тоглуулж чадсангүй. Дахин татахын тулд «Дахин оролдох» дээр дарна уу.</string>
+    <string name="story_not_found">Энэ үлгэр боломжгүй болсон. Буцаж өөр үлгэр сонгоно уу.</string>
+    <string name="action_try_again">Дахин оролдох</string>
+    <string name="sounds_audio_busy">Өөр апп дуу ашиглаж байх үед, жишээ нь дуудлага, дуу эхлэх боломжгүй. Дууссаны дараа дахин оролдоно уу.</string>
+    <string name="sounds_start_failed">Энэ утсан дээр дуу эхэлж чадсангүй. Түр зогсоогоод дахин тоглуулна уу.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven-ий мэдэгдэл унтраастай байгаа тул сануулга харагдахгүй. Утасныхаа Тохиргоо хэсэгт асаана уу.</string>
+    <string name="feedback_no_email">Имэйлийн апп олдсонгүй. %1$s хаягаар бидэнд бичнэ үү.</string>
 </resources>

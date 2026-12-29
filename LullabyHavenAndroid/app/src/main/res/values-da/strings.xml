@@ -59,4 +59,14 @@
     <string name="notif_playing">Afspiller sovelyde</string>
     <string name="notif_stop">Stop</string>
     <string name="feedback_send">Send feedback</string>
+    <string name="narration_offline">Fortællingen kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen.</string>
+    <string name="narration_limit">Du har nået dagens grænse for fortællinger. Historier, du allerede har afspillet, virker stadig. Prøv nye i morgen.</string>
+    <string name="narration_busy">Fortællertjenesten har travlt lige nu. Prøv igen om et par minutter.</string>
+    <string name="narration_playback_failed">Denne fortælling kunne ikke afspilles. Tryk på Prøv igen for at downloade den igen.</string>
+    <string name="story_not_found">Denne historie er ikke længere tilgængelig. Gå tilbage, og vælg en anden.</string>
+    <string name="action_try_again">Prøv igen</string>
+    <string name="sounds_audio_busy">Lyde kan ikke starte, mens en anden app bruger lyden, f.eks. under et opkald. Prøv igen, når det er slut.</string>
+    <string name="sounds_start_failed">En lyd kunne ikke starte på denne telefon. Sæt på pause, og afspil igen.</string>
+    <string name="bedtime_notif_denied">Notifikationer er slået fra for Lullaby Haven, så påmindelsen kan ikke vises. Slå dem til under Indstillinger på din telefon.</string>
+    <string name="feedback_no_email">Der blev ikke fundet nogen mailapp. Skriv til os på %1$s.</string>
 </resources>

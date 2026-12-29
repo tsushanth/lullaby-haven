@@ -60,4 +60,14 @@
     <string name="notif_stop">Stop</string>
     <string name="feedback_send">Send feedback</string>
     <string name="app_version_line" translatable="false">v%1$s (%2$d)</string>
+    <string name="narration_offline">Couldn\'t load the narration. Check your internet connection and try again.</string>
+    <string name="narration_limit">You\'ve reached today\'s narration limit. Stories you already played still work. Try new ones tomorrow.</string>
+    <string name="narration_busy">The narration service is busy right now. Try again in a few minutes.</string>
+    <string name="narration_playback_failed">This narration couldn\'t be played. Tap Try again to download it again.</string>
+    <string name="story_not_found">This story isn\'t available anymore. Go back and pick another one.</string>
+    <string name="action_try_again">Try again</string>
+    <string name="sounds_audio_busy">Sounds can\'t start while another app is using audio, like a call. Try again when it ends.</string>
+    <string name="sounds_start_failed">A sound couldn\'t start on this phone. Pause and play again.</string>
+    <string name="bedtime_notif_denied">Notifications are off for Lullaby Haven, so the reminder can\'t show. Turn them on in your phone\'s Settings.</string>
+    <string name="feedback_no_email">No email app found. Write to us at %1$s.</string>
 </resources>

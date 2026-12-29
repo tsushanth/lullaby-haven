@@ -58,4 +58,14 @@
     <string name="notif_playing">Altatóhangok lejátszása</string>
     <string name="notif_stop">Leállítás</string>
     <string name="feedback_send">Visszajelzés küldése</string>
+    <string name="narration_offline">Nem sikerült betölteni a felolvasást. Ellenőrizd az internetkapcsolatot, és próbáld újra.</string>
+    <string name="narration_limit">Elérted a mai felolvasási korlátot. A már lejátszott mesék továbbra is működnek. Újakat holnap próbálhatsz.</string>
+    <string name="narration_busy">A felolvasási szolgáltatás most túlterhelt. Próbáld újra néhány perc múlva.</string>
+    <string name="narration_playback_failed">Ezt a felolvasást nem sikerült lejátszani. Koppints az Újrapróbálás gombra az újbóli letöltéshez.</string>
+    <string name="story_not_found">Ez a mese már nem érhető el. Lépj vissza, és válassz egy másikat.</string>
+    <string name="action_try_again">Újrapróbálás</string>
+    <string name="sounds_audio_busy">A hangok nem indulhatnak el, amíg egy másik alkalmazás használja a hangot, például hívás közben. Próbáld újra, ha véget ért.</string>
+    <string name="sounds_start_failed">Egy hangot nem sikerült elindítani ezen a telefonon. Szüneteltesd, majd indítsd el újra.</string>
+    <string name="bedtime_notif_denied">A Lullaby Haven értesítései ki vannak kapcsolva, ezért az emlékeztető nem jelenhet meg. Kapcsold be őket a telefon Beállítások menüjében.</string>
+    <string name="feedback_no_email">Nem található e-mail-alkalmazás. Írj nekünk ide: %1$s.</string>
 </resources>

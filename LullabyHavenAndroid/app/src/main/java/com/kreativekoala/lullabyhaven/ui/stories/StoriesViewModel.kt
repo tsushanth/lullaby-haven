@@ -43,10 +43,25 @@ class StoriesViewModel @Inject constructor(
 
 enum class NarrationStatus { LOADING, READY, FAILED }
 
+/** Why narration failed, so the screen can say what happened and what to do next. */
+enum class NarrationFailure { OFFLINE, DAILY_LIMIT, BUSY, NOT_FOUND, PLAYBACK, OTHER }
+
 data class NarrationUiState(
     val status: NarrationStatus = NarrationStatus.LOADING,
-    val errorMessage: String? = null
+    val errorMessage: String? = null,
+    val failure: NarrationFailure? = null
 )
+
+/** Maps a narration error to what the person is told. */
+internal fun narrationFailureOf(e: Throwable): NarrationFailure = when (e) {
+    is com.kreativekoala.lullabyhaven.data.NarrationLimitException -> NarrationFailure.DAILY_LIMIT
+    is com.kreativekoala.lullabyhaven.data.NarrationBackoffException -> NarrationFailure.BUSY
+    is java.net.UnknownHostException, is java.net.SocketTimeoutException, is java.net.ConnectException,
+    is javax.net.ssl.SSLException, is java.io.InterruptedIOException -> NarrationFailure.OFFLINE
+    is java.io.IOException -> NarrationFailure.OFFLINE
+    else -> if (e.message?.contains("HTTP 429") == true || e.message?.contains("HTTP 503") == true) NarrationFailure.BUSY
+    else NarrationFailure.OTHER
+}
 
 @HiltViewModel
 class StoryPlayerViewModel @Inject constructor(
@@ -74,10 +89,13 @@ class StoryPlayerViewModel @Inject constructor(
      * honest "narration unavailable" state rather than faking success -- it does NOT fall
      * back to a placeholder tone.
      */
+    private var shownStoryId: String? = null
+
     fun playStory(storyId: String) {
+        shownStoryId = storyId
         val story = storyRepository.story(storyId) ?: run {
             com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.STORY_LOAD_FAILED)
-            _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Story not found")
+            _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Story not found", NarrationFailure.NOT_FOUND)
             return
         }
 
@@ -95,9 +113,23 @@ class StoryPlayerViewModel @Inject constructor(
                     RatingKit.reportError()
                     _narrationState.value = NarrationUiState(
                         NarrationStatus.FAILED,
-                        e.message ?: "Narration is unavailable right now"
+                        e.message ?: "Narration is unavailable right now",
+                        narrationFailureOf(e)
                     )
                 }
+        }
+    }
+
+    init {
+        // The file loaded but would not play (damaged download): drop it and say so, instead of a Play button that does nothing.
+        viewModelScope.launch {
+            playerManager.state.collect { s ->
+                val failed = s.failedStoryId ?: return@collect
+                if (failed == shownStoryId && _narrationState.value.status == NarrationStatus.READY) {
+                    narrationRepository.discard(failed)
+                    _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Playback failed", NarrationFailure.PLAYBACK)
+                }
+            }
         }
     }
 

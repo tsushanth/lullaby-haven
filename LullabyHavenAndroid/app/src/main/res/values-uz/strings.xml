@@ -59,4 +59,14 @@
     <string name="notif_playing">Uyqu tovushlari ijro etilmoqda</string>
     <string name="notif_stop">To\'xtatish</string>
     <string name="feedback_send">Fikr yuborish</string>
+    <string name="narration_offline">Hikoya ovozini yuklab bo‘lmadi. Internet aloqasini tekshirib, qaytadan urining.</string>
+    <string name="narration_limit">Bugungi hikoya ovozi limitiga yetdingiz. Avval tinglagan hikoyalaringiz ishlayveradi. Yangilarini ertaga sinab ko‘ring.</string>
+    <string name="narration_busy">Hikoya ovozi xizmati hozir band. Bir necha daqiqadan keyin qaytadan urining.</string>
+    <string name="narration_playback_failed">Bu hikoya ovozini ijro etib bo‘lmadi. Uni qayta yuklab olish uchun “Qaytadan urinish” tugmasini bosing.</string>
+    <string name="story_not_found">Bu hikoya endi mavjud emas. Orqaga qayting va boshqasini tanlang.</string>
+    <string name="action_try_again">Qaytadan urinish</string>
+    <string name="sounds_audio_busy">Boshqa ilova audiodan foydalanayotganda (masalan, qo‘ng‘iroq paytida) tovushlar ishga tushmaydi. U tugagach, qaytadan urining.</string>
+    <string name="sounds_start_failed">Bu telefonda tovushni ishga tushirib bo‘lmadi. Pauza qilib, qayta ijro eting.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven uchun bildirishnomalar o‘chiq, shuning uchun eslatma chiqmaydi. Ularni telefon sozlamalarida yoqing.</string>
+    <string name="feedback_no_email">Email ilovasi topilmadi. Bizga %1$s manziliga yozing.</string>
 </resources>

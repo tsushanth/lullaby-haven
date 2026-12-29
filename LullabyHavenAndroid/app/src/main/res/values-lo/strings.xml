@@ -59,4 +59,14 @@
     <string name="notif_playing">ກຳລັງຫຼິ້ນສຽງກ່ອມນອນ</string>
     <string name="notif_stop">ຢຸດ</string>
     <string name="feedback_send">ສົ່ງຄຳຕິຊົມ</string>
+    <string name="narration_offline">ບໍ່ສາມາດໂຫຼດການບັນຍາຍໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດ ແລ້ວລອງໃໝ່.</string>
+    <string name="narration_limit">ທ່ານໃຊ້ການບັນຍາຍຄົບຈຳນວນຂອງມື້ນີ້ແລ້ວ. ນິທານທີ່ເຄີຍຫຼິ້ນແລ້ວຍັງໃຊ້ໄດ້ຢູ່. ລອງນິທານໃໝ່ມື້ອື່ນ.</string>
+    <string name="narration_busy">ບໍລິການບັນຍາຍກຳລັງຫຍຸ້ງຢູ່. ລອງໃໝ່ໃນອີກສອງສາມນາທີ.</string>
+    <string name="narration_playback_failed">ບໍ່ສາມາດຫຼິ້ນການບັນຍາຍນີ້ໄດ້. ແຕະ ລອງໃໝ່ ເພື່ອດາວໂຫຼດອີກຄັ້ງ.</string>
+    <string name="story_not_found">ນິທານນີ້ບໍ່ມີໃຫ້ແລ້ວ. ກັບຄືນ ແລ້ວເລືອກນິທານອື່ນ.</string>
+    <string name="action_try_again">ລອງໃໝ່</string>
+    <string name="sounds_audio_busy">ບໍ່ສາມາດເລີ່ມສຽງໄດ້ ໃນຂະນະທີ່ແອັບອື່ນກຳລັງໃຊ້ສຽງ ເຊັ່ນ: ການໂທ. ລອງໃໝ່ເມື່ອສິ້ນສຸດແລ້ວ.</string>
+    <string name="sounds_start_failed">ບໍ່ສາມາດເລີ່ມສຽງໃນໂທລະສັບນີ້ໄດ້. ຢຸດຊົ່ວຄາວ ແລ້ວຫຼິ້ນໃໝ່.</string>
+    <string name="bedtime_notif_denied">ການແຈ້ງເຕືອນຂອງ Lullaby Haven ຖືກປິດຢູ່ ຈຶ່ງບໍ່ສາມາດສະແດງການເຕືອນໄດ້. ເປີດມັນໃນການຕັ້ງຄ່າຂອງໂທລະສັບ.</string>
+    <string name="feedback_no_email">ບໍ່ພົບແອັບອີເມວ. ຂຽນຫາພວກເຮົາທີ່ %1$s.</string>
 </resources>

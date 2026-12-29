@@ -59,4 +59,14 @@
     <string name="notif_playing">सुत्ने आवाजहरू चलिरहेका छन्</string>
     <string name="notif_stop">रोक्नुहोस्</string>
     <string name="feedback_send">प्रतिक्रिया पठाउनुहोस्</string>
+    <string name="narration_offline">वाचन लोड गर्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
+    <string name="narration_limit">तपाईं आजको वाचन सीमामा पुग्नुभयो। पहिले नै बजाइएका कथाहरू अझै चल्छन्। नयाँ कथाहरू भोलि प्रयास गर्नुहोस्।</string>
+    <string name="narration_busy">वाचन सेवा अहिले व्यस्त छ। केही मिनेटपछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="narration_playback_failed">यो वाचन बजाउन सकिएन। फेरि डाउनलोड गर्न फेरि प्रयास गर्नुहोस् मा ट्याप गर्नुहोस्।</string>
+    <string name="story_not_found">यो कथा अब उपलब्ध छैन। पछाडि जानुहोस् र अर्को छान्नुहोस्।</string>
+    <string name="action_try_again">फेरि प्रयास गर्नुहोस्</string>
+    <string name="sounds_audio_busy">अर्को एपले अडियो प्रयोग गरिरहेको बेला, जस्तै कल, ध्वनिहरू सुरु हुन सक्दैनन्। त्यो सकिएपछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="sounds_start_failed">यो फोनमा एउटा ध्वनि सुरु हुन सकेन। पज गरेर फेरि बजाउनुहोस्।</string>
+    <string name="bedtime_notif_denied">Lullaby Haven का लागि सूचनाहरू बन्द छन्, त्यसैले रिमाइन्डर देखाउन सकिँदैन। आफ्नो फोनको सेटिङमा गएर तिनलाई खोल्नुहोस्।</string>
+    <string name="feedback_no_email">कुनै इमेल एप फेला परेन। हामीलाई %1$s मा लेख्नुहोस्।</string>
 </resources>

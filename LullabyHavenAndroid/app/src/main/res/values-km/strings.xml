@@ -59,4 +59,14 @@
     <string name="notif_playing">កំពុងចាក់សំឡេងសម្រាប់គេង</string>
     <string name="notif_stop">បញ្ឈប់</string>
     <string name="feedback_send">ផ្ញើមតិកែលម្អ</string>
+    <string name="narration_offline">មិនអាចផ្ទុកការនិទានបានទេ។ សូមពិនិត្យការតភ្ជាប់អ៊ីនធឺណិត ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="narration_limit">អ្នកបានប្រើការនិទានដល់កម្រិតសម្រាប់ថ្ងៃនេះហើយ។ រឿងដែលអ្នកបានចាក់រួចនៅតែដំណើរការ។ សូមសាកល្បងរឿងថ្មីនៅថ្ងៃស្អែក។</string>
+    <string name="narration_busy">សេវាកម្មនិទានកំពុងរវល់។ សូមព្យាយាមម្តងទៀតក្នុងរយៈពេលប៉ុន្មាននាទីទៀត។</string>
+    <string name="narration_playback_failed">មិនអាចចាក់ការនិទាននេះបានទេ។ ចុច «ព្យាយាមម្តងទៀត» ដើម្បីទាញយកវាម្តងទៀត។</string>
+    <string name="story_not_found">រឿងនេះលែងមានទៀតហើយ។ សូមត្រឡប់ក្រោយ ហើយជ្រើសរើសរឿងផ្សេង។</string>
+    <string name="action_try_again">ព្យាយាមម្តងទៀត</string>
+    <string name="sounds_audio_busy">សំឡេងមិនអាចចាប់ផ្តើមបានទេ ខណៈកម្មវិធីផ្សេងកំពុងប្រើសំឡេង ដូចជាការហៅទូរសព្ទ។ សូមព្យាយាមម្តងទៀតនៅពេលវាបញ្ចប់។</string>
+    <string name="sounds_start_failed">សំឡេងមួយមិនអាចចាប់ផ្តើមនៅលើទូរសព្ទនេះបានទេ។ សូមផ្អាក ហើយចាក់ម្តងទៀត។</string>
+    <string name="bedtime_notif_denied">ការជូនដំណឹងត្រូវបានបិទសម្រាប់ Lullaby Haven ដូច្នេះការរំលឹកមិនអាចបង្ហាញបានទេ។ សូមបើកវានៅក្នុងការកំណត់ទូរសព្ទរបស់អ្នក។</string>
+    <string name="feedback_no_email">រកមិនឃើញកម្មវិធីអ៊ីមែលទេ។ សូមសរសេរមកយើងតាម %1$s។</string>
 </resources>

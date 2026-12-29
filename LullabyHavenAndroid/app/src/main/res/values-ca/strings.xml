@@ -59,4 +59,14 @@
     <string name="notif_stop">Atura</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
     <string name="feedback_send">Envia comentaris</string>
+    <string name="narration_offline">No s\'ha pogut carregar la narració. Comprova la connexió a internet i torna-ho a provar.</string>
+    <string name="narration_limit">Has arribat al límit de narracions d\'avui. Les històries que ja has escoltat continuen funcionant. Prova\'n de noves demà.</string>
+    <string name="narration_busy">El servei de narració està ocupat ara mateix. Torna-ho a provar d\'aquí a uns minuts.</string>
+    <string name="narration_playback_failed">No s\'ha pogut reproduir aquesta narració. Toca Torna-ho a provar per baixar-la de nou.</string>
+    <string name="story_not_found">Aquesta història ja no està disponible. Torna enrere i tria\'n una altra.</string>
+    <string name="action_try_again">Torna-ho a provar</string>
+    <string name="sounds_audio_busy">Els sons no es poden iniciar mentre una altra app fa servir l\'àudio, com en una trucada. Torna-ho a provar quan acabi.</string>
+    <string name="sounds_start_failed">Un so no s\'ha pogut iniciar en aquest telèfon. Posa\'l en pausa i torna\'l a reproduir.</string>
+    <string name="bedtime_notif_denied">Les notificacions de Lullaby Haven estan desactivades, així que el recordatori no es pot mostrar. Activa-les a la Configuració del telèfon.</string>
+    <string name="feedback_no_email">No s\'ha trobat cap app de correu. Escriu-nos a %1$s.</string>
 </resources>

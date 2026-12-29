@@ -59,4 +59,14 @@
     <string name="notif_stop">Peata</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
     <string name="feedback_send">Saada tagasiside</string>
+    <string name="narration_offline">Jutustust ei õnnestunud laadida. Kontrolli internetiühendust ja proovi uuesti.</string>
+    <string name="narration_limit">Oled jõudnud tänase jutustuste piirini. Juba esitatud lood töötavad endiselt. Proovi uusi homme.</string>
+    <string name="narration_busy">Jutustamisteenus on praegu hõivatud. Proovi mõne minuti pärast uuesti.</string>
+    <string name="narration_playback_failed">Seda jutustust ei saanud esitada. Selle uuesti allalaadimiseks puuduta „Proovi uuesti”.</string>
+    <string name="story_not_found">See lugu pole enam saadaval. Mine tagasi ja vali mõni teine.</string>
+    <string name="action_try_again">Proovi uuesti</string>
+    <string name="sounds_audio_busy">Helisid ei saa käivitada, kui mõni teine rakendus kasutab heli, näiteks kõne ajal. Proovi uuesti, kui see lõpeb.</string>
+    <string name="sounds_start_failed">Heli ei õnnestunud selles telefonis käivitada. Peata ja esita uuesti.</string>
+    <string name="bedtime_notif_denied">Rakenduse Lullaby Haven märguanded on välja lülitatud, seega meeldetuletust ei saa kuvada. Lülita need sisse telefoni seadetes.</string>
+    <string name="feedback_no_email">E-posti rakendust ei leitud. Kirjuta meile aadressil %1$s.</string>
 </resources>

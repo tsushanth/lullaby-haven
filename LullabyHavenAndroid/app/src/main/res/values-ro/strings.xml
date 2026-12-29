@@ -58,4 +58,14 @@
     <string name="notif_playing">Se redau sunete pentru somn</string>
     <string name="notif_stop">Oprește</string>
     <string name="feedback_send">Trimite feedback</string>
+    <string name="narration_offline">Narațiunea nu s-a putut încărca. Verifică conexiunea la internet și încearcă din nou.</string>
+    <string name="narration_limit">Ai atins limita de narațiuni pentru azi. Poveștile pe care le-ai ascultat deja funcționează în continuare. Încearcă altele noi mâine.</string>
+    <string name="narration_busy">Serviciul de narațiune este ocupat acum. Încearcă din nou peste câteva minute.</string>
+    <string name="narration_playback_failed">Narațiunea nu a putut fi redată. Atinge Încearcă din nou pentru a o descărca iar.</string>
+    <string name="story_not_found">Povestea nu mai este disponibilă. Întoarce-te și alege alta.</string>
+    <string name="action_try_again">Încearcă din nou</string>
+    <string name="sounds_audio_busy">Sunetele nu pot porni cât timp altă aplicație folosește audio, de exemplu un apel. Încearcă din nou după ce se termină.</string>
+    <string name="sounds_start_failed">Un sunet nu a putut porni pe acest telefon. Pune pauză și redă din nou.</string>
+    <string name="bedtime_notif_denied">Notificările pentru Lullaby Haven sunt dezactivate, așa că mementoul nu poate apărea. Activează-le din Setările telefonului.</string>
+    <string name="feedback_no_email">Nu s-a găsit nicio aplicație de e-mail. Scrie-ne la %1$s.</string>
 </resources>

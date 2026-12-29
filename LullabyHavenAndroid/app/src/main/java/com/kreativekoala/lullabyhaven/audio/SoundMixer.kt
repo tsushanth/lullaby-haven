@@ -57,6 +57,13 @@ class SoundMixer @Inject constructor(
     private var focusRequest: AudioFocusRequest? = null
     private var duck = 1f
 
+    /**
+     * A message for the person when Play could not start sounds (another app holds audio, for example a call, or the
+     * phone refused to open an audio track). Collected by the Tonight and Sounds screens.
+     */
+    private val _notices = kotlinx.coroutines.flow.MutableSharedFlow<Int>(extraBufferCapacity = 1)
+    val notices: kotlinx.coroutines.flow.SharedFlow<Int> = _notices
+
     private val mixStore: MixStore = PrefsMixStore(context)
 
     // Restore last night's layers paused: nothing plays (and no foreground service starts) until Play.
@@ -84,19 +91,24 @@ class SoundMixer @Inject constructor(
             return
         }
         if (_state.value.paused) start()
-        scope.launch { prepareTrack(kind) }
+        scope.launch { prepareTrackOrSay(kind) }
         applyVolumes()
     }
 
     @Synchronized
     fun start() {
         if (_state.value.activeKinds.isEmpty()) return
-        if (!requestFocus()) return
+        if (!requestFocus()) {
+            // Play would otherwise do nothing at all: say why.
+            com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("mix_focus_denied")
+            _notices.tryEmit(com.kreativekoala.lullabyhaven.R.string.sounds_audio_busy)
+            return
+        }
         // Feature counter: a sound mix starts playing (from paused only; level changes while playing are not counted).
         if (_state.value.paused) com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("mix_started")
         _state.value = _state.value.copy(paused = false)
         ContextCompat.startForegroundService(context, Intent(context, SoundService::class.java))
-        scope.launch { _state.value.activeKinds.forEach { prepareTrack(it) } }
+        scope.launch { _state.value.activeKinds.forEach { prepareTrackOrSay(it) } }
         playTracks()
     }
 
@@ -123,6 +135,16 @@ class SoundMixer @Inject constructor(
      * holding the lock while rendering would freeze the UI. Two concurrent renders of the same kind
      * are possible but harmless: the first result stored wins.
      */
+    /** [prepareTrack], but a track the phone refuses to open is said, not a crash or a silent layer. */
+    private fun prepareTrackOrSay(kind: SoundKind) {
+        try {
+            prepareTrack(kind)
+        } catch (e: Exception) {
+            com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("mix_track_failed")
+            _notices.tryEmit(com.kreativekoala.lullabyhaven.R.string.sounds_start_failed)
+        }
+    }
+
     private fun prepareTrack(kind: SoundKind) {
         if (kind !in _state.value.activeKinds) return
         val pcm = buffers[kind] ?: SoundSynth.render(kind).let { buffers.putIfAbsent(kind, it) ?: it }

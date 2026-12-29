@@ -58,4 +58,14 @@
     <string name="notif_playing">Odtwarzanie dźwięków do snu</string>
     <string name="notif_stop">Zatrzymaj</string>
     <string name="feedback_send">Wyślij opinię</string>
+    <string name="narration_offline">Nie udało się wczytać narracji. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
+    <string name="narration_limit">Osiągnięto dzisiejszy limit narracji. Odtworzone już historie nadal działają. Nowe wypróbuj jutro.</string>
+    <string name="narration_busy">Usługa narracji jest teraz zajęta. Spróbuj ponownie za kilka minut.</string>
+    <string name="narration_playback_failed">Nie udało się odtworzyć tej narracji. Kliknij Spróbuj ponownie, aby pobrać ją jeszcze raz.</string>
+    <string name="story_not_found">Ta historia nie jest już dostępna. Wróć i wybierz inną.</string>
+    <string name="action_try_again">Spróbuj ponownie</string>
+    <string name="sounds_audio_busy">Dźwięki nie mogą się włączyć, gdy inna aplikacja używa audio, np. podczas połączenia. Spróbuj ponownie, gdy się zakończy.</string>
+    <string name="sounds_start_failed">Nie udało się włączyć dźwięku na tym telefonie. Wstrzymaj i odtwórz ponownie.</string>
+    <string name="bedtime_notif_denied">Powiadomienia z Lullaby Haven są wyłączone, więc przypomnienie się nie wyświetli. Włącz je w Ustawieniach telefonu.</string>
+    <string name="feedback_no_email">Nie znaleziono aplikacji pocztowej. Napisz do nas na adres %1$s.</string>
 </resources>

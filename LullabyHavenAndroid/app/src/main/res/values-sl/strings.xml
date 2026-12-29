@@ -59,4 +59,14 @@
     <string name="notif_stop">Ustavi</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
     <string name="feedback_send">Pošlji povratne informacije</string>
+    <string name="narration_offline">Pripovedi ni bilo mogoče naložiti. Preverite internetno povezavo in poskusite znova.</string>
+    <string name="narration_limit">Dosegli ste današnjo omejitev pripovedi. Zgodbe, ki ste jih že predvajali, še vedno delujejo. Nove poskusite jutri.</string>
+    <string name="narration_busy">Storitev pripovedovanja je trenutno zasedena. Poskusite znova čez nekaj minut.</string>
+    <string name="narration_playback_failed">Te pripovedi ni bilo mogoče predvajati. Tapnite Poskusi znova, da jo znova prenesete.</string>
+    <string name="story_not_found">Ta zgodba ni več na voljo. Vrnite se in izberite drugo.</string>
+    <string name="action_try_again">Poskusi znova</string>
+    <string name="sounds_audio_busy">Zvokov ni mogoče zagnati, ko zvok uporablja druga aplikacija, na primer klic. Poskusite znova, ko se konča.</string>
+    <string name="sounds_start_failed">Zvoka v tem telefonu ni bilo mogoče zagnati. Začasno ga ustavite in znova predvajajte.</string>
+    <string name="bedtime_notif_denied">Obvestila za Lullaby Haven so izklopljena, zato opomnika ni mogoče prikazati. Vklopite jih v nastavitvah telefona.</string>
+    <string name="feedback_no_email">Ni bilo mogoče najti e-poštne aplikacije. Pišite nam na %1$s.</string>
 </resources>

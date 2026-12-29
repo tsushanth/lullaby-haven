@@ -59,4 +59,14 @@
     <string name="notif_playing">အိပ်စက်ရေးအသံများ ဖွင့်နေသည်</string>
     <string name="notif_stop">ရပ်ရန်</string>
     <string name="feedback_send">အကြံပြုချက် ပို့ရန်</string>
+    <string name="narration_offline">ဇာတ်ကြောင်းပြောသံကို ဖွင့်၍မရပါ။ အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။</string>
+    <string name="narration_limit">ယနေ့အတွက် ဇာတ်ကြောင်းပြောသံ ကန့်သတ်ချက် ပြည့်သွားပါပြီ။ ဖွင့်ပြီးသား ပုံပြင်များကို ဆက်နားထောင်နိုင်ပါသည်။ ပုံပြင်အသစ်များကို မနက်ဖြန် စမ်းကြည့်ပါ။</string>
+    <string name="narration_busy">ဇာတ်ကြောင်းပြောသံ ဝန်ဆောင်မှု ယခု အလုပ်များနေပါသည်။ မိနစ်အနည်းငယ်အကြာတွင် ထပ်ကြိုးစားပါ။</string>
+    <string name="narration_playback_failed">ဤဇာတ်ကြောင်းပြောသံကို ဖွင့်၍မရပါ။ ထပ်မံဒေါင်းလုဒ်လုပ်ရန် ထပ်ကြိုးစားပါ ကို နှိပ်ပါ။</string>
+    <string name="story_not_found">ဤပုံပြင်ကို မရနိုင်တော့ပါ။ နောက်သို့ပြန်သွားပြီး အခြားတစ်ခုကို ရွေးပါ။</string>
+    <string name="action_try_again">ထပ်ကြိုးစားပါ</string>
+    <string name="sounds_audio_busy">ဖုန်းခေါ်ဆိုမှုကဲ့သို့ အခြားအက်ပ်က အသံကို သုံးနေစဉ် အသံများကို စတင်၍မရပါ။ ပြီးဆုံးသွားသောအခါ ထပ်ကြိုးစားပါ။</string>
+    <string name="sounds_start_failed">ဤဖုန်းတွင် အသံတစ်ခု စတင်၍မရပါ။ ခဏရပ်ပြီး ပြန်ဖွင့်ပါ။</string>
+    <string name="bedtime_notif_denied">Lullaby Haven အတွက် အကြောင်းကြားချက်များ ပိတ်ထားသောကြောင့် သတိပေးချက်ကို ပြ၍မရပါ။ ဖုန်း၏ ဆက်တင်များတွင် ဖွင့်ပါ။</string>
+    <string name="feedback_no_email">အီးမေးလ်အက်ပ် မတွေ့ပါ။ %1$s သို့ ကျွန်ုပ်တို့ထံ စာရေးပါ။</string>
 </resources>

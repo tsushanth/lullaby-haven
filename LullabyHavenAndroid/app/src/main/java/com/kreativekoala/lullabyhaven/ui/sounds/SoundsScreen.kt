@@ -38,6 +38,7 @@ import com.kreativekoala.lullabyhaven.ui.night.NightViewModel
 @Composable
 fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
     val mix by viewModel.mix.collectAsState()
+    com.kreativekoala.lullabyhaven.ui.ShowNotices(viewModel.notices)
 
     Column(Modifier.fillMaxSize()) {
         Row(

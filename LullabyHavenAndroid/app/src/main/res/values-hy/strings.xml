@@ -59,4 +59,14 @@
     <string name="notif_playing">Նվագարկվում են քնի հնչյուններ</string>
     <string name="notif_stop">Կանգնեցնել</string>
     <string name="feedback_send">Ուղարկել կարծիք</string>
+    <string name="narration_offline">Չհաջողվեց բեռնել ընթերցումը։ Ստուգեք ինտերնետ կապը և նորից փորձեք։</string>
+    <string name="narration_limit">Դուք հասել եք այսօրվա ընթերցումների սահմանաչափին։ Արդեն լսած պատմությունները դեռ աշխատում են։ Նորերը փորձեք վաղը։</string>
+    <string name="narration_busy">Ընթերցման ծառայությունը հիմա զբաղված է։ Նորից փորձեք մի քանի րոպեից։</string>
+    <string name="narration_playback_failed">Այս ընթերցումը չհաջողվեց նվագարկել։ Հպեք «Նորից փորձել»՝ այն կրկին ներբեռնելու համար։</string>
+    <string name="story_not_found">Այս պատմությունն այլևս հասանելի չէ։ Վերադարձեք և ընտրեք մեկ ուրիշը։</string>
+    <string name="action_try_again">Նորից փորձել</string>
+    <string name="sounds_audio_busy">Ձայները չեն կարող միանալ, քանի դեռ մեկ այլ հավելված օգտագործում է աուդիոն, օրինակ՝ զանգի ժամանակ։ Նորից փորձեք, երբ այն ավարտվի։</string>
+    <string name="sounds_start_failed">Այս հեռախոսում ձայնը չհաջողվեց միացնել։ Դադարեցրեք և նորից միացրեք։</string>
+    <string name="bedtime_notif_denied">Lullaby Haven-ի ծանուցումներն անջատված են, ուստի հիշեցումը չի կարող ցուցադրվել։ Միացրեք դրանք հեռախոսի Կարգավորումներում։</string>
+    <string name="feedback_no_email">Էլփոստի հավելված չի գտնվել։ Գրեք մեզ %1$s հասցեով։</string>
 </resources>

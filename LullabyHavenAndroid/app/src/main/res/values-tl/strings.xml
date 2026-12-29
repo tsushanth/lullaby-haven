@@ -58,4 +58,14 @@
     <string name="notif_playing">Nagpe-play ang mga tunog pampatulog</string>
     <string name="notif_stop">Ihinto</string>
     <string name="feedback_send">Magpadala ng feedback</string>
+    <string name="narration_offline">Hindi ma-load ang narration. Tingnan ang iyong internet connection at subukan ulit.</string>
+    <string name="narration_limit">Naabot mo na ang limit ng narration ngayong araw. Gumagana pa rin ang mga kuwentong na-play mo na. Subukan ang mga bago bukas.</string>
+    <string name="narration_busy">Busy ang narration service ngayon. Subukan ulit pagkalipas ng ilang minuto.</string>
+    <string name="narration_playback_failed">Hindi ma-play ang narration na ito. I-tap ang Subukan ulit para i-download itong muli.</string>
+    <string name="story_not_found">Hindi na available ang kuwentong ito. Bumalik at pumili ng iba.</string>
+    <string name="action_try_again">Subukan ulit</string>
+    <string name="sounds_audio_busy">Hindi makapagsimula ang mga tunog habang may ibang app na gumagamit ng audio, gaya ng tawag. Subukan ulit kapag tapos na ito.</string>
+    <string name="sounds_start_failed">Hindi makapagsimula ang isang tunog sa phone na ito. I-pause at i-play ulit.</string>
+    <string name="bedtime_notif_denied">Naka-off ang mga notification para sa Lullaby Haven, kaya hindi lalabas ang paalala. I-on ang mga ito sa Settings ng iyong phone.</string>
+    <string name="feedback_no_email">Walang nakitang email app. Sumulat sa amin sa %1$s.</string>
 </resources>

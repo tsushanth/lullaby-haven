@@ -59,4 +59,14 @@
     <string name="notif_stop">Deter</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
     <string name="feedback_send">Enviar comentarios</string>
+    <string name="narration_offline">Non se puido cargar a narración. Comproba a túa conexión a Internet e téntao de novo.</string>
+    <string name="narration_limit">Alcanzaches o límite de narracións de hoxe. As historias que xa reproduciches seguen funcionando. Proba outras novas mañá.</string>
+    <string name="narration_busy">O servizo de narración está ocupado agora mesmo. Téntao de novo dentro duns minutos.</string>
+    <string name="narration_playback_failed">Non se puido reproducir esta narración. Toca Tentar de novo para descargala outra vez.</string>
+    <string name="story_not_found">Esta historia xa non está dispoñible. Volve atrás e escolle outra.</string>
+    <string name="action_try_again">Tentar de novo</string>
+    <string name="sounds_audio_busy">Os sons non poden comezar mentres outra aplicación usa o audio, como unha chamada. Téntao de novo cando remate.</string>
+    <string name="sounds_start_failed">Non se puido iniciar un son neste teléfono. Pon en pausa e reprodúceo de novo.</string>
+    <string name="bedtime_notif_denied">As notificacións están desactivadas para Lullaby Haven, polo que o recordatorio non se pode mostrar. Actívaas na Configuración do teléfono.</string>
+    <string name="feedback_no_email">Non se atopou ningunha aplicación de correo. Escríbenos a %1$s.</string>
 </resources>

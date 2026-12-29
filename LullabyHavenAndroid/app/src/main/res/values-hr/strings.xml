@@ -59,4 +59,14 @@
     <string name="notif_stop">Zaustavi</string>
     <string name="story_age_duration">%1$s · %2$d min</string>
     <string name="feedback_send">Pošalji povratne informacije</string>
+    <string name="narration_offline">Pripovijedanje se nije moglo učitati. Provjerite internetsku vezu i pokušajte ponovno.</string>
+    <string name="narration_limit">Dosegnuli ste današnje ograničenje pripovijedanja. Priče koje ste već reproducirali i dalje rade. Nove isprobajte sutra.</string>
+    <string name="narration_busy">Usluga pripovijedanja trenutačno je zauzeta. Pokušajte ponovno za nekoliko minuta.</string>
+    <string name="narration_playback_failed">Ovo pripovijedanje nije se moglo reproducirati. Dodirnite Pokušaj ponovno da biste ga ponovno preuzeli.</string>
+    <string name="story_not_found">Ova priča više nije dostupna. Vratite se i odaberite drugu.</string>
+    <string name="action_try_again">Pokušaj ponovno</string>
+    <string name="sounds_audio_busy">Zvukovi se ne mogu pokrenuti dok druga aplikacija koristi zvuk, primjerice tijekom poziva. Pokušajte ponovno kad završi.</string>
+    <string name="sounds_start_failed">Zvuk se nije mogao pokrenuti na ovom telefonu. Pauzirajte i ponovno pokrenite.</string>
+    <string name="bedtime_notif_denied">Obavijesti za Lullaby Haven su isključene pa se podsjetnik ne može prikazati. Uključite ih u postavkama telefona.</string>
+    <string name="feedback_no_email">Nije pronađena aplikacija za e-poštu. Pišite nam na %1$s.</string>
 </resources>

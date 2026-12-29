@@ -59,4 +59,14 @@
     <string name="notif_playing">Leidžiami miego garsai</string>
     <string name="notif_stop">Stabdyti</string>
     <string name="feedback_send">Siųsti atsiliepimą</string>
+    <string name="narration_offline">Nepavyko įkelti įgarsinimo. Patikrinkite interneto ryšį ir bandykite dar kartą.</string>
+    <string name="narration_limit">Pasiekėte šiandienos įgarsinimų limitą. Jau klausytos pasakos vis tiek veikia. Naujas išbandykite rytoj.</string>
+    <string name="narration_busy">Įgarsinimo paslauga šiuo metu užimta. Bandykite dar kartą po kelių minučių.</string>
+    <string name="narration_playback_failed">Šio įgarsinimo nepavyko paleisti. Palieskite „Bandyti dar kartą“, kad atsisiųstumėte iš naujo.</string>
+    <string name="story_not_found">Ši pasaka nebepasiekiama. Grįžkite ir pasirinkite kitą.</string>
+    <string name="action_try_again">Bandyti dar kartą</string>
+    <string name="sounds_audio_busy">Garsai negali pradėti groti, kol kita programa naudoja garsą, pvz., vyksta skambutis. Bandykite dar kartą, kai jis baigsis.</string>
+    <string name="sounds_start_failed">Šiame telefone nepavyko paleisti garso. Pristabdykite ir paleiskite dar kartą.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven pranešimai išjungti, todėl priminimas negali būti rodomas. Įjunkite juos telefono nustatymuose.</string>
+    <string name="feedback_no_email">Nerasta el. pašto programa. Rašykite mums adresu %1$s.</string>
 </resources>

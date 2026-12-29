@@ -58,4 +58,14 @@
     <string name="notif_playing">Uniäänet soivat</string>
     <string name="notif_stop">Pysäytä</string>
     <string name="feedback_send">Lähetä palautetta</string>
+    <string name="narration_offline">Kerrontaa ei voitu ladata. Tarkista internetyhteys ja yritä uudelleen.</string>
+    <string name="narration_limit">Olet saavuttanut tämän päivän kerrontarajan. Jo toistamasi tarinat toimivat edelleen. Kokeile uusia huomenna.</string>
+    <string name="narration_busy">Kerrontapalvelu on juuri nyt ruuhkautunut. Yritä uudelleen muutaman minuutin kuluttua.</string>
+    <string name="narration_playback_failed">Tätä kerrontaa ei voitu toistaa. Lataa se uudelleen napauttamalla ”Yritä uudelleen”.</string>
+    <string name="story_not_found">Tämä tarina ei ole enää saatavilla. Palaa takaisin ja valitse toinen.</string>
+    <string name="action_try_again">Yritä uudelleen</string>
+    <string name="sounds_audio_busy">Ääniä ei voi käynnistää, kun toinen sovellus käyttää ääntä, esimerkiksi puhelun aikana. Yritä uudelleen, kun se päättyy.</string>
+    <string name="sounds_start_failed">Ääntä ei voitu käynnistää tällä puhelimella. Keskeytä ja toista uudelleen.</string>
+    <string name="bedtime_notif_denied">Sovelluksen Lullaby Haven ilmoitukset ovat pois päältä, joten muistutusta ei voi näyttää. Ota ne käyttöön puhelimen asetuksista.</string>
+    <string name="feedback_no_email">Sähköpostisovellusta ei löytynyt. Kirjoita meille osoitteeseen %1$s.</string>
 </resources>
