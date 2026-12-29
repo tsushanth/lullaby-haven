@@ -40,6 +40,8 @@ object NightSuccess {
         com.kreativekoala.lullabyhaven.feedback.Activation.coreDone()
         if (isDaytime(hourNow())) {
             RatingKit.recordSuccess(context)
+            // Daytime only, like the review card: the calm moment for Play's update dialog (next idle Tonight resume).
+            com.kreativekoala.update.InAppUpdate.noteCalmMoment()
             return
         }
         val p = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -66,6 +68,7 @@ object NightSuccess {
             n
         }
         repeat(n) { RatingKit.recordSuccess(context) }
+        if (n > 0) com.kreativekoala.update.InAppUpdate.noteCalmMoment()
         return n
     }
 

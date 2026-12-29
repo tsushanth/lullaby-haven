@@ -28,7 +28,15 @@ class LullabyHavenApplication : Application() {
         // The first moment once 1 day has passed since the first open (library default: 2 moments, 2 days).
         RatingKit.init(this, appId = "lullabyhaven", config = ReviewTiming.CONFIG)
         // "Update available / What's new" card (RatingKit-Android :whatsnew): one background feed fetch, silent on failure.
-        com.kreativekoala.whatsnew.WhatsNew.init(this, com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_stat_moon))
+        // Plus Play's in-app update prompt after a daytime finished session (:update; flag kreativekoala.llc/app-flags/<applicationId>.json,
+        // missing = off). InAppUpdate starts WhatsNew itself. Events as id-free feature counters (fe_update_prompt_shown, ...; names only).
+        com.kreativekoala.update.InAppUpdate.init(
+            this,
+            com.kreativekoala.update.InAppUpdate.Config(
+                analytics = { name, _ -> com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(name) },
+                whatsNewConfig = com.kreativekoala.whatsnew.WhatsNew.Config(notificationSmallIcon = R.drawable.ic_stat_moon),
+            )
+        )
         // Checked when an ask is due and again just before the card opens. "No" defers it; nothing is used up.
         val quietDaytime = {
             ReviewTiming.mayAsk(
