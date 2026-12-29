@@ -158,6 +158,7 @@ dependencies {
     implementation(project(":ratingkit"))
     implementation(project(":enjoy"))
     implementation(project(":whatsnew"))
+    implementation(project(":update"))
 
     // Testing
     testImplementation("junit:junit:4.13.2")
