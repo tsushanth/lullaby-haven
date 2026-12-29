@@ -58,4 +58,14 @@
     <string name="notif_playing">स्लीप साउंड चल रहे हैं</string>
     <string name="notif_stop">रोकें</string>
     <string name="feedback_send">फ़ीडबैक भेजें</string>
+    <string name="narration_offline">नैरेशन लोड नहीं हो सका। अपना इंटरनेट कनेक्शन जांचें और फिर से कोशिश करें।</string>
+    <string name="narration_limit">आपने आज की नैरेशन सीमा पूरी कर ली है। जो कहानियां आप पहले चला चुके हैं, वे अब भी चलेंगी। नई कहानियां कल आज़माएं।</string>
+    <string name="narration_busy">नैरेशन सेवा अभी व्यस्त है। कुछ मिनट बाद फिर से कोशिश करें।</string>
+    <string name="narration_playback_failed">यह नैरेशन चलाया नहीं जा सका। इसे फिर से डाउनलोड करने के लिए फिर से कोशिश करें पर टैप करें।</string>
+    <string name="story_not_found">यह कहानी अब उपलब्ध नहीं है। वापस जाएं और कोई दूसरी चुनें।</string>
+    <string name="action_try_again">फिर से कोशिश करें</string>
+    <string name="sounds_audio_busy">जब कोई दूसरा ऐप ऑडियो इस्तेमाल कर रहा हो, जैसे कॉल, तब आवाज़ें शुरू नहीं हो सकतीं। उसके खत्म होने पर फिर से कोशिश करें।</string>
+    <string name="sounds_start_failed">इस फ़ोन पर एक आवाज़ शुरू नहीं हो सकी। रोकें और फिर से चलाएं।</string>
+    <string name="bedtime_notif_denied">Lullaby Haven के लिए सूचनाएं बंद हैं, इसलिए रिमाइंडर नहीं दिख सकता। इन्हें अपने फ़ोन की सेटिंग में चालू करें।</string>
+    <string name="feedback_no_email">कोई ईमेल ऐप नहीं मिला। हमें %1$s पर लिखें।</string>
 </resources>

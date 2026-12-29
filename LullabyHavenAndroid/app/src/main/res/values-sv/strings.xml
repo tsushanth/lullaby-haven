@@ -58,4 +58,14 @@
     <string name="notif_playing">Spelar sömnljud</string>
     <string name="notif_stop">Stoppa</string>
     <string name="feedback_send">Skicka feedback</string>
+    <string name="narration_offline">Det gick inte att läsa in uppläsningen. Kontrollera internetanslutningen och försök igen.</string>
+    <string name="narration_limit">Du har nått dagens gräns för uppläsningar. Sagor du redan har spelat fungerar fortfarande. Prova nya i morgon.</string>
+    <string name="narration_busy">Uppläsningstjänsten är upptagen just nu. Försök igen om några minuter.</string>
+    <string name="narration_playback_failed">Det gick inte att spela upp den här uppläsningen. Tryck på Försök igen för att ladda ned den igen.</string>
+    <string name="story_not_found">Den här sagan är inte längre tillgänglig. Gå tillbaka och välj en annan.</string>
+    <string name="action_try_again">Försök igen</string>
+    <string name="sounds_audio_busy">Ljuden kan inte starta medan en annan app använder ljud, till exempel ett samtal. Försök igen när det är slut.</string>
+    <string name="sounds_start_failed">Ett ljud kunde inte starta på den här telefonen. Pausa och spela igen.</string>
+    <string name="bedtime_notif_denied">Aviseringar är avstängda för Lullaby Haven, så påminnelsen kan inte visas. Aktivera dem i telefonens inställningar.</string>
+    <string name="feedback_no_email">Ingen e-postapp hittades. Skriv till oss på %1$s.</string>
 </resources>

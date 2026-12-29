@@ -59,4 +59,14 @@
     <string name="notif_playing">Prehrávajú sa zvuky na spanie</string>
     <string name="notif_stop">Zastaviť</string>
     <string name="feedback_send">Odoslať spätnú väzbu</string>
+    <string name="narration_offline">Rozprávanie sa nepodarilo načítať. Skontrolujte pripojenie na internet a skúste to znova.</string>
+    <string name="narration_limit">Dosiahli ste dnešný limit rozprávania. Príbehy, ktoré ste už prehrali, stále fungujú. Nové skúste zajtra.</string>
+    <string name="narration_busy">Služba rozprávania je momentálne zaneprázdnená. Skúste to znova o pár minút.</string>
+    <string name="narration_playback_failed">Toto rozprávanie sa nepodarilo prehrať. Klepnite na Skúsiť znova a stiahnite ho znova.</string>
+    <string name="story_not_found">Tento príbeh už nie je dostupný. Vráťte sa a vyberte si iný.</string>
+    <string name="action_try_again">Skúsiť znova</string>
+    <string name="sounds_audio_busy">Zvuky sa nedajú spustiť, kým zvuk používa iná aplikácia, napríklad hovor. Skúste to znova, keď skončí.</string>
+    <string name="sounds_start_failed">Zvuk sa na tomto telefóne nepodarilo spustiť. Pozastavte ho a prehrajte znova.</string>
+    <string name="bedtime_notif_denied">Upozornenia pre Lullaby Haven sú vypnuté, takže pripomienka sa nemôže zobraziť. Zapnite ich v Nastaveniach telefónu.</string>
+    <string name="feedback_no_email">Nenašla sa žiadna e-mailová aplikácia. Napíšte nám na %1$s.</string>
 </resources>

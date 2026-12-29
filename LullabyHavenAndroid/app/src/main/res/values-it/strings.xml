@@ -58,4 +58,14 @@
     <string name="notif_playing">Riproduzione dei suoni per dormire</string>
     <string name="notif_stop">Stop</string>
     <string name="feedback_send">Invia feedback</string>
+    <string name="narration_offline">Impossibile caricare la narrazione. Controlla la connessione a Internet e riprova.</string>
+    <string name="narration_limit">Hai raggiunto il limite di narrazioni di oggi. Le storie che hai già ascoltato funzionano ancora. Prova quelle nuove domani.</string>
+    <string name="narration_busy">Il servizio di narrazione è occupato in questo momento. Riprova tra qualche minuto.</string>
+    <string name="narration_playback_failed">Impossibile riprodurre questa narrazione. Tocca Riprova per scaricarla di nuovo.</string>
+    <string name="story_not_found">Questa storia non è più disponibile. Torna indietro e scegline un\'altra.</string>
+    <string name="action_try_again">Riprova</string>
+    <string name="sounds_audio_busy">I suoni non possono partire mentre un\'altra app usa l\'audio, ad esempio durante una chiamata. Riprova quando è terminata.</string>
+    <string name="sounds_start_failed">Impossibile avviare un suono su questo telefono. Metti in pausa e riproduci di nuovo.</string>
+    <string name="bedtime_notif_denied">Le notifiche di Lullaby Haven sono disattivate, quindi il promemoria non può essere mostrato. Attivale nelle Impostazioni del telefono.</string>
+    <string name="feedback_no_email">Nessuna app email trovata. Scrivici all\'indirizzo %1$s.</string>
 </resources>

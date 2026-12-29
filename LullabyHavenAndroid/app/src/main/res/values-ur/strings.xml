@@ -59,4 +59,14 @@
     <string name="notif_playing">نیند کی آوازیں چل رہی ہیں</string>
     <string name="notif_stop">بند کریں</string>
     <string name="feedback_send">رائے بھیجیں</string>
+    <string name="narration_offline">نریشن لوڈ نہیں ہو سکی۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="narration_limit">آپ آج کی نریشن کی حد تک پہنچ گئے ہیں۔ جو کہانیاں آپ پہلے چلا چکے ہیں وہ اب بھی چلیں گی۔ نئی کہانیاں کل آزمائیں۔</string>
+    <string name="narration_busy">نریشن سروس اس وقت مصروف ہے۔ چند منٹ بعد دوبارہ کوشش کریں۔</string>
+    <string name="narration_playback_failed">یہ نریشن نہیں چل سکی۔ اسے دوبارہ ڈاؤن لوڈ کرنے کے لیے \"دوبارہ کوشش کریں\" پر ٹیپ کریں۔</string>
+    <string name="story_not_found">یہ کہانی اب دستیاب نہیں ہے۔ واپس جائیں اور کوئی اور کہانی منتخب کریں۔</string>
+    <string name="action_try_again">دوبارہ کوشش کریں</string>
+    <string name="sounds_audio_busy">جب کوئی اور ایپ آڈیو استعمال کر رہی ہو، جیسے کال، تو آوازیں شروع نہیں ہو سکتیں۔ اس کے ختم ہونے پر دوبارہ کوشش کریں۔</string>
+    <string name="sounds_start_failed">اس فون پر ایک آواز شروع نہیں ہو سکی۔ روکیں اور دوبارہ چلائیں۔</string>
+    <string name="bedtime_notif_denied">Lullaby Haven کے لیے اطلاعات بند ہیں، اس لیے یاد دہانی نظر نہیں آ سکتی۔ انہیں اپنے فون کی ترتیبات میں آن کریں۔</string>
+    <string name="feedback_no_email">کوئی ای میل ایپ نہیں ملی۔ ہمیں %1$s پر لکھیں۔</string>
 </resources>

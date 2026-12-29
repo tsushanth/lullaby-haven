@@ -59,4 +59,14 @@
     <string name="notif_playing">در حال پخش صداهای خواب</string>
     <string name="notif_stop">توقف</string>
     <string name="feedback_send">ارسال بازخورد</string>
+    <string name="narration_offline">روایت بارگیری نشد. اتصال اینترنت خود را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="narration_limit">به سقف روایت امروز رسیده‌اید. داستان‌هایی که قبلاً پخش کرده‌اید همچنان کار می‌کنند. داستان‌های جدید را فردا امتحان کنید.</string>
+    <string name="narration_busy">سرویس روایت در حال حاضر شلوغ است. چند دقیقه دیگر دوباره امتحان کنید.</string>
+    <string name="narration_playback_failed">این روایت پخش نشد. برای بارگیری دوباره، روی «دوباره امتحان کنید» ضربه بزنید.</string>
+    <string name="story_not_found">این داستان دیگر در دسترس نیست. برگردید و داستان دیگری انتخاب کنید.</string>
+    <string name="action_try_again">دوباره امتحان کنید</string>
+    <string name="sounds_audio_busy">وقتی برنامه دیگری از صدا استفاده می‌کند، مثلاً هنگام تماس، صداها شروع نمی‌شوند. وقتی تمام شد دوباره امتحان کنید.</string>
+    <string name="sounds_start_failed">یک صدا در این گوشی شروع نشد. مکث کنید و دوباره پخش کنید.</string>
+    <string name="bedtime_notif_denied">اعلان‌های Lullaby Haven خاموش است، بنابراین یادآور نمایش داده نمی‌شود. آن‌ها را در تنظیمات گوشی روشن کنید.</string>
+    <string name="feedback_no_email">هیچ برنامه ایمیلی پیدا نشد. به نشانی %1$s برای ما بنویسید.</string>
 </resources>

@@ -58,4 +58,14 @@
     <string name="notif_playing">يتم تشغيل أصوات النوم</string>
     <string name="notif_stop">إيقاف</string>
     <string name="feedback_send">إرسال ملاحظات</string>
+    <string name="narration_offline">تعذّر تحميل السرد الصوتي. تحقّق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
+    <string name="narration_limit">لقد وصلت إلى الحد اليومي للسرد. القصص التي شغّلتها من قبل ما زالت تعمل. جرّب قصصًا جديدة غدًا.</string>
+    <string name="narration_busy">خدمة السرد مشغولة الآن. حاول مرة أخرى بعد بضع دقائق.</string>
+    <string name="narration_playback_failed">تعذّر تشغيل هذا السرد. انقر على \"حاول مرة أخرى\" لتنزيله من جديد.</string>
+    <string name="story_not_found">هذه القصة لم تعد متاحة. ارجع واختر قصة أخرى.</string>
+    <string name="action_try_again">حاول مرة أخرى</string>
+    <string name="sounds_audio_busy">لا يمكن تشغيل الأصوات أثناء استخدام تطبيق آخر للصوت، مثل مكالمة. حاول مرة أخرى عند انتهائها.</string>
+    <string name="sounds_start_failed">تعذّر تشغيل أحد الأصوات على هذا الهاتف. أوقفه مؤقتًا ثم شغّله مرة أخرى.</string>
+    <string name="bedtime_notif_denied">الإشعارات متوقفة لتطبيق Lullaby Haven، لذا لا يمكن عرض التذكير. فعّلها من إعدادات هاتفك.</string>
+    <string name="feedback_no_email">لم يتم العثور على تطبيق بريد إلكتروني. راسلنا على %1$s.</string>
 </resources>

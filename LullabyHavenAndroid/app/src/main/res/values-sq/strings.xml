@@ -59,4 +59,14 @@
     <string name="notif_playing">Po luhen tingujt e gjumit</string>
     <string name="notif_stop">Ndalo</string>
     <string name="feedback_send">Dërgo komente</string>
+    <string name="narration_offline">Narrimi nuk u ngarkua. Kontrollo lidhjen me internetin dhe provo përsëri.</string>
+    <string name="narration_limit">Ke arritur kufirin e narrimeve për sot. Përrallat që ke luajtur tashmë funksionojnë ende. Provo të reja nesër.</string>
+    <string name="narration_busy">Shërbimi i narrimit është i zënë tani. Provo përsëri pas pak minutash.</string>
+    <string name="narration_playback_failed">Ky narrim nuk mund të luhej. Trokit te Provo përsëri për ta shkarkuar sërish.</string>
+    <string name="story_not_found">Kjo përrallë nuk është më e disponueshme. Kthehu dhe zgjidh një tjetër.</string>
+    <string name="action_try_again">Provo përsëri</string>
+    <string name="sounds_audio_busy">Tingujt nuk mund të nisin kur një aplikacion tjetër po përdor audion, si një telefonatë. Provo përsëri kur të mbarojë.</string>
+    <string name="sounds_start_failed">Një tingull nuk mund të nisë në këtë telefon. Ndalo dhe luaj përsëri.</string>
+    <string name="bedtime_notif_denied">Njoftimet për Lullaby Haven janë të çaktivizuara, ndaj kujtesa nuk mund të shfaqet. Aktivizoji te Cilësimet e telefonit.</string>
+    <string name="feedback_no_email">Nuk u gjet asnjë aplikacion emaili. Na shkruaj në %1$s.</string>
 </resources>

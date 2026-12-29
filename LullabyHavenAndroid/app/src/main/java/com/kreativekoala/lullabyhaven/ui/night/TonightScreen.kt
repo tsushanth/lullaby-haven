@@ -41,6 +41,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 
 private val TIMER_CHOICES = listOf(15, 30, 45, 60, 90)
+private const val SUPPORT_EMAIL = "support@kreativekoala.llc"
 
 @Composable
 fun TonightScreen(
@@ -50,6 +51,7 @@ fun TonightScreen(
 ) {
     val mix by viewModel.mix.collectAsState()
     val timer by viewModel.timerState.collectAsState()
+    com.kreativekoala.lullabyhaven.ui.ShowNotices(viewModel.notices)
     AskForReviewAfterASession()
     // "Update available / What's new" card: only while nothing plays (no sounds, story or sleep timer).
     val whatsNewActivity = LocalContext.current as? Activity
@@ -162,7 +164,16 @@ fun TonightScreen(
         // "Send feedback": one quick question (feedback/ExitFeedback.kt, exit_settings form).
         val feedbackContext = LocalContext.current
         androidx.compose.material3.TextButton(
-            onClick = { com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onSettingsFeedback(feedbackContext) }
+            onClick = {
+                // The question can be held back (answered, "don't ask again", quiet period): then offer email, and if
+                // there is no email app either, show the address.
+                if (!com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onSettingsFeedback(feedbackContext)) {
+                    val mail = android.content.Intent(android.content.Intent.ACTION_SENDTO, android.net.Uri.parse("mailto:$SUPPORT_EMAIL"))
+                    if (!com.kreativekoala.lullabyhaven.ui.TapFeedback.tryStart(feedbackContext, mail)) {
+                        com.kreativekoala.lullabyhaven.ui.TapFeedback.show(feedbackContext, R.string.feedback_no_email, SUPPORT_EMAIL)
+                    }
+                }
+            }
         ) { Text(stringResource(R.string.feedback_send)) }
         Text(
             stringResource(R.string.app_version_line, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_NAME, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_CODE),

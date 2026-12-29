@@ -58,4 +58,14 @@
     <string name="notif_playing">Einschlafklänge werden abgespielt</string>
     <string name="notif_stop">Stopp</string>
     <string name="feedback_send">Feedback senden</string>
+    <string name="narration_offline">Die Erzählung konnte nicht geladen werden. Prüfe deine Internetverbindung und versuche es noch einmal.</string>
+    <string name="narration_limit">Du hast das heutige Limit für Erzählungen erreicht. Bereits abgespielte Geschichten funktionieren weiterhin. Probiere morgen neue aus.</string>
+    <string name="narration_busy">Der Erzähldienst ist gerade ausgelastet. Versuche es in ein paar Minuten noch einmal.</string>
+    <string name="narration_playback_failed">Diese Erzählung konnte nicht abgespielt werden. Tippe auf Noch einmal versuchen, um sie erneut herunterzuladen.</string>
+    <string name="story_not_found">Diese Geschichte ist nicht mehr verfügbar. Geh zurück und wähle eine andere.</string>
+    <string name="action_try_again">Noch einmal versuchen</string>
+    <string name="sounds_audio_busy">Klänge können nicht starten, während eine andere App Audio nutzt, z. B. bei einem Anruf. Versuche es danach noch einmal.</string>
+    <string name="sounds_start_failed">Ein Klang konnte auf diesem Handy nicht starten. Pausiere und spiele ihn erneut ab.</string>
+    <string name="bedtime_notif_denied">Benachrichtigungen für Lullaby Haven sind deaktiviert, daher kann die Erinnerung nicht angezeigt werden. Aktiviere sie in den Einstellungen deines Handys.</string>
+    <string name="feedback_no_email">Keine E-Mail-App gefunden. Schreib uns an %1$s.</string>
 </resources>

@@ -59,4 +59,14 @@
     <string name="notif_playing">Уйку үндөрү ойноп жатат</string>
     <string name="notif_stop">Токтотуу</string>
     <string name="feedback_send">Пикир жөнөтүү</string>
+    <string name="narration_offline">Үн менен окууну жүктөө мүмкүн болгон жок. Интернет байланышын текшерип, кайра аракет кылыңыз.</string>
+    <string name="narration_limit">Бүгүнкү үн менен окуу чегине жеттиңиз. Мурда угулган жомоктор иштей берет. Жаңыларын эртең угуп көрүңүз.</string>
+    <string name="narration_busy">Үн менен окуу кызматы азыр бош эмес. Бир нече мүнөттөн кийин кайра аракет кылыңыз.</string>
+    <string name="narration_playback_failed">Бул үн менен окууну ойнотуу мүмкүн болгон жок. Кайра жүктөп алуу үчүн «Кайра аракет кылуу» баскычын басыңыз.</string>
+    <string name="story_not_found">Бул жомок мындан ары жеткиликсиз. Артка кайтып, башкасын тандаңыз.</string>
+    <string name="action_try_again">Кайра аракет кылуу</string>
+    <string name="sounds_audio_busy">Башка колдонмо аудиону колдонуп жатканда (мисалы, чалуу учурунда) үндөр иштебейт. Ал бүткөндө кайра аракет кылыңыз.</string>
+    <string name="sounds_start_failed">Бул телефондо үн иштеген жок. Тындырып, кайра ойнотуңуз.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven үчүн билдирмелер өчүк, ошондуктан эскертме көрүнбөйт. Аларды телефондун Жөндөөлөрүнөн күйгүзүңүз.</string>
+    <string name="feedback_no_email">Электрондук почта колдонмосу табылган жок. Бизге %1$s дарегине жазыңыз.</string>
 </resources>

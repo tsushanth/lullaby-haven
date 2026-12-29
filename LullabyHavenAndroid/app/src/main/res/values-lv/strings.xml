@@ -59,4 +59,14 @@
     <string name="notif_playing">Atskaņo miega skaņas</string>
     <string name="notif_stop">Apturēt</string>
     <string name="feedback_send">Sūtīt atsauksmi</string>
+    <string name="narration_offline">Neizdevās ielādēt ierunājumu. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</string>
+    <string name="narration_limit">Esat sasniedzis šodienas ierunājumu limitu. Jau atskaņotās pasakas joprojām darbojas. Jaunas izmēģiniet rīt.</string>
+    <string name="narration_busy">Ierunājumu pakalpojums pašlaik ir aizņemts. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
+    <string name="narration_playback_failed">Šo ierunājumu neizdevās atskaņot. Pieskarieties “Mēģināt vēlreiz”, lai to lejupielādētu no jauna.</string>
+    <string name="story_not_found">Šī pasaka vairs nav pieejama. Atgriezieties un izvēlieties citu.</string>
+    <string name="action_try_again">Mēģināt vēlreiz</string>
+    <string name="sounds_audio_busy">Skaņas nevar sākt, kamēr cita lietotne izmanto audio, piemēram, zvana laikā. Mēģiniet vēlreiz, kad tas beigsies.</string>
+    <string name="sounds_start_failed">Šajā tālrunī neizdevās sākt skaņu. Apturiet un atskaņojiet vēlreiz.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven paziņojumi ir izslēgti, tāpēc atgādinājumu nevar parādīt. Ieslēdziet tos tālruņa iestatījumos.</string>
+    <string name="feedback_no_email">Netika atrasta e-pasta lietotne. Rakstiet mums uz %1$s.</string>
 </resources>

@@ -59,4 +59,14 @@
     <string name="notif_playing">Inacheza sauti za kulala</string>
     <string name="notif_stop">Simamisha</string>
     <string name="feedback_send">Tuma maoni</string>
+    <string name="narration_offline">Imeshindwa kupakia usimulizi. Angalia muunganisho wako wa intaneti kisha ujaribu tena.</string>
+    <string name="narration_limit">Umefikia kikomo cha usimulizi cha leo. Hadithi ulizocheza tayari bado zinafanya kazi. Jaribu mpya kesho.</string>
+    <string name="narration_busy">Huduma ya usimulizi ina shughuli nyingi sasa hivi. Jaribu tena baada ya dakika chache.</string>
+    <string name="narration_playback_failed">Usimulizi huu haukuweza kuchezwa. Gusa Jaribu tena ili uupakue upya.</string>
+    <string name="story_not_found">Hadithi hii haipatikani tena. Rudi nyuma uchague nyingine.</string>
+    <string name="action_try_again">Jaribu tena</string>
+    <string name="sounds_audio_busy">Sauti haziwezi kuanza wakati programu nyingine inatumia sauti, kama simu. Jaribu tena ikiisha.</string>
+    <string name="sounds_start_failed">Sauti imeshindwa kuanza kwenye simu hii. Sitisha kisha ucheze tena.</string>
+    <string name="bedtime_notif_denied">Arifa zimezimwa kwa Lullaby Haven, kwa hivyo kikumbusho hakiwezi kuonekana. Ziwashe katika Mipangilio ya simu yako.</string>
+    <string name="feedback_no_email">Hakuna programu ya barua pepe iliyopatikana. Tuandikie kwa %1$s.</string>
 </resources>

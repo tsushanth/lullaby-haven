@@ -59,4 +59,14 @@
     <string name="notif_playing">מושמעים צלילי שינה</string>
     <string name="notif_stop">עצירה</string>
     <string name="feedback_send">שליחת משוב</string>
+    <string name="narration_offline">לא ניתן היה לטעון את ההקראה. כדאי לבדוק את החיבור לאינטרנט ולנסות שוב.</string>
+    <string name="narration_limit">הגעת למגבלת ההקראות להיום. סיפורים שכבר הושמעו עדיין זמינים. אפשר לנסות סיפורים חדשים מחר.</string>
+    <string name="narration_busy">שירות ההקראה עמוס כרגע. אפשר לנסות שוב בעוד כמה דקות.</string>
+    <string name="narration_playback_failed">לא ניתן היה להשמיע את ההקראה הזו. יש להקיש על \'ניסיון חוזר\' כדי להוריד אותה שוב.</string>
+    <string name="story_not_found">הסיפור הזה כבר לא זמין. אפשר לחזור ולבחור סיפור אחר.</string>
+    <string name="action_try_again">ניסיון חוזר</string>
+    <string name="sounds_audio_busy">לא ניתן להפעיל צלילים כשאפליקציה אחרת משתמשת באודיו, למשל בזמן שיחה. אפשר לנסות שוב כשהיא תסתיים.</string>
+    <string name="sounds_start_failed">לא ניתן היה להפעיל צליל בטלפון הזה. יש להשהות ולהפעיל שוב.</string>
+    <string name="bedtime_notif_denied">ההתראות של Lullaby Haven כבויות, ולכן התזכורת לא יכולה להופיע. אפשר להפעיל אותן בהגדרות של הטלפון.</string>
+    <string name="feedback_no_email">לא נמצאה אפליקציית אימייל. אפשר לכתוב לנו לכתובת %1$s.</string>
 </resources>

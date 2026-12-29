@@ -59,4 +59,14 @@
     <string name="notif_playing">Lo egiteko soinuak erreproduzitzen</string>
     <string name="notif_stop">Gelditu</string>
     <string name="feedback_send">Bidali iritzia</string>
+    <string name="narration_offline">Ezin izan da narrazioa kargatu. Egiaztatu Interneteko konexioa eta saiatu berriro.</string>
+    <string name="narration_limit">Gaurko narrazio-mugara iritsi zara. Lehendik erreproduzitutako istorioek funtzionatzen jarraitzen dute. Probatu berriak bihar.</string>
+    <string name="narration_busy">Narrazio-zerbitzua lanpetuta dago une honetan. Saiatu berriro minutu batzuk barru.</string>
+    <string name="narration_playback_failed">Ezin izan da narrazio hau erreproduzitu. Sakatu «Saiatu berriro» berriro deskargatzeko.</string>
+    <string name="story_not_found">Istorio hau ez dago erabilgarri jada. Itzuli eta aukeratu beste bat.</string>
+    <string name="action_try_again">Saiatu berriro</string>
+    <string name="sounds_audio_busy">Soinuak ezin dira abiarazi beste aplikazio bat audioa erabiltzen ari den bitartean, dei bat adibidez. Saiatu berriro amaitzen denean.</string>
+    <string name="sounds_start_failed">Ezin izan da soinu bat abiarazi telefono honetan. Pausatu eta erreproduzitu berriro.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven-en jakinarazpenak desaktibatuta daude, eta ezin da gogorarazpena erakutsi. Aktibatu itzazu telefonoaren Ezarpenetan.</string>
+    <string name="feedback_no_email">Ez da posta elektronikoko aplikaziorik aurkitu. Idatzi iezaguzu helbide honetara: %1$s.</string>
 </resources>

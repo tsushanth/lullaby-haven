@@ -59,4 +59,14 @@
     <string name="notif_playing">Възпроизвеждане на звуци за заспиване</string>
     <string name="notif_stop">Стоп</string>
     <string name="feedback_send">Изпрати отзив</string>
+    <string name="narration_offline">Озвучаването не можа да се зареди. Проверете интернет връзката си и опитайте отново.</string>
+    <string name="narration_limit">Достигнахте днешния лимит за озвучаване. Приказките, които вече сте пускали, продължават да работят. Опитайте нови утре.</string>
+    <string name="narration_busy">Услугата за озвучаване е заета в момента. Опитайте отново след няколко минути.</string>
+    <string name="narration_playback_failed">Това озвучаване не можа да се пусне. Докоснете „Опитайте отново“, за да го изтеглите пак.</string>
+    <string name="story_not_found">Тази приказка вече не е налична. Върнете се и изберете друга.</string>
+    <string name="action_try_again">Опитайте отново</string>
+    <string name="sounds_audio_busy">Звуците не могат да започнат, докато друго приложение използва аудио, например при обаждане. Опитайте отново, когато приключи.</string>
+    <string name="sounds_start_failed">Звук не можа да започне на този телефон. Поставете на пауза и пуснете отново.</string>
+    <string name="bedtime_notif_denied">Известията за Lullaby Haven са изключени, затова напомнянето не може да се покаже. Включете ги от Настройки на телефона.</string>
+    <string name="feedback_no_email">Не е намерено приложение за имейл. Пишете ни на %1$s.</string>
 </resources>

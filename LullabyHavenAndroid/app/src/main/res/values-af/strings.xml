@@ -59,4 +59,14 @@
     <string name="notif_playing">Speel slaapklanke</string>
     <string name="notif_stop">Stop</string>
     <string name="feedback_send">Stuur terugvoer</string>
+    <string name="narration_offline">Kon nie die vertelling laai nie. Kontroleer jou internetverbinding en probeer weer.</string>
+    <string name="narration_limit">Jy het vandag se vertellingslimiet bereik. Stories wat jy reeds gespeel het, werk steeds. Probeer môre nuwes.</string>
+    <string name="narration_busy">Die vertellingsdiens is nou besig. Probeer oor \'n paar minute weer.</string>
+    <string name="narration_playback_failed">Hierdie vertelling kon nie gespeel word nie. Tik op Probeer weer om dit weer af te laai.</string>
+    <string name="story_not_found">Hierdie storie is nie meer beskikbaar nie. Gaan terug en kies \'n ander een.</string>
+    <string name="action_try_again">Probeer weer</string>
+    <string name="sounds_audio_busy">Klanke kan nie begin terwyl \'n ander app klank gebruik nie, soos \'n oproep. Probeer weer wanneer dit klaar is.</string>
+    <string name="sounds_start_failed">\'n Klank kon nie op hierdie foon begin nie. Onderbreek en speel weer.</string>
+    <string name="bedtime_notif_denied">Kennisgewings is af vir Lullaby Haven, so die herinnering kan nie wys nie. Skakel dit aan in jou foon se Instellings.</string>
+    <string name="feedback_no_email">Geen e-posapp gevind nie. Skryf aan ons by %1$s.</string>
 </resources>

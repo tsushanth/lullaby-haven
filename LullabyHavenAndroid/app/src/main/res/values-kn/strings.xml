@@ -59,4 +59,14 @@
     <string name="notif_playing">ನಿದ್ರೆಯ ಧ್ವನಿಗಳನ್ನು ಪ್ಲೇ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
     <string name="notif_stop">ನಿಲ್ಲಿಸಿ</string>
     <string name="feedback_send">ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ</string>
+    <string name="narration_offline">ನಿರೂಪಣೆಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="narration_limit">ಇಂದಿನ ನಿರೂಪಣೆ ಮಿತಿಯನ್ನು ನೀವು ತಲುಪಿದ್ದೀರಿ. ನೀವು ಈಗಾಗಲೇ ಪ್ಲೇ ಮಾಡಿದ ಕಥೆಗಳು ಇನ್ನೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ. ಹೊಸ ಕಥೆಗಳನ್ನು ನಾಳೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="narration_busy">ನಿರೂಪಣೆ ಸೇವೆ ಈಗ ಬ್ಯುಸಿಯಾಗಿದೆ. ಕೆಲವು ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="narration_playback_failed">ಈ ನಿರೂಪಣೆಯನ್ನು ಪ್ಲೇ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ಅದನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು “ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ” ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="story_not_found">ಈ ಕಥೆ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ಹಿಂದಕ್ಕೆ ಹೋಗಿ ಬೇರೆ ಕಥೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="action_try_again">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="sounds_audio_busy">ಬೇರೆ ಆ್ಯಪ್ ಆಡಿಯೋ ಬಳಸುತ್ತಿರುವಾಗ (ಉದಾ. ಕರೆ) ಧ್ವನಿಗಳು ಪ್ರಾರಂಭವಾಗುವುದಿಲ್ಲ. ಅದು ಮುಗಿದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="sounds_start_failed">ಈ ಫೋನ್‌ನಲ್ಲಿ ಒಂದು ಧ್ವನಿ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ. ವಿರಾಮಗೊಳಿಸಿ ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven ಗೆ ಅಧಿಸೂಚನೆಗಳು ಆಫ್ ಆಗಿವೆ, ಆದ್ದರಿಂದ ಜ್ಞಾಪನೆ ತೋರಿಸಲು ಆಗುವುದಿಲ್ಲ. ನಿಮ್ಮ ಫೋನ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅವುಗಳನ್ನು ಆನ್ ಮಾಡಿ.</string>
+    <string name="feedback_no_email">ಯಾವುದೇ ಇಮೇಲ್ ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ. %1$s ಗೆ ನಮಗೆ ಬರೆಯಿರಿ.</string>
 </resources>

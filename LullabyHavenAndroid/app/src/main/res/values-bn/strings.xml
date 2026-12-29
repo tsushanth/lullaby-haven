@@ -59,4 +59,14 @@
     <string name="notif_playing">ঘুমের শব্দ চলছে</string>
     <string name="notif_stop">বন্ধ করুন</string>
     <string name="feedback_send">মতামত পাঠান</string>
+    <string name="narration_offline">বর্ণনা লোড করা যায়নি। আপনার ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</string>
+    <string name="narration_limit">আজকের বর্ণনার সীমা শেষ হয়ে গেছে। আগে শোনা গল্পগুলো এখনও চলবে। নতুন গল্প কাল চেষ্টা করুন।</string>
+    <string name="narration_busy">বর্ণনা পরিষেবা এখন ব্যস্ত। কয়েক মিনিট পরে আবার চেষ্টা করুন।</string>
+    <string name="narration_playback_failed">এই বর্ণনাটি চালানো যায়নি। আবার ডাউনলোড করতে আবার চেষ্টা করুন-এ ট্যাপ করুন।</string>
+    <string name="story_not_found">এই গল্পটি আর পাওয়া যাচ্ছে না। ফিরে গিয়ে অন্য একটি বেছে নিন।</string>
+    <string name="action_try_again">আবার চেষ্টা করুন</string>
+    <string name="sounds_audio_busy">অন্য কোনো অ্যাপ অডিও ব্যবহার করার সময়, যেমন কলের সময়, সাউন্ড চালু হতে পারে না। সেটি শেষ হলে আবার চেষ্টা করুন।</string>
+    <string name="sounds_start_failed">এই ফোনে একটি সাউন্ড চালু করা যায়নি। থামিয়ে আবার চালান।</string>
+    <string name="bedtime_notif_denied">Lullaby Haven-এর বিজ্ঞপ্তি বন্ধ আছে, তাই রিমাইন্ডার দেখানো যাচ্ছে না। আপনার ফোনের সেটিংসে গিয়ে এগুলো চালু করুন।</string>
+    <string name="feedback_no_email">কোনো ইমেল অ্যাপ পাওয়া যায়নি। আমাদের %1$s ঠিকানায় লিখুন।</string>
 </resources>

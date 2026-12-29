@@ -59,4 +59,14 @@
     <string name="notif_playing">ਨੀਂਦ ਦੀਆਂ ਆਵਾਜ਼ਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</string>
     <string name="notif_stop">ਬੰਦ ਕਰੋ</string>
     <string name="feedback_send">ਫੀਡਬੈਕ ਭੇਜੋ</string>
+    <string name="narration_offline">ਕਹਾਣੀ ਦਾ ਆਡੀਓ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="narration_limit">ਤੁਸੀਂ ਅੱਜ ਦੀ ਕਹਾਣੀ ਆਡੀਓ ਦੀ ਸੀਮਾ ਤੱਕ ਪਹੁੰਚ ਗਏ ਹੋ। ਜੋ ਕਹਾਣੀਆਂ ਤੁਸੀਂ ਪਹਿਲਾਂ ਸੁਣ ਚੁੱਕੇ ਹੋ, ਉਹ ਅਜੇ ਵੀ ਚੱਲਣਗੀਆਂ। ਨਵੀਆਂ ਕਹਾਣੀਆਂ ਕੱਲ੍ਹ ਸੁਣੋ।</string>
+    <string name="narration_busy">ਕਹਾਣੀ ਆਡੀਓ ਸੇਵਾ ਇਸ ਵੇਲੇ ਰੁੱਝੀ ਹੋਈ ਹੈ। ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="narration_playback_failed">ਇਹ ਕਹਾਣੀ ਆਡੀਓ ਚਲਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਇਸਨੂੰ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="story_not_found">ਇਹ ਕਹਾਣੀ ਹੁਣ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਵਾਪਸ ਜਾਓ ਅਤੇ ਕੋਈ ਹੋਰ ਚੁਣੋ।</string>
+    <string name="action_try_again">ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="sounds_audio_busy">ਜਦੋਂ ਕੋਈ ਹੋਰ ਐਪ ਆਡੀਓ ਵਰਤ ਰਹੀ ਹੋਵੇ, ਜਿਵੇਂ ਕਿ ਕਾਲ, ਤਾਂ ਆਵਾਜ਼ਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਇਸਦੇ ਖਤਮ ਹੋਣ \'ਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="sounds_start_failed">ਇਸ ਫ਼ੋਨ \'ਤੇ ਇੱਕ ਆਵਾਜ਼ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕੀ। ਰੋਕੋ ਅਤੇ ਦੁਬਾਰਾ ਚਲਾਓ।</string>
+    <string name="bedtime_notif_denied">Lullaby Haven ਲਈ ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ, ਇਸ ਲਈ ਰੀਮਾਈਂਡਰ ਨਹੀਂ ਦਿਖ ਸਕਦਾ। ਇਨ੍ਹਾਂ ਨੂੰ ਆਪਣੇ ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰੋ।</string>
+    <string name="feedback_no_email">ਕੋਈ ਈਮੇਲ ਐਪ ਨਹੀਂ ਮਿਲੀ। ਸਾਨੂੰ %1$s \'ਤੇ ਲਿਖੋ।</string>
 </resources>

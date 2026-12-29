@@ -59,4 +59,14 @@
     <string name="notif_playing">Ұйқы дыбыстары ойнатылуда</string>
     <string name="notif_stop">Тоқтату</string>
     <string name="feedback_send">Пікір жіберу</string>
+    <string name="narration_offline">Дауыстап оқуды жүктеу мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз.</string>
+    <string name="narration_limit">Бүгінгі дауыстап оқу шегіне жеттіңіз. Бұрын тыңдаған ертегілер әлі де жұмыс істейді. Жаңаларын ертең көріңіз.</string>
+    <string name="narration_busy">Дауыстап оқу қызметі қазір бос емес. Бірнеше минуттан кейін қайталап көріңіз.</string>
+    <string name="narration_playback_failed">Бұл дауыстап оқуды ойнату мүмкін болмады. Қайта жүктеп алу үшін «Қайталау» түймесін түртіңіз.</string>
+    <string name="story_not_found">Бұл ертегі енді қолжетімді емес. Артқа оралып, басқасын таңдаңыз.</string>
+    <string name="action_try_again">Қайталау</string>
+    <string name="sounds_audio_busy">Басқа қолданба аудионы пайдаланып жатқанда (мысалы, қоңырау кезінде) дыбыстар қосылмайды. Ол аяқталғанда қайталап көріңіз.</string>
+    <string name="sounds_start_failed">Бұл телефонда дыбыс қосылмады. Кідіртіп, қайта ойнатыңыз.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven үшін хабарландырулар өшірулі, сондықтан еске салғыш көрсетілмейді. Оларды телефонның Параметрлерінде қосыңыз.</string>
+    <string name="feedback_no_email">Электрондық пошта қолданбасы табылмады. Бізге %1$s мекенжайына жазыңыз.</string>
 </resources>

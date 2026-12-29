@@ -59,4 +59,14 @@
     <string name="notif_playing">झोपेचे आवाज वाजत आहेत</string>
     <string name="notif_stop">थांबवा</string>
     <string name="feedback_send">अभिप्राय पाठवा</string>
+    <string name="narration_offline">निवेदन लोड करता आले नाही. तुमचे इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="narration_limit">तुम्ही आजची निवेदनाची मर्यादा गाठली आहे. आधी ऐकलेल्या कथा अजूनही चालतील. नवीन कथा उद्या ऐका.</string>
+    <string name="narration_busy">निवेदन सेवा सध्या व्यस्त आहे. काही मिनिटांनी पुन्हा प्रयत्न करा.</string>
+    <string name="narration_playback_failed">हे निवेदन प्ले करता आले नाही. ते पुन्हा डाउनलोड करण्यासाठी पुन्हा प्रयत्न करा वर टॅप करा.</string>
+    <string name="story_not_found">ही कथा आता उपलब्ध नाही. मागे जा आणि दुसरी निवडा.</string>
+    <string name="action_try_again">पुन्हा प्रयत्न करा</string>
+    <string name="sounds_audio_busy">दुसरे ॲप ऑडिओ वापरत असताना, जसे की कॉल, आवाज सुरू होऊ शकत नाहीत. ते संपल्यावर पुन्हा प्रयत्न करा.</string>
+    <string name="sounds_start_failed">या फोनवर एक आवाज सुरू होऊ शकला नाही. थांबवा आणि पुन्हा प्ले करा.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven साठी सूचना बंद आहेत, त्यामुळे रिमाइंडर दिसू शकत नाही. तुमच्या फोनच्या सेटिंग्जमध्ये त्या सुरू करा.</string>
+    <string name="feedback_no_email">कोणतेही ईमेल ॲप सापडले नाही. आम्हाला %1$s वर लिहा.</string>
 </resources>

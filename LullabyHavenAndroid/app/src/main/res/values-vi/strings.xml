@@ -58,4 +58,14 @@
     <string name="notif_playing">Đang phát âm thanh ru ngủ</string>
     <string name="notif_stop">Dừng</string>
     <string name="feedback_send">Gửi phản hồi</string>
+    <string name="narration_offline">Không tải được phần đọc truyện. Hãy kiểm tra kết nối Internet rồi thử lại.</string>
+    <string name="narration_limit">Bạn đã dùng hết lượt đọc truyện hôm nay. Những truyện đã phát vẫn nghe được. Hãy thử truyện mới vào ngày mai.</string>
+    <string name="narration_busy">Dịch vụ đọc truyện đang bận. Hãy thử lại sau vài phút.</string>
+    <string name="narration_playback_failed">Không phát được phần đọc này. Nhấn Thử lại để tải lại.</string>
+    <string name="story_not_found">Truyện này không còn nữa. Hãy quay lại và chọn truyện khác.</string>
+    <string name="action_try_again">Thử lại</string>
+    <string name="sounds_audio_busy">Không thể bật âm thanh khi ứng dụng khác đang dùng âm thanh, chẳng hạn như cuộc gọi. Hãy thử lại khi kết thúc.</string>
+    <string name="sounds_start_failed">Không bật được một âm thanh trên điện thoại này. Hãy tạm dừng rồi phát lại.</string>
+    <string name="bedtime_notif_denied">Thông báo của Lullaby Haven đang tắt nên không hiện được lời nhắc. Hãy bật thông báo trong phần Cài đặt của điện thoại.</string>
+    <string name="feedback_no_email">Không tìm thấy ứng dụng email. Hãy viết cho chúng tôi theo địa chỉ %1$s.</string>
 </resources>

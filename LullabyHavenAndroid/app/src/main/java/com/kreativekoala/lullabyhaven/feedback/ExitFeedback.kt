@@ -183,9 +183,10 @@ object ExitFeedback {
     }
 
     /** The user tapped "Send feedback". */
-    fun onSettingsFeedback(context: Context) {
+    /** Returns false when no question will show, so the caller can offer another way to reach us. */
+    fun onSettingsFeedback(context: Context): Boolean {
         engine(context)
-        request(TRIGGER_SETTINGS, FormFamily.EXIT, Origin.USER_REQUESTED)
+        return request(TRIGGER_SETTINGS, FormFamily.EXIT, Origin.USER_REQUESTED) is PromptResult.Granted
     }
 
     fun finished(handle: PromptHandle) {

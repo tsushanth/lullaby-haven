@@ -59,4 +59,14 @@
     <string name="notif_playing">Yuxu səsləri oxunur</string>
     <string name="notif_stop">Dayandır</string>
     <string name="feedback_send">Rəy göndər</string>
+    <string name="narration_offline">Səsləndirməni yükləmək mümkün olmadı. İnternet bağlantınızı yoxlayın və yenidən cəhd edin.</string>
+    <string name="narration_limit">Bugünkü səsləndirmə limitinə çatdınız. Artıq oxutduğunuz nağıllar yenə işləyir. Yenilərini sabah sınayın.</string>
+    <string name="narration_busy">Səsləndirmə xidməti hazırda məşğuldur. Bir neçə dəqiqədən sonra yenidən cəhd edin.</string>
+    <string name="narration_playback_failed">Bu səsləndirməni oxutmaq mümkün olmadı. Yenidən endirmək üçün \"Yenidən cəhd edin\" düyməsinə toxunun.</string>
+    <string name="story_not_found">Bu nağıl artıq mövcud deyil. Geri qayıdın və başqasını seçin.</string>
+    <string name="action_try_again">Yenidən cəhd edin</string>
+    <string name="sounds_audio_busy">Başqa tətbiq səsdən istifadə edərkən (məsələn, zəng zamanı) səslər başlaya bilmir. Bitəndə yenidən cəhd edin.</string>
+    <string name="sounds_start_failed">Bu telefonda bir səs başlamadı. Fasilə verin və yenidən oxudun.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven üçün bildirişlər söndürülüb, ona görə xatırlatma göstərilə bilmir. Onları telefonunuzun Ayarlarında aktiv edin.</string>
+    <string name="feedback_no_email">E-poçt tətbiqi tapılmadı. Bizə %1$s ünvanına yazın.</string>
 </resources>

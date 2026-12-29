@@ -68,12 +68,26 @@ class StoryNarrationRepository @Inject constructor(
 
             val body = response.body() ?: error("TTS response had no audio body")
 
-            body.byteStream().use { input ->
-                cacheFile.outputStream().use { output -> input.copyTo(output) }
+            // Write to a side file and rename when complete: a download cut off half way must never become the cached
+            // narration, or every later Play would load the damaged file and nothing would ever play.
+            val part = File(cacheFile.parentFile, cacheFile.name + ".part")
+            try {
+                body.byteStream().use { input ->
+                    part.outputStream().use { output -> input.copyTo(output) }
+                }
+                if (part.length() == 0L) error("TTS response was empty")
+                if (!part.renameTo(cacheFile)) error("Could not save narration")
+            } finally {
+                part.delete()
             }
 
             cacheFile
         }
+    }
+
+    /** Deletes the cached narration for [storyId] (it could not be played), so the next try downloads it again. */
+    fun discard(storyId: String) {
+        File(narrationDir(), "narration_${storyId}_$defaultVoiceId.mp3").delete()
     }
 
     private companion object {

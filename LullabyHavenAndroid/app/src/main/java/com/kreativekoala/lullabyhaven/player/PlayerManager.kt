@@ -25,7 +25,9 @@ data class PlaybackState(
     val isPlaying: Boolean = false,
     val currentStoryId: String? = null,
     val positionMs: Long = 0L,
-    val durationMs: Long = 0L
+    val durationMs: Long = 0L,
+    /** The story's audio could not be played (for example a damaged file). Play would do nothing until it is loaded again. */
+    val failedStoryId: String? = null
 )
 
 /**
@@ -87,6 +89,13 @@ class PlayerManager @Inject constructor(
                 }
             }
 
+            override fun onPlayerError(error: androidx.media3.common.PlaybackException) {
+                // Forget the item so the next play() prepares it again, and tell the screen.
+                com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_play_error")
+                val id = _state.value.currentStoryId
+                _state.value = _state.value.copy(isPlaying = false, currentStoryId = null, failedStoryId = id)
+            }
+
             override fun onEvents(p: Player, events: Player.Events) {
                 _state.value = _state.value.copy(
                     positionMs = p.currentPosition.coerceAtLeast(0L),
@@ -107,6 +116,7 @@ class PlayerManager @Inject constructor(
 
     fun play(storyId: String, uri: String, title: String? = null) {
         connectToService()
+        if (_state.value.failedStoryId != null) _state.value = _state.value.copy(failedStoryId = null)
         if (_state.value.currentStoryId != storyId) {
             // Feature counter: a story was started (no story id or title is sent).
             com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_played")

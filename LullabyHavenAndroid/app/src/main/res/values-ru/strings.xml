@@ -58,4 +58,14 @@
     <string name="notif_playing">Воспроизводятся звуки для сна</string>
     <string name="notif_stop">Стоп</string>
     <string name="feedback_send">Отправить отзыв</string>
+    <string name="narration_offline">Не удалось загрузить озвучку. Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="narration_limit">Вы достигли дневного лимита озвучки. Уже прослушанные истории по-прежнему доступны. Новые можно будет послушать завтра.</string>
+    <string name="narration_busy">Сервис озвучки сейчас перегружен. Повторите попытку через несколько минут.</string>
+    <string name="narration_playback_failed">Не удалось воспроизвести эту озвучку. Нажмите «Повторить», чтобы скачать её заново.</string>
+    <string name="story_not_found">Эта история больше недоступна. Вернитесь и выберите другую.</string>
+    <string name="action_try_again">Повторить</string>
+    <string name="sounds_audio_busy">Звуки не могут включиться, пока другое приложение использует аудио, например во время звонка. Повторите попытку, когда это закончится.</string>
+    <string name="sounds_start_failed">Не удалось включить звук на этом телефоне. Поставьте на паузу и включите снова.</string>
+    <string name="bedtime_notif_denied">Уведомления для Lullaby Haven отключены, поэтому напоминание не может появиться. Включите их в настройках телефона.</string>
+    <string name="feedback_no_email">Почтовое приложение не найдено. Напишите нам на %1$s.</string>
 </resources>

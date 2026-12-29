@@ -58,4 +58,14 @@
     <string name="notif_playing">Reproduzindo sons para dormir</string>
     <string name="notif_stop">Parar</string>
     <string name="feedback_send">Enviar feedback</string>
+    <string name="narration_offline">Não foi possível carregar a narração. Verifique sua conexão com a internet e tente de novo.</string>
+    <string name="narration_limit">Você atingiu o limite de narrações de hoje. As histórias que você já ouviu continuam funcionando. Tente novas amanhã.</string>
+    <string name="narration_busy">O serviço de narração está ocupado agora. Tente de novo em alguns minutos.</string>
+    <string name="narration_playback_failed">Não foi possível reproduzir esta narração. Toque em Tentar de novo para baixá-la novamente.</string>
+    <string name="story_not_found">Esta história não está mais disponível. Volte e escolha outra.</string>
+    <string name="action_try_again">Tentar de novo</string>
+    <string name="sounds_audio_busy">Os sons não podem começar enquanto outro app estiver usando o áudio, como em uma ligação. Tente de novo quando terminar.</string>
+    <string name="sounds_start_failed">Não foi possível iniciar um som neste celular. Pause e reproduza de novo.</string>
+    <string name="bedtime_notif_denied">As notificações do Lullaby Haven estão desativadas, então o lembrete não pode aparecer. Ative-as nas Configurações do celular.</string>
+    <string name="feedback_no_email">Nenhum app de e-mail encontrado. Escreva para nós em %1$s.</string>
 </resources>

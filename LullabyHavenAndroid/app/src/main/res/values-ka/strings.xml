@@ -59,4 +59,14 @@
     <string name="notif_playing">ძილის ხმები უკრავს</string>
     <string name="notif_stop">შეჩერება</string>
     <string name="feedback_send">გამოხმაურების გაგზავნა</string>
+    <string name="narration_offline">თხრობის ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ ინტერნეტ-კავშირი და სცადეთ ხელახლა.</string>
+    <string name="narration_limit">დღევანდელი თხრობის ლიმიტი ამოიწურა. უკვე მოსმენილი ზღაპრები კვლავ იმუშავებს. ახლები ხვალ სცადეთ.</string>
+    <string name="narration_busy">თხრობის სერვისი ახლა დაკავებულია. სცადეთ რამდენიმე წუთში.</string>
+    <string name="narration_playback_failed">ამ თხრობის დაკვრა ვერ მოხერხდა. შეეხეთ „ხელახლა ცდას“, რომ ისევ ჩამოტვირთოთ.</string>
+    <string name="story_not_found">ეს ზღაპარი აღარ არის ხელმისაწვდომი. დაბრუნდით და აირჩიეთ სხვა.</string>
+    <string name="action_try_again">ხელახლა ცდა</string>
+    <string name="sounds_audio_busy">ხმები ვერ ჩაირთვება, სანამ სხვა აპი იყენებს აუდიოს, მაგალითად ზარის დროს. სცადეთ ხელახლა, როცა დასრულდება.</string>
+    <string name="sounds_start_failed">ამ ტელეფონზე ხმა ვერ ჩაირთო. დააპაუზეთ და ისევ ჩართეთ.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven-ის შეტყობინებები გამორთულია, ამიტომ შეხსენება ვერ გამოჩნდება. ჩართეთ ისინი ტელეფონის პარამეტრებში.</string>
+    <string name="feedback_no_email">ელფოსტის აპი ვერ მოიძებნა. მოგვწერეთ მისამართზე %1$s.</string>
 </resources>

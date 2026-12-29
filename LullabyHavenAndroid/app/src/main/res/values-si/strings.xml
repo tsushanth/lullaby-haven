@@ -59,4 +59,14 @@
     <string name="notif_playing">නින්ද ශබ්ද ධාවනය වෙමින්</string>
     <string name="notif_stop">නවත්වන්න</string>
     <string name="feedback_send">ප්‍රතිපෝෂණ යවන්න</string>
+    <string name="narration_offline">කථනය පූරණය කළ නොහැකි විය. ඔබගේ අන්තර්ජාල සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="narration_limit">ඔබ අද දින කථන සීමාවට ළඟා වී ඇත. ඔබ දැනටමත් වාදනය කළ කතා තවමත් ක්‍රියා කරයි. හෙට නව කතා උත්සාහ කරන්න.</string>
+    <string name="narration_busy">කථන සේවාව මේ මොහොතේ කාර්යබහුලයි. මිනිත්තු කිහිපයකින් නැවත උත්සාහ කරන්න.</string>
+    <string name="narration_playback_failed">මෙම කථනය වාදනය කළ නොහැකි විය. එය නැවත බාගැනීමට නැවත උත්සාහ කරන්න තට්ටු කරන්න.</string>
+    <string name="story_not_found">මෙම කතාව තවදුරටත් ලබා ගත නොහැක. ආපසු ගොස් වෙනත් එකක් තෝරන්න.</string>
+    <string name="action_try_again">නැවත උත්සාහ කරන්න</string>
+    <string name="sounds_audio_busy">ඇමතුමක් වැනි වෙනත් යෙදුමක් ශ්‍රව්‍ය භාවිත කරන විට ශබ්ද ආරම්භ කළ නොහැක. එය අවසන් වූ පසු නැවත උත්සාහ කරන්න.</string>
+    <string name="sounds_start_failed">මෙම දුරකථනයේ ශබ්දයක් ආරම්භ කළ නොහැකි විය. විරාම කර නැවත වාදනය කරන්න.</string>
+    <string name="bedtime_notif_denied">Lullaby Haven සඳහා දැනුම්දීම් අක්‍රිය කර ඇති නිසා සිහිකැඳවීම පෙන්විය නොහැක. ඔබගේ දුරකථනයේ සැකසීම් තුළ ඒවා සක්‍රිය කරන්න.</string>
+    <string name="feedback_no_email">ඊමේල් යෙදුමක් හමු නොවීය. %1$s වෙත අපට ලියන්න.</string>
 </resources>

@@ -58,4 +58,14 @@
     <string name="notif_playing">Reprodukcija zvukova za spavanje</string>
     <string name="notif_stop">Zaustavi</string>
     <string name="feedback_send">Pošalji povratne informacije</string>
+    <string name="narration_offline">Nije moguće učitati naraciju. Provjerite internetsku vezu i pokušajte ponovo.</string>
+    <string name="narration_limit">Dostigli ste današnje ograničenje naracije. Priče koje ste već slušali i dalje rade. Nove probajte sutra.</string>
+    <string name="narration_busy">Usluga naracije je trenutno zauzeta. Pokušajte ponovo za nekoliko minuta.</string>
+    <string name="narration_playback_failed">Ova naracija se ne može reproducirati. Dodirnite Pokušaj ponovo da je ponovo preuzmete.</string>
+    <string name="story_not_found">Ova priča više nije dostupna. Vratite se i odaberite drugu.</string>
+    <string name="action_try_again">Pokušaj ponovo</string>
+    <string name="sounds_audio_busy">Zvukovi se ne mogu pokrenuti dok druga aplikacija koristi audio, npr. tokom poziva. Pokušajte ponovo kada završi.</string>
+    <string name="sounds_start_failed">Zvuk se ne može pokrenuti na ovom telefonu. Pauzirajte i ponovo pustite.</string>
+    <string name="bedtime_notif_denied">Obavještenja za Lullaby Haven su isključena, pa se podsjetnik ne može prikazati. Uključite ih u Postavkama telefona.</string>
+    <string name="feedback_no_email">Nije pronađena aplikacija za e-poštu. Pišite nam na %1$s.</string>
 </resources>
