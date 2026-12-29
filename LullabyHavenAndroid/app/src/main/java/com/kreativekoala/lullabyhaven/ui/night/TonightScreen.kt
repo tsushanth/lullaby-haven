@@ -67,6 +67,10 @@ fun TonightScreen(
         if (!storyPlaying) (whatsNewActivity as? androidx.activity.ComponentActivity)
             ?.let { com.kreativekoala.update.InAppUpdate.onHomeResumed(it) }
     }
+    // Leaving Tonight, or something starting to play, cancels this visit's pending card / Play prompt.
+    androidx.compose.runtime.DisposableEffect(idle) {
+        onDispose { if (idle) com.kreativekoala.update.InAppUpdate.onHomeLeft() }
+    }
 
     Column(
         modifier = Modifier
