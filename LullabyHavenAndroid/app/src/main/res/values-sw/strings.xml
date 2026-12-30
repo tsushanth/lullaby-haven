@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Sauti imeshindwa kuanza kwenye simu hii. Sitisha kisha ucheze tena.</string>
     <string name="bedtime_notif_denied">Arifa zimezimwa kwa Lullaby Haven, kwa hivyo kikumbusho hakiwezi kuonekana. Ziwashe katika Mipangilio ya simu yako.</string>
     <string name="feedback_no_email">Hakuna programu ya barua pepe iliyopatikana. Tuandikie kwa %1$s.</string>
+    <string name="action_cancel">Ghairi</string>
+    <string name="narration_slow">Hadithi ya kwanza inaweza kuchukua hadi dakika moja kuandaliwa. Zinazofuata huanza haraka zaidi.</string>
+    <string name="narration_cancelled">Usimulizi umesimamishwa. Hadithi bado iko hapa ili uisome, au gusa Jaribu tena ili uisikilize.</string>
 </resources>

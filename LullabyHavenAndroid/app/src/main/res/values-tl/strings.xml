@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Hindi makapagsimula ang isang tunog sa phone na ito. I-pause at i-play ulit.</string>
     <string name="bedtime_notif_denied">Naka-off ang mga notification para sa Lullaby Haven, kaya hindi lalabas ang paalala. I-on ang mga ito sa Settings ng iyong phone.</string>
     <string name="feedback_no_email">Walang nakitang email app. Sumulat sa amin sa %1$s.</string>
+    <string name="action_cancel">Kanselahin</string>
+    <string name="narration_slow">Maaaring umabot nang hanggang isang minuto ang paghahanda ng unang kuwento. Mas mabilis magsisimula ang mga susunod.</string>
+    <string name="narration_cancelled">Itinigil ang pagsasalaysay. Narito pa rin ang kuwento para basahin, o i-tap ang Subukan ulit para marinig ito.</string>
 </resources>

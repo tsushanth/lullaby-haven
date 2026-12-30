@@ -70,4 +70,7 @@
     <string name="sounds_start_failed">A sound couldn\'t start on this phone. Pause and play again.</string>
     <string name="bedtime_notif_denied">Notifications are off for Lullaby Haven, so the reminder can\'t show. Turn them on in your phone\'s Settings.</string>
     <string name="feedback_no_email">No email app found. Write to us at %1$s.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="narration_slow">The first story can take up to a minute to prepare. Later ones start faster.</string>
+    <string name="narration_cancelled">Narration stopped. The story is still here to read, or tap Try again to hear it.</string>
 </resources>

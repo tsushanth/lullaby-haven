@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Ett ljud kunde inte starta på den här telefonen. Pausa och spela igen.</string>
     <string name="bedtime_notif_denied">Aviseringar är avstängda för Lullaby Haven, så påminnelsen kan inte visas. Aktivera dem i telefonens inställningar.</string>
     <string name="feedback_no_email">Ingen e-postapp hittades. Skriv till oss på %1$s.</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="narration_slow">Den första sagan kan ta upp till en minut att förbereda. Nästa startar snabbare.</string>
+    <string name="narration_cancelled">Uppläsningen stoppades. Sagan finns kvar här att läsa, eller tryck på Försök igen för att lyssna på den.</string>
 </resources>

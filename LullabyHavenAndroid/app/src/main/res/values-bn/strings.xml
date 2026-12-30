@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">এই ফোনে একটি সাউন্ড চালু করা যায়নি। থামিয়ে আবার চালান।</string>
     <string name="bedtime_notif_denied">Lullaby Haven-এর বিজ্ঞপ্তি বন্ধ আছে, তাই রিমাইন্ডার দেখানো যাচ্ছে না। আপনার ফোনের সেটিংসে গিয়ে এগুলো চালু করুন।</string>
     <string name="feedback_no_email">কোনো ইমেল অ্যাপ পাওয়া যায়নি। আমাদের %1$s ঠিকানায় লিখুন।</string>
+    <string name="action_cancel">বাতিল করুন</string>
+    <string name="narration_slow">প্রথম গল্পটি তৈরি হতে এক মিনিট পর্যন্ত সময় লাগতে পারে। পরেরগুলো দ্রুত শুরু হয়।</string>
+    <string name="narration_cancelled">বর্ণনা বন্ধ করা হয়েছে। গল্পটি এখনও পড়ার জন্য এখানে আছে, অথবা শুনতে আবার চেষ্টা করুন-এ ট্যাপ করুন।</string>
 </resources>

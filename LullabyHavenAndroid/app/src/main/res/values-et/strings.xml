@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Heli ei õnnestunud selles telefonis käivitada. Peata ja esita uuesti.</string>
     <string name="bedtime_notif_denied">Rakenduse Lullaby Haven märguanded on välja lülitatud, seega meeldetuletust ei saa kuvada. Lülita need sisse telefoni seadetes.</string>
     <string name="feedback_no_email">E-posti rakendust ei leitud. Kirjuta meile aadressil %1$s.</string>
+    <string name="action_cancel">Tühista</string>
+    <string name="narration_slow">Esimese loo ettevalmistamine võib võtta kuni minuti. Järgmised algavad kiiremini.</string>
+    <string name="narration_cancelled">Ettelugemine peatati. Lugu on endiselt siin lugemiseks või puuduta nuppu Proovi uuesti, et seda kuulata.</string>
 </resources>

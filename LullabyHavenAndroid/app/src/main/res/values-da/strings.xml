@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">En lyd kunne ikke starte på denne telefon. Sæt på pause, og afspil igen.</string>
     <string name="bedtime_notif_denied">Notifikationer er slået fra for Lullaby Haven, så påmindelsen kan ikke vises. Slå dem til under Indstillinger på din telefon.</string>
     <string name="feedback_no_email">Der blev ikke fundet nogen mailapp. Skriv til os på %1$s.</string>
+    <string name="action_cancel">Annuller</string>
+    <string name="narration_slow">Den første historie kan tage op til et minut at forberede. De næste starter hurtigere.</string>
+    <string name="narration_cancelled">Oplæsningen er stoppet. Historien er her stadig, så du kan læse den, eller tryk på Prøv igen for at høre den.</string>
 </resources>

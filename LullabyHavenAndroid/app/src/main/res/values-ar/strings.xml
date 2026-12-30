@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">تعذّر تشغيل أحد الأصوات على هذا الهاتف. أوقفه مؤقتًا ثم شغّله مرة أخرى.</string>
     <string name="bedtime_notif_denied">الإشعارات متوقفة لتطبيق Lullaby Haven، لذا لا يمكن عرض التذكير. فعّلها من إعدادات هاتفك.</string>
     <string name="feedback_no_email">لم يتم العثور على تطبيق بريد إلكتروني. راسلنا على %1$s.</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="narration_slow">قد يستغرق تجهيز القصة الأولى ما يصل إلى دقيقة. أما القصص التالية فتبدأ بشكل أسرع.</string>
+    <string name="narration_cancelled">توقّف السرد. لا تزال القصة هنا لقراءتها، أو انقر على حاول مرة أخرى للاستماع إليها.</string>
 </resources>

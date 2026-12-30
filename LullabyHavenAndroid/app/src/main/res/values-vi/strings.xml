@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Không bật được một âm thanh trên điện thoại này. Hãy tạm dừng rồi phát lại.</string>
     <string name="bedtime_notif_denied">Thông báo của Lullaby Haven đang tắt nên không hiện được lời nhắc. Hãy bật thông báo trong phần Cài đặt của điện thoại.</string>
     <string name="feedback_no_email">Không tìm thấy ứng dụng email. Hãy viết cho chúng tôi theo địa chỉ %1$s.</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="narration_slow">Câu chuyện đầu tiên có thể mất tới một phút để chuẩn bị. Những câu chuyện sau sẽ bắt đầu nhanh hơn.</string>
+    <string name="narration_cancelled">Đã dừng đọc truyện. Câu chuyện vẫn ở đây để bạn đọc, hoặc nhấn vào Thử lại để nghe.</string>
 </resources>

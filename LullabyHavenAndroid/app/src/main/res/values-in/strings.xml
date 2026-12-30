@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Suara tidak dapat dimulai di ponsel ini. Jeda, lalu putar lagi.</string>
     <string name="bedtime_notif_denied">Notifikasi untuk Lullaby Haven nonaktif, jadi pengingat tidak dapat muncul. Aktifkan di Setelan ponsel Anda.</string>
     <string name="feedback_no_email">Aplikasi email tidak ditemukan. Kirim email kepada kami di %1$s.</string>
+    <string name="action_cancel">Batal</string>
+    <string name="narration_slow">Cerita pertama bisa memerlukan waktu hingga satu menit untuk disiapkan. Cerita berikutnya dimulai lebih cepat.</string>
+    <string name="narration_cancelled">Narasi dihentikan. Cerita masih ada di sini untuk dibaca, atau ketuk Coba lagi untuk mendengarkannya.</string>
 </resources>

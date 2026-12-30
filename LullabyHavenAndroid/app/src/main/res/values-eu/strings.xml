@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Ezin izan da soinu bat abiarazi telefono honetan. Pausatu eta erreproduzitu berriro.</string>
     <string name="bedtime_notif_denied">Lullaby Haven-en jakinarazpenak desaktibatuta daude, eta ezin da gogorarazpena erakutsi. Aktibatu itzazu telefonoaren Ezarpenetan.</string>
     <string name="feedback_no_email">Ez da posta elektronikoko aplikaziorik aurkitu. Idatzi iezaguzu helbide honetara: %1$s.</string>
+    <string name="action_cancel">Utzi</string>
+    <string name="narration_slow">Lehen ipuina prestatzeak minutu bat ere iraun dezake. Hurrengoak azkarrago hasten dira.</string>
+    <string name="narration_cancelled">Narrazioa gelditu da. Ipuina hemen duzu oraindik irakurtzeko; bestela, sakatu Saiatu berriro entzuteko.</string>
 </resources>

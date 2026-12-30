@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ບໍ່ສາມາດເລີ່ມສຽງໃນໂທລະສັບນີ້ໄດ້. ຢຸດຊົ່ວຄາວ ແລ້ວຫຼິ້ນໃໝ່.</string>
     <string name="bedtime_notif_denied">ການແຈ້ງເຕືອນຂອງ Lullaby Haven ຖືກປິດຢູ່ ຈຶ່ງບໍ່ສາມາດສະແດງການເຕືອນໄດ້. ເປີດມັນໃນການຕັ້ງຄ່າຂອງໂທລະສັບ.</string>
     <string name="feedback_no_email">ບໍ່ພົບແອັບອີເມວ. ຂຽນຫາພວກເຮົາທີ່ %1$s.</string>
+    <string name="action_cancel">ຍົກເລີກ</string>
+    <string name="narration_slow">ນິທານເລື່ອງທຳອິດອາດໃຊ້ເວລາກະກຽມເຖິງໜຶ່ງນາທີ. ເລື່ອງຕໍ່ໆໄປຈະເລີ່ມໄວຂຶ້ນ.</string>
+    <string name="narration_cancelled">ຢຸດການເລົ່າແລ້ວ. ນິທານຍັງຢູ່ບ່ອນນີ້ໃຫ້ອ່ານ, ຫຼື ແຕະ ລອງໃໝ່ ເພື່ອຟັງ.</string>
 </resources>

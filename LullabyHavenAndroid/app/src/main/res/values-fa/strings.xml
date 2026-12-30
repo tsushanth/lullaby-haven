@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">یک صدا در این گوشی شروع نشد. مکث کنید و دوباره پخش کنید.</string>
     <string name="bedtime_notif_denied">اعلان‌های Lullaby Haven خاموش است، بنابراین یادآور نمایش داده نمی‌شود. آن‌ها را در تنظیمات گوشی روشن کنید.</string>
     <string name="feedback_no_email">هیچ برنامه ایمیلی پیدا نشد. به نشانی %1$s برای ما بنویسید.</string>
+    <string name="action_cancel">لغو</string>
+    <string name="narration_slow">آماده‌سازی اولین داستان ممکن است تا یک دقیقه طول بکشد. داستان‌های بعدی سریع‌تر شروع می‌شوند.</string>
+    <string name="narration_cancelled">روایت متوقف شد. داستان هنوز برای خواندن اینجاست، یا برای شنیدن آن روی دوباره امتحان کنید ضربه بزنید.</string>
 </resources>

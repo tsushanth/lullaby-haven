@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Энэ утсан дээр дуу эхэлж чадсангүй. Түр зогсоогоод дахин тоглуулна уу.</string>
     <string name="bedtime_notif_denied">Lullaby Haven-ий мэдэгдэл унтраастай байгаа тул сануулга харагдахгүй. Утасныхаа Тохиргоо хэсэгт асаана уу.</string>
     <string name="feedback_no_email">Имэйлийн апп олдсонгүй. %1$s хаягаар бидэнд бичнэ үү.</string>
+    <string name="action_cancel">Цуцлах</string>
+    <string name="narration_slow">Эхний үлгэрийг бэлтгэхэд нэг минут хүртэл хугацаа шаардагдаж магадгүй. Дараагийнх нь илүү хурдан эхэлнэ.</string>
+    <string name="narration_cancelled">Уншлагыг зогсоолоо. Үлгэр уншихад бэлэн хэвээр байна, эсвэл сонсохын тулд «Дахин оролдох»-ыг товшино уу.</string>
 </resources>

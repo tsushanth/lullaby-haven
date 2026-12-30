@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Այս հեռախոսում ձայնը չհաջողվեց միացնել։ Դադարեցրեք և նորից միացրեք։</string>
     <string name="bedtime_notif_denied">Lullaby Haven-ի ծանուցումներն անջատված են, ուստի հիշեցումը չի կարող ցուցադրվել։ Միացրեք դրանք հեռախոսի Կարգավորումներում։</string>
     <string name="feedback_no_email">Էլփոստի հավելված չի գտնվել։ Գրեք մեզ %1$s հասցեով։</string>
+    <string name="action_cancel">Չեղարկել</string>
+    <string name="narration_slow">Առաջին հեքիաթի պատրաստումը կարող է տևել մինչև մեկ րոպե։ Հաջորդները ավելի արագ են սկսվում։</string>
+    <string name="narration_cancelled">Ընթերցումը դադարեցվեց։ Հեքիաթը դեռ այստեղ է կարդալու համար, կամ հպեք «Նորից փորձել»՝ այն լսելու համար։</string>
 </resources>

@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Nie udało się włączyć dźwięku na tym telefonie. Wstrzymaj i odtwórz ponownie.</string>
     <string name="bedtime_notif_denied">Powiadomienia z Lullaby Haven są wyłączone, więc przypomnienie się nie wyświetli. Włącz je w Ustawieniach telefonu.</string>
     <string name="feedback_no_email">Nie znaleziono aplikacji pocztowej. Napisz do nas na adres %1$s.</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="narration_slow">Przygotowanie pierwszej bajki może potrwać do minuty. Kolejne zaczynają się szybciej.</string>
+    <string name="narration_cancelled">Czytanie zatrzymane. Bajka nadal jest tu do przeczytania lub dotknij Spróbuj ponownie, aby ją usłyszeć.</string>
 </resources>

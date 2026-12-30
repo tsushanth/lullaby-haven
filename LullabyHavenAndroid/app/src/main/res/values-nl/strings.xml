@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Een geluid kan niet starten op deze telefoon. Pauzeer en speel opnieuw af.</string>
     <string name="bedtime_notif_denied">Meldingen staan uit voor Lullaby Haven, dus de herinnering kan niet worden getoond. Zet ze aan in de Instellingen van je telefoon.</string>
     <string name="feedback_no_email">Geen e-mailapp gevonden. Schrijf ons op %1$s.</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="narration_slow">Het voorbereiden van het eerste verhaal kan tot een minuut duren. Volgende verhalen starten sneller.</string>
+    <string name="narration_cancelled">Voorlezen gestopt. Het verhaal staat er nog om te lezen, of tik op Opnieuw proberen om het te horen.</string>
 </resources>

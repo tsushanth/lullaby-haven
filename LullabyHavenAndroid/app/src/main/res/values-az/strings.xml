@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Bu telefonda bir səs başlamadı. Fasilə verin və yenidən oxudun.</string>
     <string name="bedtime_notif_denied">Lullaby Haven üçün bildirişlər söndürülüb, ona görə xatırlatma göstərilə bilmir. Onları telefonunuzun Ayarlarında aktiv edin.</string>
     <string name="feedback_no_email">E-poçt tətbiqi tapılmadı. Bizə %1$s ünvanına yazın.</string>
+    <string name="action_cancel">Ləğv et</string>
+    <string name="narration_slow">İlk nağılın hazırlanması bir dəqiqəyə qədər çəkə bilər. Sonrakılar daha tez başlayır.</string>
+    <string name="narration_cancelled">Səsləndirmə dayandırıldı. Nağıl hələ də oxumaq üçün buradadır, və ya onu dinləmək üçün Yenidən cəhd edin düyməsinə toxunun.</string>
 </resources>

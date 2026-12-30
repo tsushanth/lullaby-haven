@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Ein Klang konnte auf diesem Handy nicht starten. Pausiere und spiele ihn erneut ab.</string>
     <string name="bedtime_notif_denied">Benachrichtigungen für Lullaby Haven sind deaktiviert, daher kann die Erinnerung nicht angezeigt werden. Aktiviere sie in den Einstellungen deines Handys.</string>
     <string name="feedback_no_email">Keine E-Mail-App gefunden. Schreib uns an %1$s.</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="narration_slow">Die Vorbereitung der ersten Geschichte kann bis zu einer Minute dauern. Weitere starten schneller.</string>
+    <string name="narration_cancelled">Vorlesen gestoppt. Die Geschichte ist weiterhin zum Lesen da, oder tippe auf „Noch einmal versuchen“, um sie anzuhören.</string>
 </resources>

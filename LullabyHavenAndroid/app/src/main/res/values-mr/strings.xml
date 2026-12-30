@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">या फोनवर एक आवाज सुरू होऊ शकला नाही. थांबवा आणि पुन्हा प्ले करा.</string>
     <string name="bedtime_notif_denied">Lullaby Haven साठी सूचना बंद आहेत, त्यामुळे रिमाइंडर दिसू शकत नाही. तुमच्या फोनच्या सेटिंग्जमध्ये त्या सुरू करा.</string>
     <string name="feedback_no_email">कोणतेही ईमेल ॲप सापडले नाही. आम्हाला %1$s वर लिहा.</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="narration_slow">पहिली गोष्ट तयार होण्यासाठी एक मिनिटापर्यंत वेळ लागू शकतो. नंतरच्या गोष्टी लवकर सुरू होतात.</string>
+    <string name="narration_cancelled">कथन थांबवले. गोष्ट अजूनही वाचण्यासाठी येथे आहे, किंवा ती ऐकण्यासाठी पुन्हा प्रयत्न करा वर टॅप करा.</string>
 </resources>

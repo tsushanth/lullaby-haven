@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ဤဖုန်းတွင် အသံတစ်ခု စတင်၍မရပါ။ ခဏရပ်ပြီး ပြန်ဖွင့်ပါ။</string>
     <string name="bedtime_notif_denied">Lullaby Haven အတွက် အကြောင်းကြားချက်များ ပိတ်ထားသောကြောင့် သတိပေးချက်ကို ပြ၍မရပါ။ ဖုန်း၏ ဆက်တင်များတွင် ဖွင့်ပါ။</string>
     <string name="feedback_no_email">အီးမေးလ်အက်ပ် မတွေ့ပါ။ %1$s သို့ ကျွန်ုပ်တို့ထံ စာရေးပါ။</string>
+    <string name="action_cancel">မလုပ်တော့ပါ</string>
+    <string name="narration_slow">ပထမပုံပြင်ကို ပြင်ဆင်ရန် တစ်မိနစ်အထိ ကြာနိုင်ပါသည်။ နောက်ပိုင်းပုံပြင်များ ပိုမြန်စွာ စတင်ပါမည်။</string>
+    <string name="narration_cancelled">ပြောပြခြင်းကို ရပ်လိုက်ပါပြီ။ ပုံပြင်ကို ဤနေရာတွင် ဆက်ဖတ်နိုင်ပါသည်၊ သို့မဟုတ် နားထောင်ရန် ထပ်ကြိုးစားပါ ကို တို့ပါ။</string>
 </resources>

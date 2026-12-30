@@ -18,11 +18,41 @@ import java.net.UnknownHostException
 /** A failed narration always says what happened and what to do next (unresponsive-tap audit, 2026-12-29). */
 class NarrationFailureTest {
 
-    @Test fun offlineAndTimeoutsSayCheckTheConnection() {
-        for (e in listOf(UnknownHostException("x"), SocketTimeoutException(), IOException("reset"))) {
+    @Test fun offlineSaysCheckTheConnection() {
+        for (e in listOf(UnknownHostException("x"), java.net.ConnectException(), IOException("reset"))) {
             assertEquals(NarrationFailure.OFFLINE, narrationFailureOf(e))
         }
         assertEquals(R.string.narration_offline, narrationFailureText(NarrationFailure.OFFLINE))
+    }
+
+    /** A read timeout is a slow (cold) voice server, not a lost connection: "busy, try again", not "check your internet". */
+    @Test fun aTimeoutSaysBusyNotOffline() {
+        assertEquals(NarrationFailure.BUSY, narrationFailureOf(SocketTimeoutException("timeout")))
+    }
+
+    /**
+     * S22 12-30: the first online narration sat ~55 s on "Preparing narration..." with nothing to tap. The loading state
+     * now explains the wait after a few seconds and always has Cancel; Cancel ends in a state with Try again.
+     */
+    @Test fun preparingNarrationExplainsTheWaitAndCanBeCancelled() {
+        val screen = src("ui/stories/StoryPlayerScreen.kt")
+        val loading = screen.substringAfter("NarrationStatus.LOADING ->").substringBefore("NarrationStatus.FAILED ->")
+        assertTrue(loading.contains("viewModel::cancelNarration"))
+        assertTrue(loading.contains("R.string.action_cancel"))
+        assertTrue(loading.contains("delay(NARRATION_SLOW_AFTER_MS)") && loading.contains("R.string.narration_slow"))
+        assertTrue(com.kreativekoala.lullabyhaven.ui.stories.NARRATION_SLOW_AFTER_MS in 3_000L..10_000L)
+        assertEquals(R.string.narration_cancelled, narrationFailureText(NarrationFailure.CANCELLED))
+
+        val vm = src("ui/stories/StoriesViewModel.kt")
+        val cancel = vm.substringAfter("fun cancelNarration()").substringBefore("fun togglePlayPause")
+        assertTrue(cancel.contains("narrationJob?.cancel()"))
+        assertTrue(cancel.contains("NarrationFailure.CANCELLED"))
+        assertTrue("a second play must cancel the first download", vm.contains("narrationJob?.cancel() // a second tap"))
+    }
+
+    private fun src(path: String): String {
+        val rel = "src/main/java/com/kreativekoala/lullabyhaven/$path"
+        return listOf(rel, "app/$rel").map { java.io.File(it) }.first { it.exists() }.readText()
     }
 
     @Test fun serverRefusalsSayTryLater() {

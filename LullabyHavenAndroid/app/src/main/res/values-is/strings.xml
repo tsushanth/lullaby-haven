@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Ekki tókst að spila hljóð í þessum síma. Gerðu hlé og spilaðu aftur.</string>
     <string name="bedtime_notif_denied">Slökkt er á tilkynningum fyrir Lullaby Haven svo áminningin birtist ekki. Kveiktu á þeim í Stillingum símans.</string>
     <string name="feedback_no_email">Ekkert tölvupóstforrit fannst. Skrifaðu okkur á %1$s.</string>
+    <string name="action_cancel">Hætta við</string>
+    <string name="narration_slow">Undirbúningur fyrstu sögunnar getur tekið allt að mínútu. Næstu sögur byrja hraðar.</string>
+    <string name="narration_cancelled">Upplestur stöðvaður. Sagan er enn hér til lestrar, eða ýttu á Reyna aftur til að hlusta á hana.</string>
 </resources>

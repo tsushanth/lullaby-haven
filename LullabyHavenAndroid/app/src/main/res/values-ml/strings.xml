@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ഈ ഫോണിൽ ഒരു ശബ്ദം ആരംഭിക്കാനായില്ല. താൽക്കാലികമായി നിർത്തി വീണ്ടും പ്ലേ ചെയ്യുക.</string>
     <string name="bedtime_notif_denied">Lullaby Haven-ന്റെ അറിയിപ്പുകൾ ഓഫാണ്, അതിനാൽ ഓർമ്മപ്പെടുത്തൽ കാണിക്കാനാവില്ല. ഫോണിന്റെ ക്രമീകരണങ്ങളിൽ അവ ഓണാക്കുക.</string>
     <string name="feedback_no_email">ഇമെയിൽ ആപ്പ് കണ്ടെത്തിയില്ല. %1$s എന്ന വിലാസത്തിൽ ഞങ്ങൾക്ക് എഴുതുക.</string>
+    <string name="action_cancel">റദ്ദാക്കുക</string>
+    <string name="narration_slow">ആദ്യ കഥ തയ്യാറാക്കാൻ ഒരു മിനിറ്റ് വരെ എടുത്തേക്കാം. തുടർന്നുള്ളവ വേഗത്തിൽ ആരംഭിക്കും.</string>
+    <string name="narration_cancelled">വിവരണം നിർത്തി. കഥ വായിക്കാൻ ഇപ്പോഴും ഇവിടെയുണ്ട്, അല്ലെങ്കിൽ കേൾക്കാൻ വീണ്ടും ശ്രമിക്കുക ടാപ്പ് ചെയ്യുക.</string>
 </resources>

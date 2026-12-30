@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Звукот не можеше да започне на овој телефон. Паузирајте и пуштете повторно.</string>
     <string name="bedtime_notif_denied">Известувањата за Lullaby Haven се исклучени, па потсетникот не може да се прикаже. Вклучете ги во Поставките на телефонот.</string>
     <string name="feedback_no_email">Не е најдена апликација за е-пошта. Пишете ни на %1$s.</string>
+    <string name="action_cancel">Откажи</string>
+    <string name="narration_slow">Подготовката на првата приказна може да трае до една минута. Следните започнуваат побрзо.</string>
+    <string name="narration_cancelled">Раскажувањето е запрено. Приказната е сè уште тука за читање или допрете „Обиди се повторно“ за да ја слушнете.</string>
 </resources>

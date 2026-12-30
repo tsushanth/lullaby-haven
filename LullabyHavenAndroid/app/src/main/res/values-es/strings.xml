@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">No se pudo iniciar un sonido en este teléfono. Pausa y vuelve a reproducir.</string>
     <string name="bedtime_notif_denied">Las notificaciones de Lullaby Haven están desactivadas, así que el recordatorio no puede mostrarse. Actívalas en los Ajustes del teléfono.</string>
     <string name="feedback_no_email">No se encontró ninguna app de correo. Escríbenos a %1$s.</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="narration_slow">La primera historia puede tardar hasta un minuto en prepararse. Las siguientes empiezan más rápido.</string>
+    <string name="narration_cancelled">Narración detenida. La historia sigue aquí para leerla, o toca Intentar de nuevo para escucharla.</string>
 </resources>

@@ -32,6 +32,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -92,12 +95,30 @@ fun StoryPlayerScreen(
 
             when (narrationState.status) {
                 NarrationStatus.LOADING -> {
+                    // The first narration can take a while (the voice server wakes up): say so after a few seconds,
+                    // and always offer a way out so the screen never looks stuck.
+                    var slow by remember(storyId) { mutableStateOf(false) }
+                    LaunchedEffect(storyId) {
+                        kotlinx.coroutines.delay(NARRATION_SLOW_AFTER_MS)
+                        slow = true
+                    }
                     CircularProgressIndicator(modifier = Modifier.padding(top = 24.dp))
                     Text(
                         stringResource(R.string.narration_preparing),
                         style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.padding(top = 8.dp)
                     )
+                    if (slow) {
+                        Text(
+                            stringResource(R.string.narration_slow),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(top = 4.dp)
+                        )
+                    }
+                    OutlinedButton(onClick = viewModel::cancelNarration, modifier = Modifier.padding(top = 12.dp)) {
+                        Text(stringResource(R.string.action_cancel))
+                    }
                 }
                 NarrationStatus.FAILED -> {
                     val failure = narrationState.failure ?: NarrationFailure.OTHER
@@ -168,6 +189,9 @@ fun StoryPlayerScreen(
     }
 }
 
+/** After this long on "Preparing narration..." the screen explains that the first one can take a while. */
+internal const val NARRATION_SLOW_AFTER_MS = 6_000L
+
 /** What the person is told for each narration failure: what happened and what to do next. */
 internal fun narrationFailureText(failure: NarrationFailure): Int = when (failure) {
     NarrationFailure.OFFLINE -> R.string.narration_offline
@@ -175,5 +199,6 @@ internal fun narrationFailureText(failure: NarrationFailure): Int = when (failur
     NarrationFailure.BUSY -> R.string.narration_busy
     NarrationFailure.NOT_FOUND -> R.string.story_not_found
     NarrationFailure.PLAYBACK -> R.string.narration_playback_failed
+    NarrationFailure.CANCELLED -> R.string.narration_cancelled
     NarrationFailure.OTHER -> R.string.narration_unavailable
 }

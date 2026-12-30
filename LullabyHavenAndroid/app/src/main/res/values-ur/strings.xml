@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">اس فون پر ایک آواز شروع نہیں ہو سکی۔ روکیں اور دوبارہ چلائیں۔</string>
     <string name="bedtime_notif_denied">Lullaby Haven کے لیے اطلاعات بند ہیں، اس لیے یاد دہانی نظر نہیں آ سکتی۔ انہیں اپنے فون کی ترتیبات میں آن کریں۔</string>
     <string name="feedback_no_email">کوئی ای میل ایپ نہیں ملی۔ ہمیں %1$s پر لکھیں۔</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="narration_slow">پہلی کہانی تیار ہونے میں ایک منٹ تک لگ سکتا ہے۔ بعد والی کہانیاں جلدی شروع ہوتی ہیں۔</string>
+    <string name="narration_cancelled">بیانیہ روک دیا گیا۔ کہانی اب بھی پڑھنے کے لیے یہاں موجود ہے، یا اسے سننے کے لیے دوبارہ کوشش کریں پر تھپتھپائیں۔</string>
 </resources>

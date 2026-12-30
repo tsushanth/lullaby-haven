@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Një tingull nuk mund të nisë në këtë telefon. Ndalo dhe luaj përsëri.</string>
     <string name="bedtime_notif_denied">Njoftimet për Lullaby Haven janë të çaktivizuara, ndaj kujtesa nuk mund të shfaqet. Aktivizoji te Cilësimet e telefonit.</string>
     <string name="feedback_no_email">Nuk u gjet asnjë aplikacion emaili. Na shkruaj në %1$s.</string>
+    <string name="action_cancel">Anulo</string>
+    <string name="narration_slow">Përgatitja e përrallës së parë mund të zgjasë deri në një minutë. Të tjerat nisin më shpejt.</string>
+    <string name="narration_cancelled">Rrëfimi u ndalua. Përralla është ende këtu për t\'u lexuar, ose trokit te Provo përsëri për ta dëgjuar.</string>
 </resources>

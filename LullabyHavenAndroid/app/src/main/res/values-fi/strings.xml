@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Ääntä ei voitu käynnistää tällä puhelimella. Keskeytä ja toista uudelleen.</string>
     <string name="bedtime_notif_denied">Sovelluksen Lullaby Haven ilmoitukset ovat pois päältä, joten muistutusta ei voi näyttää. Ota ne käyttöön puhelimen asetuksista.</string>
     <string name="feedback_no_email">Sähköpostisovellusta ei löytynyt. Kirjoita meille osoitteeseen %1$s.</string>
+    <string name="action_cancel">Peruuta</string>
+    <string name="narration_slow">Ensimmäisen sadun valmistelu voi kestää jopa minuutin. Seuraavat alkavat nopeammin.</string>
+    <string name="narration_cancelled">Kerronta pysäytettiin. Satu on yhä luettavissa täällä, tai kuuntele se napauttamalla Yritä uudelleen.</string>
 </resources>

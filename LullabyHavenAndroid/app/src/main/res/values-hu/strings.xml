@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Egy hangot nem sikerült elindítani ezen a telefonon. Szüneteltesd, majd indítsd el újra.</string>
     <string name="bedtime_notif_denied">A Lullaby Haven értesítései ki vannak kapcsolva, ezért az emlékeztető nem jelenhet meg. Kapcsold be őket a telefon Beállítások menüjében.</string>
     <string name="feedback_no_email">Nem található e-mail-alkalmazás. Írj nekünk ide: %1$s.</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="narration_slow">Az első mese előkészítése akár egy percig is eltarthat. A későbbiek gyorsabban indulnak.</string>
+    <string name="narration_cancelled">A felolvasás leállt. A mese továbbra is itt van, elolvashatod, vagy koppints az Újrapróbálás gombra a meghallgatásához.</string>
 </resources>

@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">לא ניתן היה להפעיל צליל בטלפון הזה. יש להשהות ולהפעיל שוב.</string>
     <string name="bedtime_notif_denied">ההתראות של Lullaby Haven כבויות, ולכן התזכורת לא יכולה להופיע. אפשר להפעיל אותן בהגדרות של הטלפון.</string>
     <string name="feedback_no_email">לא נמצאה אפליקציית אימייל. אפשר לכתוב לנו לכתובת %1$s.</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="narration_slow">הכנת הסיפור הראשון עשויה להימשך עד דקה. הסיפורים הבאים יתחילו מהר יותר.</string>
+    <string name="narration_cancelled">ההקראה הופסקה. הסיפור עדיין כאן לקריאה, או אפשר להקיש על ניסיון חוזר כדי לשמוע אותו.</string>
 </resources>

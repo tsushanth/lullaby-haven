@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Un so no s\'ha pogut iniciar en aquest telèfon. Posa\'l en pausa i torna\'l a reproduir.</string>
     <string name="bedtime_notif_denied">Les notificacions de Lullaby Haven estan desactivades, així que el recordatori no es pot mostrar. Activa-les a la Configuració del telèfon.</string>
     <string name="feedback_no_email">No s\'ha trobat cap app de correu. Escriu-nos a %1$s.</string>
+    <string name="action_cancel">Cancel·la</string>
+    <string name="narration_slow">La primera història pot trigar fins a un minut a preparar-se. Les següents comencen més de pressa.</string>
+    <string name="narration_cancelled">S\'ha aturat la narració. La història encara és aquí per llegir-la, o toca Torna-ho a provar per escoltar-la.</string>
 </resources>

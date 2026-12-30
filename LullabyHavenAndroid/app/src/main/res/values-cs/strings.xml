@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Zvuk se na tomto telefonu nepodařilo spustit. Pozastavte ho a pusťte znovu.</string>
     <string name="bedtime_notif_denied">Oznámení pro Lullaby Haven jsou vypnutá, takže připomenutí se nemůže zobrazit. Zapněte je v Nastavení telefonu.</string>
     <string name="feedback_no_email">Nebyla nalezena žádná e‑mailová aplikace. Napište nám na %1$s.</string>
+    <string name="action_cancel">Zrušit</string>
+    <string name="narration_slow">Příprava prvního příběhu může trvat až minutu. Další začnou rychleji.</string>
+    <string name="narration_cancelled">Předčítání bylo zastaveno. Příběh si můžete dál přečíst, nebo si ho poslechněte klepnutím na Zkusit znovu.</string>
 </resources>

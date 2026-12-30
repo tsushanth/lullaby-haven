@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Satu bunyi tidak dapat dimulakan pada telefon ini. Jeda dan main semula.</string>
     <string name="bedtime_notif_denied">Pemberitahuan dimatikan untuk Lullaby Haven, jadi peringatan tidak dapat dipaparkan. Hidupkannya dalam Tetapan telefon anda.</string>
     <string name="feedback_no_email">Tiada apl e-mel ditemui. Tulis kepada kami di %1$s.</string>
+    <string name="action_cancel">Batal</string>
+    <string name="narration_slow">Cerita pertama boleh mengambil masa sehingga seminit untuk disediakan. Cerita seterusnya bermula lebih cepat.</string>
+    <string name="narration_cancelled">Penceritaan dihentikan. Cerita masih ada di sini untuk dibaca, atau ketik Cuba lagi untuk mendengarnya.</string>
 </resources>
