@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">මෙම දුරකථනයේ ශබ්දයක් ආරම්භ කළ නොහැකි විය. විරාම කර නැවත වාදනය කරන්න.</string>
     <string name="bedtime_notif_denied">Lullaby Haven සඳහා දැනුම්දීම් අක්‍රිය කර ඇති නිසා සිහිකැඳවීම පෙන්විය නොහැක. ඔබගේ දුරකථනයේ සැකසීම් තුළ ඒවා සක්‍රිය කරන්න.</string>
     <string name="feedback_no_email">ඊමේල් යෙදුමක් හමු නොවීය. %1$s වෙත අපට ලියන්න.</string>
+    <string name="action_cancel">අවලංගු කරන්න</string>
+    <string name="narration_slow">පළමු කතාව සූදානම් වීමට මිනිත්තුවක් දක්වා ගත විය හැක. පසුව එන ඒවා වේගයෙන් ආරම්භ වේ.</string>
+    <string name="narration_cancelled">කථනය නවත්වන ලදී. කතාව කියවීමට තවමත් මෙහි ඇත, නැතහොත් එයට සවන් දීමට නැවත උත්සාහ කරන්න තට්ටු කරන්න.</string>
 </resources>

@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Бул телефондо үн иштеген жок. Тындырып, кайра ойнотуңуз.</string>
     <string name="bedtime_notif_denied">Lullaby Haven үчүн билдирмелер өчүк, ошондуктан эскертме көрүнбөйт. Аларды телефондун Жөндөөлөрүнөн күйгүзүңүз.</string>
     <string name="feedback_no_email">Электрондук почта колдонмосу табылган жок. Бизге %1$s дарегине жазыңыз.</string>
+    <string name="action_cancel">Жокко чыгаруу</string>
+    <string name="narration_slow">Биринчи жомокту даярдоо бир мүнөткө чейин созулушу мүмкүн. Кийинкилери тезирээк башталат.</string>
+    <string name="narration_cancelled">Окуу токтотулду. Жомок окуу үчүн дагы эле ушул жерде, же аны угуу үчүн «Кайра аракет кылуу» баскычын басыңыз.</string>
 </resources>

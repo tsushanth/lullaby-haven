@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ამ ტელეფონზე ხმა ვერ ჩაირთო. დააპაუზეთ და ისევ ჩართეთ.</string>
     <string name="bedtime_notif_denied">Lullaby Haven-ის შეტყობინებები გამორთულია, ამიტომ შეხსენება ვერ გამოჩნდება. ჩართეთ ისინი ტელეფონის პარამეტრებში.</string>
     <string name="feedback_no_email">ელფოსტის აპი ვერ მოიძებნა. მოგვწერეთ მისამართზე %1$s.</string>
+    <string name="action_cancel">გაუქმება</string>
+    <string name="narration_slow">პირველი ზღაპრის მომზადებას შეიძლება ერთ წუთამდე დასჭირდეს. შემდეგები უფრო სწრაფად იწყება.</string>
+    <string name="narration_cancelled">თხრობა შეჩერდა. ზღაპარი კვლავ აქ არის წასაკითხად, ან შეეხეთ „ხელახლა ცდა“-ს მის მოსასმენად.</string>
 </resources>

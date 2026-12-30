@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Šiame telefone nepavyko paleisti garso. Pristabdykite ir paleiskite dar kartą.</string>
     <string name="bedtime_notif_denied">Lullaby Haven pranešimai išjungti, todėl priminimas negali būti rodomas. Įjunkite juos telefono nustatymuose.</string>
     <string name="feedback_no_email">Nerasta el. pašto programa. Rašykite mums adresu %1$s.</string>
+    <string name="action_cancel">Atšaukti</string>
+    <string name="narration_slow">Pirmosios pasakos paruošimas gali užtrukti iki minutės. Kitos prasideda greičiau.</string>
+    <string name="narration_cancelled">Skaitymas sustabdytas. Pasaką vis dar galite perskaityti čia arba palieskite Bandyti dar kartą, kad ją išgirstumėte.</string>
 </resources>

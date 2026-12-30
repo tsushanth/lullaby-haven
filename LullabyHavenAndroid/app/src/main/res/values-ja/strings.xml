@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">このスマートフォンでサウンドを再生できませんでした。一時停止してからもう一度再生してください。</string>
     <string name="bedtime_notif_denied">Lullaby Haven の通知がオフになっているため、リマインダーを表示できません。スマートフォンの設定で通知をオンにしてください。</string>
     <string name="feedback_no_email">メールアプリが見つかりません。%1$s までご連絡ください。</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="narration_slow">最初のお話の準備には最大1分ほどかかることがあります。2回目以降はもっと早く始まります。</string>
+    <string name="narration_cancelled">読み上げを停止しました。お話はこのまま読むことができます。聞くには「再試行」をタップしてください。</string>
 </resources>

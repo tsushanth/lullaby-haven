@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">เปิดเสียงบนโทรศัพท์เครื่องนี้ไม่ได้ หยุดชั่วคราวแล้วเล่นอีกครั้ง</string>
     <string name="bedtime_notif_denied">การแจ้งเตือนของ Lullaby Haven ปิดอยู่ จึงแสดงการเตือนไม่ได้ เปิดได้ในการตั้งค่าของโทรศัพท์</string>
     <string name="feedback_no_email">ไม่พบแอปอีเมล เขียนถึงเราได้ที่ %1$s</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="narration_slow">นิทานเรื่องแรกอาจใช้เวลาเตรียมนานถึงหนึ่งนาที เรื่องต่อๆ ไปจะเริ่มเร็วขึ้น</string>
+    <string name="narration_cancelled">หยุดการเล่าแล้ว ยังอ่านนิทานได้ที่นี่ หรือแตะ ลองอีกครั้ง เพื่อฟัง</string>
 </resources>

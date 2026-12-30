@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Не ўдалося запусціць гук на гэтым тэлефоне. Пастаўце на паўзу і ўключыце зноў.</string>
     <string name="bedtime_notif_denied">Апавяшчэнні для Lullaby Haven выключаны, таму напамін не можа з\'явіцца. Уключыце іх у Наладах тэлефона.</string>
     <string name="feedback_no_email">Праграма электроннай пошты не знойдзена. Напішыце нам на %1$s.</string>
+    <string name="action_cancel">Скасаваць</string>
+    <string name="narration_slow">Падрыхтоўка першай казкі можа заняць да хвіліны. Наступныя пачынаюцца хутчэй.</string>
+    <string name="narration_cancelled">Агучванне спынена. Казка па-ранейшаму тут, каб яе прачытаць, або націсніце «Паспрабаваць яшчэ раз», каб яе праслухаць.</string>
 </resources>

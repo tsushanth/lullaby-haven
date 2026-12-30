@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">សំឡេងមួយមិនអាចចាប់ផ្តើមនៅលើទូរសព្ទនេះបានទេ។ សូមផ្អាក ហើយចាក់ម្តងទៀត។</string>
     <string name="bedtime_notif_denied">ការជូនដំណឹងត្រូវបានបិទសម្រាប់ Lullaby Haven ដូច្នេះការរំលឹកមិនអាចបង្ហាញបានទេ។ សូមបើកវានៅក្នុងការកំណត់ទូរសព្ទរបស់អ្នក។</string>
     <string name="feedback_no_email">រកមិនឃើញកម្មវិធីអ៊ីមែលទេ។ សូមសរសេរមកយើងតាម %1$s។</string>
+    <string name="action_cancel">បោះបង់</string>
+    <string name="narration_slow">រឿងដំបូងអាចចំណាយពេលរហូតដល់មួយនាទីដើម្បីរៀបចំ។ រឿងបន្ទាប់ៗនឹងចាប់ផ្ដើមលឿនជាងនេះ។</string>
+    <string name="narration_cancelled">ការនិទានត្រូវបានបញ្ឈប់។ រឿងនៅតែមាននៅទីនេះសម្រាប់អាន ឬចុច ព្យាយាមម្តងទៀត ដើម្បីស្ដាប់វា។</string>
 </resources>

@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ಈ ಫೋನ್‌ನಲ್ಲಿ ಒಂದು ಧ್ವನಿ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ. ವಿರಾಮಗೊಳಿಸಿ ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ.</string>
     <string name="bedtime_notif_denied">Lullaby Haven ಗೆ ಅಧಿಸೂಚನೆಗಳು ಆಫ್ ಆಗಿವೆ, ಆದ್ದರಿಂದ ಜ್ಞಾಪನೆ ತೋರಿಸಲು ಆಗುವುದಿಲ್ಲ. ನಿಮ್ಮ ಫೋನ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅವುಗಳನ್ನು ಆನ್ ಮಾಡಿ.</string>
     <string name="feedback_no_email">ಯಾವುದೇ ಇಮೇಲ್ ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ. %1$s ಗೆ ನಮಗೆ ಬರೆಯಿರಿ.</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="narration_slow">ಮೊದಲ ಕಥೆ ಸಿದ್ಧವಾಗಲು ಒಂದು ನಿಮಿಷದವರೆಗೆ ತೆಗೆದುಕೊಳ್ಳಬಹುದು. ನಂತರದವು ಬೇಗನೆ ಪ್ರಾರಂಭವಾಗುತ್ತವೆ.</string>
+    <string name="narration_cancelled">ನಿರೂಪಣೆಯನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಕಥೆ ಓದಲು ಇನ್ನೂ ಇಲ್ಲಿದೆ, ಅಥವಾ ಅದನ್ನು ಕೇಳಲು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
 </resources>

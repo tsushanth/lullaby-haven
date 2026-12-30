@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Bu telefonda tovushni ishga tushirib bo‘lmadi. Pauza qilib, qayta ijro eting.</string>
     <string name="bedtime_notif_denied">Lullaby Haven uchun bildirishnomalar o‘chiq, shuning uchun eslatma chiqmaydi. Ularni telefon sozlamalarida yoqing.</string>
     <string name="feedback_no_email">Email ilovasi topilmadi. Bizga %1$s manziliga yozing.</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="narration_slow">Birinchi ertakni tayyorlash bir daqiqagacha vaqt olishi mumkin. Keyingilari tezroq boshlanadi.</string>
+    <string name="narration_cancelled">Hikoya qilish to\'xtatildi. Ertak hali ham o\'qish uchun shu yerda yoki uni tinglash uchun Qaytadan urinish tugmasini bosing.</string>
 </resources>

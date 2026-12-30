@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Un sunet nu a putut porni pe acest telefon. Pune pauză și redă din nou.</string>
     <string name="bedtime_notif_denied">Notificările pentru Lullaby Haven sunt dezactivate, așa că mementoul nu poate apărea. Activează-le din Setările telefonului.</string>
     <string name="feedback_no_email">Nu s-a găsit nicio aplicație de e-mail. Scrie-ne la %1$s.</string>
+    <string name="action_cancel">Anulează</string>
+    <string name="narration_slow">Pregătirea primei povești poate dura până la un minut. Următoarele încep mai repede.</string>
+    <string name="narration_cancelled">Narațiunea a fost oprită. Povestea este în continuare aici pentru a fi citită sau atinge Încearcă din nou pentru a o asculta.</string>
 </resources>

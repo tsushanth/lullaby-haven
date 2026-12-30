@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Šajā tālrunī neizdevās sākt skaņu. Apturiet un atskaņojiet vēlreiz.</string>
     <string name="bedtime_notif_denied">Lullaby Haven paziņojumi ir izslēgti, tāpēc atgādinājumu nevar parādīt. Ieslēdziet tos tālruņa iestatījumos.</string>
     <string name="feedback_no_email">Netika atrasta e-pasta lietotne. Rakstiet mums uz %1$s.</string>
+    <string name="action_cancel">Atcelt</string>
+    <string name="narration_slow">Pirmā stāsta sagatavošana var aizņemt līdz minūtei. Nākamie sākas ātrāk.</string>
+    <string name="narration_cancelled">Stāstījums apturēts. Stāsts joprojām ir šeit, lai to lasītu, vai pieskarieties Mēģināt vēlreiz, lai to noklausītos.</string>
 </resources>

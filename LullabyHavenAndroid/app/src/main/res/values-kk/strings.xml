@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Бұл телефонда дыбыс қосылмады. Кідіртіп, қайта ойнатыңыз.</string>
     <string name="bedtime_notif_denied">Lullaby Haven үшін хабарландырулар өшірулі, сондықтан еске салғыш көрсетілмейді. Оларды телефонның Параметрлерінде қосыңыз.</string>
     <string name="feedback_no_email">Электрондық пошта қолданбасы табылмады. Бізге %1$s мекенжайына жазыңыз.</string>
+    <string name="action_cancel">Бас тарту</string>
+    <string name="narration_slow">Алғашқы ертегіні дайындауға бір минутқа дейін уақыт кетуі мүмкін. Кейінгілері жылдамырақ басталады.</string>
+    <string name="narration_cancelled">Оқу тоқтатылды. Ертегі оқу үшін әлі осында, не оны тыңдау үшін «Қайталау» түймесін түртіңіз.</string>
 </resources>

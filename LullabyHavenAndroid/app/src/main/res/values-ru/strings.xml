@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Не удалось включить звук на этом телефоне. Поставьте на паузу и включите снова.</string>
     <string name="bedtime_notif_denied">Уведомления для Lullaby Haven отключены, поэтому напоминание не может появиться. Включите их в настройках телефона.</string>
     <string name="feedback_no_email">Почтовое приложение не найдено. Напишите нам на %1$s.</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="narration_slow">Подготовка первой сказки может занять до минуты. Следующие запускаются быстрее.</string>
+    <string name="narration_cancelled">Озвучивание остановлено. Сказку по-прежнему можно прочитать здесь или нажмите «Повторить», чтобы её послушать.</string>
 </resources>

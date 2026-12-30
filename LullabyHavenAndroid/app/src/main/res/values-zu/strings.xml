@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">Omunye umsindo awukwazanga ukuqala kule foni. Misa kancane bese udlala futhi.</string>
     <string name="bedtime_notif_denied">Izaziso zivaliwe ku-Lullaby Haven, ngakho isikhumbuzi asikwazi ukuvela. Zivule kokuthi Amasethingi kwefoni yakho.</string>
     <string name="feedback_no_email">Ayikho i-app ye-imeyili etholakele. Sibhalele ku-%1$s.</string>
+    <string name="action_cancel">Khansela</string>
+    <string name="narration_slow">Indaba yokuqala ingathatha kuze kube umzuzu ukulungiselelwa. Ezilandelayo ziqala ngokushesha.</string>
+    <string name="narration_cancelled">Ukulandisa kumisiwe. Indaba isekhona lapha ukuze uyifunde, noma thepha okuthi Zama futhi ukuze uyizwe.</string>
 </resources>

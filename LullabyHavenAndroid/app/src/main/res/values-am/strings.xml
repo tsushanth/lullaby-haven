@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">በዚህ ስልክ ላይ አንድ ድምጽ መጀመር አልቻለም። ባለበት ያቁሙና እንደገና ያጫውቱ።</string>
     <string name="bedtime_notif_denied">ለLullaby Haven ማሳወቂያዎች ጠፍተዋል፣ ስለዚህ አስታዋሹ ሊታይ አይችልም። በስልክዎ ቅንብሮች ውስጥ ያብሯቸው።</string>
     <string name="feedback_no_email">ምንም የኢሜይል መተግበሪያ አልተገኘም። በ%1$s ይጻፉልን።</string>
+    <string name="action_cancel">ሰርዝ</string>
+    <string name="narration_slow">የመጀመሪያው ታሪክ ለመዘጋጀት እስከ አንድ ደቂቃ ሊወስድ ይችላል። ቀጣዮቹ በፍጥነት ይጀምራሉ።</string>
+    <string name="narration_cancelled">ትረካው ቆሟል። ታሪኩ ለማንበብ አሁንም እዚህ አለ፣ ወይም ለማዳመጥ እንደገና ይሞክሩ የሚለውን መታ ያድርጉ።</string>
 </resources>

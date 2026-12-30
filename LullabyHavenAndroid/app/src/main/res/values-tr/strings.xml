@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Bu telefonda bir ses başlatılamadı. Duraklatıp tekrar oynatın.</string>
     <string name="bedtime_notif_denied">Lullaby Haven bildirimleri kapalı olduğu için hatırlatıcı gösterilemiyor. Bildirimleri telefonunuzun Ayarlar bölümünden açın.</string>
     <string name="feedback_no_email">E-posta uygulaması bulunamadı. Bize %1$s adresinden yazın.</string>
+    <string name="action_cancel">İptal</string>
+    <string name="narration_slow">İlk masalın hazırlanması bir dakikaya kadar sürebilir. Sonrakiler daha hızlı başlar.</string>
+    <string name="narration_cancelled">Seslendirme durduruldu. Masal okumak için hâlâ burada; dinlemek için Tekrar dene\'ye dokunun.</string>
 </resources>

@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Zvuk se ne može pokrenuti na ovom telefonu. Pauzirajte i ponovo pustite.</string>
     <string name="bedtime_notif_denied">Obavještenja za Lullaby Haven su isključena, pa se podsjetnik ne može prikazati. Uključite ih u Postavkama telefona.</string>
     <string name="feedback_no_email">Nije pronađena aplikacija za e-poštu. Pišite nam na %1$s.</string>
+    <string name="action_cancel">Otkaži</string>
+    <string name="narration_slow">Priprema prve priče može trajati do jedne minute. Sljedeće počinju brže.</string>
+    <string name="narration_cancelled">Naracija je zaustavljena. Priča je i dalje ovdje za čitanje ili dodirnite Pokušaj ponovo da je čujete.</string>
 </resources>

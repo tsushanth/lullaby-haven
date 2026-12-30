@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Δεν ήταν δυνατή η έναρξη ενός ήχου σε αυτό το τηλέφωνο. Πατήστε παύση και αναπαραγωγή ξανά.</string>
     <string name="bedtime_notif_denied">Οι ειδοποιήσεις είναι απενεργοποιημένες για το Lullaby Haven, οπότε η υπενθύμιση δεν μπορεί να εμφανιστεί. Ενεργοποιήστε τις στις Ρυθμίσεις του τηλεφώνου σας.</string>
     <string name="feedback_no_email">Δεν βρέθηκε εφαρμογή email. Γράψτε μας στο %1$s.</string>
+    <string name="action_cancel">Ακύρωση</string>
+    <string name="narration_slow">Η προετοιμασία της πρώτης ιστορίας μπορεί να διαρκέσει έως ένα λεπτό. Οι επόμενες ξεκινούν πιο γρήγορα.</string>
+    <string name="narration_cancelled">Η αφήγηση διακόπηκε. Η ιστορία είναι ακόμα εδώ για να τη διαβάσετε ή πατήστε Δοκιμάστε ξανά για να την ακούσετε.</string>
 </resources>

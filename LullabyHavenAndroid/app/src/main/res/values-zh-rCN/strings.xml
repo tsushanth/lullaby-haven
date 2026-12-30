@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">此手机上无法启动某个声音。请暂停后再播放。</string>
     <string name="bedtime_notif_denied">Lullaby Haven 的通知已关闭，因此无法显示提醒。请在手机的“设置”中开启通知。</string>
     <string name="feedback_no_email">未找到电子邮件应用。请发送邮件至 %1$s 联系我们。</string>
+    <string name="action_cancel">取消</string>
+    <string name="narration_slow">第一个故事最多可能需要一分钟来准备，之后的故事会开始得更快。</string>
+    <string name="narration_cancelled">朗读已停止。你仍然可以在这里阅读故事，或点按“重试”收听。</string>
 </resources>

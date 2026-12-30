@@ -44,7 +44,8 @@ class StoriesViewModel @Inject constructor(
 enum class NarrationStatus { LOADING, READY, FAILED }
 
 /** Why narration failed, so the screen can say what happened and what to do next. */
-enum class NarrationFailure { OFFLINE, DAILY_LIMIT, BUSY, NOT_FOUND, PLAYBACK, OTHER }
+/** CANCELLED: the person stopped a slow first narration; Try again starts it again. */
+enum class NarrationFailure { OFFLINE, DAILY_LIMIT, BUSY, NOT_FOUND, PLAYBACK, CANCELLED, OTHER }
 
 data class NarrationUiState(
     val status: NarrationStatus = NarrationStatus.LOADING,
@@ -56,7 +57,9 @@ data class NarrationUiState(
 internal fun narrationFailureOf(e: Throwable): NarrationFailure = when (e) {
     is com.kreativekoala.lullabyhaven.data.NarrationLimitException -> NarrationFailure.DAILY_LIMIT
     is com.kreativekoala.lullabyhaven.data.NarrationBackoffException -> NarrationFailure.BUSY
-    is java.net.UnknownHostException, is java.net.SocketTimeoutException, is java.net.ConnectException,
+    // A read timeout means the service answered too slowly (a cold voice server), not that the phone is offline.
+    is java.net.SocketTimeoutException -> NarrationFailure.BUSY
+    is java.net.UnknownHostException, is java.net.ConnectException,
     is javax.net.ssl.SSLException, is java.io.InterruptedIOException -> NarrationFailure.OFFLINE
     is java.io.IOException -> NarrationFailure.OFFLINE
     else -> if (e.message?.contains("HTTP 429") == true || e.message?.contains("HTTP 503") == true) NarrationFailure.BUSY
@@ -90,6 +93,7 @@ class StoryPlayerViewModel @Inject constructor(
      * back to a placeholder tone.
      */
     private var shownStoryId: String? = null
+    private var narrationJob: kotlinx.coroutines.Job? = null
 
     fun playStory(storyId: String) {
         shownStoryId = storyId
@@ -101,7 +105,8 @@ class StoryPlayerViewModel @Inject constructor(
 
         _narrationState.value = NarrationUiState(NarrationStatus.LOADING)
 
-        viewModelScope.launch {
+        narrationJob?.cancel() // a second tap restarts, never runs two downloads
+        narrationJob = viewModelScope.launch {
             narrationRepository.narrationFor(storyId, story.body)
                 .onSuccess { file ->
                     _narrationState.value = NarrationUiState(NarrationStatus.READY)
@@ -131,6 +136,17 @@ class StoryPlayerViewModel @Inject constructor(
                 }
             }
         }
+    }
+
+    /**
+     * Stops a narration that is still being prepared (the first one can take up to a minute while the voice server
+     * wakes up). The story text stays on screen; Try again starts it again.
+     */
+    fun cancelNarration() {
+        if (_narrationState.value.status != NarrationStatus.LOADING) return
+        narrationJob?.cancel()
+        narrationJob = null
+        _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Cancelled", NarrationFailure.CANCELLED)
     }
 
     fun togglePlayPause() = playerManager.togglePlayPause()

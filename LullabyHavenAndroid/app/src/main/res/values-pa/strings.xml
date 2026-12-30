@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">ਇਸ ਫ਼ੋਨ \'ਤੇ ਇੱਕ ਆਵਾਜ਼ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕੀ। ਰੋਕੋ ਅਤੇ ਦੁਬਾਰਾ ਚਲਾਓ।</string>
     <string name="bedtime_notif_denied">Lullaby Haven ਲਈ ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ, ਇਸ ਲਈ ਰੀਮਾਈਂਡਰ ਨਹੀਂ ਦਿਖ ਸਕਦਾ। ਇਨ੍ਹਾਂ ਨੂੰ ਆਪਣੇ ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰੋ।</string>
     <string name="feedback_no_email">ਕੋਈ ਈਮੇਲ ਐਪ ਨਹੀਂ ਮਿਲੀ। ਸਾਨੂੰ %1$s \'ਤੇ ਲਿਖੋ।</string>
+    <string name="action_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="narration_slow">ਪਹਿਲੀ ਕਹਾਣੀ ਤਿਆਰ ਹੋਣ ਵਿੱਚ ਇੱਕ ਮਿੰਟ ਤੱਕ ਲੱਗ ਸਕਦਾ ਹੈ। ਬਾਅਦ ਵਾਲੀਆਂ ਜਲਦੀ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।</string>
+    <string name="narration_cancelled">ਬਿਰਤਾਂਤ ਰੋਕ ਦਿੱਤਾ ਗਿਆ। ਕਹਾਣੀ ਅਜੇ ਵੀ ਪੜ੍ਹਨ ਲਈ ਇੱਥੇ ਹੈ, ਜਾਂ ਇਸਨੂੰ ਸੁਣਨ ਲਈ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
 </resources>

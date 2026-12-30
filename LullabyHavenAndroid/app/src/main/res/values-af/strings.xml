@@ -69,4 +69,7 @@
     <string name="sounds_start_failed">\'n Klank kon nie op hierdie foon begin nie. Onderbreek en speel weer.</string>
     <string name="bedtime_notif_denied">Kennisgewings is af vir Lullaby Haven, so die herinnering kan nie wys nie. Skakel dit aan in jou foon se Instellings.</string>
     <string name="feedback_no_email">Geen e-posapp gevind nie. Skryf aan ons by %1$s.</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="narration_slow">Die eerste storie kan tot \'n minuut neem om voor te berei. Latere stories begin vinniger.</string>
+    <string name="narration_cancelled">Vertelling gestop. Die storie is steeds hier om te lees, of tik Probeer weer om dit te hoor.</string>
 </resources>

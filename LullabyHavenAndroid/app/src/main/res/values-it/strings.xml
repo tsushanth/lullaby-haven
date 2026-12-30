@@ -68,4 +68,7 @@
     <string name="sounds_start_failed">Impossibile avviare un suono su questo telefono. Metti in pausa e riproduci di nuovo.</string>
     <string name="bedtime_notif_denied">Le notifiche di Lullaby Haven sono disattivate, quindi il promemoria non può essere mostrato. Attivale nelle Impostazioni del telefono.</string>
     <string name="feedback_no_email">Nessuna app email trovata. Scrivici all\'indirizzo %1$s.</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="narration_slow">La preparazione della prima storia può richiedere fino a un minuto. Le successive partono più velocemente.</string>
+    <string name="narration_cancelled">Narrazione interrotta. La storia è ancora qui da leggere, oppure tocca Riprova per ascoltarla.</string>
 </resources>
