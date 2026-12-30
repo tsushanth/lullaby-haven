@@ -57,5 +57,11 @@ class LullabyHavenApplication : Application() {
         com.kreativekoala.lullabyhaven.feedback.FeatureEvents.start(this)
         // "What kept you away?" (feedback/ExitFeedback.kt): same quiet-daytime rule, never at bedtime or while anything plays.
         com.kreativekoala.lullabyhaven.feedback.ExitFeedback.busy = { !quietDaytime() }
+        // Fix notices (RatingKit-Android :notices): "we're fixing a problem you ran into" / "it's fixed", from the fix harness via the
+        // failure-reporter Worker. Inert until the Worker serves notices. No ids: this app has no lifecycle install id and no user_ref.
+        com.kreativekoala.notices.Notices.init(this, com.kreativekoala.notices.Notices.Config(
+            appId = "lullabyhaven",
+            analytics = { name, _ -> com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(name) },
+        ))
     }
 }

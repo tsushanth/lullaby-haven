@@ -157,6 +157,7 @@ dependencies {
     // RatingKit (Play In-App Review wrapper, matches iOS review-prompt behavior)
     implementation(project(":ratingkit"))
     implementation(project(":enjoy"))
+    implementation(project(":notices")) // fix notices: "we're fixing a problem you ran into" card (off until the Worker serves notices)
     implementation(project(":whatsnew"))
     implementation(project(":update"))
 
