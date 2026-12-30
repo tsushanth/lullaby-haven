@@ -66,8 +66,12 @@ fun TonightScreen(
         val storyPlaying = (whatsNewActivity.application as? com.kreativekoala.lullabyhaven.LullabyHavenApplication)
             ?.player?.get()?.state?.value?.isPlaying == true
         // Play's update dialog after a daytime finished session, otherwise WhatsNew's card (RatingKit-Android :update shows it).
-        if (!storyPlaying) (whatsNewActivity as? androidx.activity.ComponentActivity)
-            ?.let { com.kreativekoala.update.InAppUpdate.onHomeResumed(it) }
+        if (!storyPlaying) {
+            (whatsNewActivity as? androidx.activity.ComponentActivity)
+                ?.let { com.kreativekoala.update.InAppUpdate.onHomeResumed(it) }
+            // Fix notice card, after the other prompts; never in a session where one of them showed (the kit enforces it).
+            com.kreativekoala.notices.Notices.maybeShow(whatsNewActivity)
+        }
     }
     // Leaving Tonight, or something starting to play, cancels this visit's pending card / Play prompt.
     androidx.compose.runtime.DisposableEffect(idle) {
