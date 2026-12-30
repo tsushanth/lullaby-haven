@@ -1,5 +1,12 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-29 Android 1.2.21 (26): production completed 100% (unresponsive-tap fixes)
+- Contains #75 (unresponsive-tap audit); also rides #73/#74 (shared :update module). Version bump #76.
+- Built from a detached worktree of origin default branch `06c073c` (tree identical), `:app:testDebugUnitTest :app:bundleRelease :app:assembleRelease` through build-slot: 83 unit tests, 0 failures; R8 as configured (unchanged); signed with the upload key (cert ED:D1:37:83). AAB sha256 `5af0e022129c3c3fc9ca50d40992a4e7c6c30a68501cf7f9b2dd51dd9fa8ac3a`.
+- Play edit `13312582504461812223` (play-submit.py --go), committed and sent for review. Read back: production 1.2.21 (26) completed, the only production release; previous 25. Notes "Every button now responds: clear messages when something can't load."
+- Not run on a device: the S22 went offline (airplane mode left on by another session, needs a physical touch) and the Pixel 9 was unreachable, 18:10-18:51 PT; shipped on the owner's low-usage fix-forward rule.
+- Rollback: fix forward as 27.
+
 ## Android 1.2.19 (24) 2026-12-26: production completed 100% (failure counts)
 
 - Ships #69 (squash `35ea588`): fe_story_load_failed, fe_voice_recorded / fe_voice_record_fail (voice recording screen is not reachable from navigation yet).
