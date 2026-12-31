@@ -1,5 +1,12 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-31 Android 1.2.23 (28): production completed 100% (cozy redesign)
+- Contains #85 (cozy redesign: dusk pastels by day, warm navy night, Nunito, illustrated story covers, player always night; heart no longer pushed off a long-titled card), #87 (screenshot test also runs in release unit tests). Version bump #86. Also contains #78 and #83 from 27 (narration slow/cancel fix, Play after end), confirmed ancestors of the build commit.
+- Built from a detached worktree of origin/main `6b17c67`, `:app:testReleaseUnitTest :app:bundleRelease` + `.prtest` `:app:assembleRelease` through build-slot, exit-feedback key from the Keychain; R8 as configured (unchanged); signed with the upload key. AAB sha256 `77107074e22446ee4a659afcaecfb3e4ef741eb062c6bbadff85908592591bb1`.
+- Play edit `08581215128698899684` (play-submit.py --go, gates changelog + check record ok), committed and sent for review; replaces 27. Read back: production 1.2.23 (28) completed. Notes from the feed entry (kreative-koala-legal #439).
+- Pixel 9 (gesture) check on the `.prtest` copy, record `release-checks/com.kreativekoala.lullabyhaven/28.json` (pass, 19 checks: F1-F10, C1-C4, X1-X5). C1 narration 20 s; F3 offline message 14 s (was 25-29 s); C4 used our Audexa .prtest as the other audio app (uninstalled after). Test Lab skipped (daily cap). Follow-up: Tonight moon sits under the status bar icons (cosmetic).
+- Rollback: fix forward as 29.
+
 ## 2026-12-31 Android 1.2.22 (27): production completed 100% (slow first narration, Play after the end)
 - Contains #78 (slow first narration explained, Cancel, timeout = busy; server side listenai-backend v160 hedge), #81 (fix-notice card wiring, inert), #83 (Play on a finished story restarts; found in this release's phone check). Version bump #82.
 - Built from a detached worktree of origin/main `0d164b6` (tree identical), `:app:bundleRelease` + `.prtest` `:app:assembleRelease` through build-slot, exit-feedback key from the Keychain (present in the dex); `:app:testDebugUnitTest` 87 tests, 0 failures; R8 as configured (unchanged); signed with the upload key. AAB sha256 `ecdc88f982846de3973362c207114ad589ea8a033930576a0064b7d9982298f7`.
