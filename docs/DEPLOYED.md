@@ -1,5 +1,12 @@
 # Lullaby Haven (com.kreativekoala.lullabyhaven) Play releases
 
+## 2026-12-31 Android 1.2.22 (27): production completed 100% (slow first narration, Play after the end)
+- Contains #78 (slow first narration explained, Cancel, timeout = busy; server side listenai-backend v160 hedge), #81 (fix-notice card wiring, inert), #83 (Play on a finished story restarts; found in this release's phone check). Version bump #82.
+- Built from a detached worktree of origin/main `0d164b6` (tree identical), `:app:bundleRelease` + `.prtest` `:app:assembleRelease` through build-slot, exit-feedback key from the Keychain (present in the dex); `:app:testDebugUnitTest` 87 tests, 0 failures; R8 as configured (unchanged); signed with the upload key. AAB sha256 `ecdc88f982846de3973362c207114ad589ea8a033930576a0064b7d9982298f7`.
+- Play edit `06730097033620503218` (play-submit.py --go, gates changelog + check record ok), committed and sent for review. Read back: production 1.2.22 (27) completed. Notes from the feed entry (kreative-koala-legal #429).
+- Pixel 9 (gesture) check on the `.prtest` copy, record `release-checks/com.kreativekoala.lullabyhaven/27.json` (pass, 17 checks): never-played story tap -> audio ~15 s (was 55 s); F3 offline message slow (~25-29 s, Preparing + Cancel shown meanwhile, follow-up). Test Lab robo on the parent build `e2c4492`: pass (daily cap reached before the rebuild).
+- Rollback: fix forward as 28.
+
 ## 2026-12-29 Android 1.2.21 (26): production completed 100% (unresponsive-tap fixes)
 - Contains #75 (unresponsive-tap audit); also rides #73/#74 (shared :update module). Version bump #76.
 - Built from a detached worktree of origin default branch `06c073c` (tree identical), `:app:testDebugUnitTest :app:bundleRelease :app:assembleRelease` through build-slot: 83 unit tests, 0 failures; R8 as configured (unchanged); signed with the upload key (cert ED:D1:37:83). AAB sha256 `5af0e022129c3c3fc9ca50d40992a4e7c6c30a68501cf7f9b2dd51dd9fa8ac3a`.
