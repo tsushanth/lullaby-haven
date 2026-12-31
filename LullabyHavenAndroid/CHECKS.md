@@ -45,4 +45,5 @@ Filled in by the release agent from the PRs since the last Play release (`git lo
 
 | id | PR | Change | Steps | Pass |
 |---|---|---|---|---|
-| X1 | # | | | |
+| X1 | #78 | Slow first narration explained, Cancel, timeout = busy | Stories > a story never played > Play; watch "Preparing narration..." | narration starts (server v160 hedge: ~15 s cold); if over 6 s the "first story can take up to a minute" line and a Cancel button show; Cancel ends on "Narration stopped..." with Try again, which plays |
+| X2 | #81 | Fix-notice card wiring (inert until the Worker serves notices) | Launch, Home | no notice card and no crash (nothing served yet) |
