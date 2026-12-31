@@ -45,5 +45,8 @@ Filled in by the release agent from the PRs since the last Play release (`git lo
 
 | id | PR | Change | Steps | Pass |
 |---|---|---|---|---|
-| X1 | #78 | Slow first narration explained, Cancel, timeout = busy | Stories > a story never played > Play; watch "Preparing narration..." | narration starts (server v160 hedge: ~15 s cold); if over 6 s the "first story can take up to a minute" line and a Cancel button show; Cancel ends on "Narration stopped..." with Try again, which plays |
-| X2 | #81 | Fix-notice card wiring (inert until the Worker serves notices) | Launch, Home | no notice card and no crash (nothing served yet) |
+| X1 | #85 | Cozy redesign: Tonight sky header, pill timer lengths | Light mode then dark mode: Tonight; tap 15 min, Cancel timer | sky, moon and dial readable in both; status bar icons readable; the selected pill fills; nothing under status/nav bar |
+| X2 | #85 | Stories cover grid, heart on the art | Stories; tap the heart on the first card; open a story | every card shows its heart (also on the long first title); heart toggles; tap opens the player |
+| X3 | #85 | Player always night, cover header, round play | Light mode: open a story, Play/Pause, seek, 15 min chip, back | night look even in light mode, light status bar icons on it, back arrow works, light icons again after back |
+| X4 | #85 | Sounds orbs | Sounds: toggle Rain, move its slider, play/pause at the top | orb lights up with a border, slider changes volume, play/pause works |
+| X5 | #83 | Play after the end restarts (rides along from 27) | Let a story finish (or seek to the end), Play | plays again from the top |
