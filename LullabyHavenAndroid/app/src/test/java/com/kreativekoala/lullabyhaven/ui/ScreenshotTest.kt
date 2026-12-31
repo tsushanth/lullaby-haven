@@ -46,7 +46,18 @@ import org.robolectric.annotation.GraphicsMode
 @Config(sdk = [35], application = Application::class, qualifiers = "w411dp-h891dp-xxhdpi")
 class ScreenshotTest {
 
-    @get:Rule val compose = createAndroidComposeRule<androidx.activity.ComponentActivity>()
+    val compose = createAndroidComposeRule<androidx.activity.ComponentActivity>()
+
+    // The release variant has no ui-test-manifest (debug only), so register the host activity before the rule starts it.
+    @get:Rule val rules: org.junit.rules.RuleChain = org.junit.rules.RuleChain
+        .outerRule(object : org.junit.rules.ExternalResource() {
+            override fun before() {
+                val app = androidx.test.core.app.ApplicationProvider.getApplicationContext<Application>()
+                org.robolectric.Shadows.shadowOf(app.packageManager)
+                    .addActivityIfNotPresent(android.content.ComponentName(app, androidx.activity.ComponentActivity::class.java))
+            }
+        })
+        .around(compose)
 
     private val stories = BedtimeStory.allStories
     private val mix = MixerState(levels = mapOf(SoundKind.RAIN to 0.6f, SoundKind.MUSIC_BOX to 0.4f), paused = false)
