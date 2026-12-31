@@ -18,6 +18,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -75,18 +77,7 @@ fun LullabyHavenNavGraph(
     Scaffold(
         contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         bottomBar = {
-            if (showBar) {
-                NavigationBar {
-                    TABS.forEach { tab ->
-                        NavigationBarItem(
-                            selected = current == tab.route,
-                            onClick = { goTab(tab.route) },
-                            icon = { Icon(tab.icon, contentDescription = null) },
-                            label = { Text(stringResource(tab.labelRes)) }
-                        )
-                    }
-                }
-            }
+            if (showBar) LullabyBottomBar(current = current, onSelect = ::goTab)
         }
     ) { inner ->
         NavHost(
@@ -95,12 +86,11 @@ fun LullabyHavenNavGraph(
             modifier = Modifier.padding(inner)
         ) {
             composable(Routes.HOME) {
-                Box(Modifier.statusBarsPadding()) {
-                    TonightScreen(
-                        onOpenSounds = { goTab(Routes.SOUNDS) },
-                        onOpenStories = { goTab(Routes.STORIES) }
-                    )
-                }
+                // Tonight draws its sky under the status bar and pads its own content.
+                TonightScreen(
+                    onOpenSounds = { goTab(Routes.SOUNDS) },
+                    onOpenStories = { goTab(Routes.STORIES) }
+                )
             }
             composable(Routes.SOUNDS) { Box(Modifier.statusBarsPadding()) { SoundsScreen() } }
             composable(Routes.STORIES) {
@@ -117,6 +107,33 @@ fun LullabyHavenNavGraph(
                 val storyId = entry.arguments?.getString("storyId").orEmpty()
                 StoryPlayerScreen(storyId = storyId, onBack = { navController.popBackStack() })
             }
+        }
+    }
+}
+
+/** The three-tab bar (Tonight, Sounds, Stories); public so screenshot tests can draw it under a tab. */
+@Composable
+fun LullabyBottomBar(current: String?, onSelect: (String) -> Unit) {
+    val scheme = androidx.compose.material3.MaterialTheme.colorScheme
+    NavigationBar(
+        containerColor = scheme.surface,
+        tonalElevation = 0.dp,
+        modifier = Modifier.clip(androidx.compose.foundation.shape.RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp))
+    ) {
+        TABS.forEach { tab ->
+            NavigationBarItem(
+                selected = current == tab.route,
+                onClick = { onSelect(tab.route) },
+                icon = { Icon(tab.icon, contentDescription = null) },
+                label = { Text(stringResource(tab.labelRes), style = androidx.compose.material3.MaterialTheme.typography.labelMedium) },
+                colors = androidx.compose.material3.NavigationBarItemDefaults.colors(
+                    selectedIconColor = scheme.primary,
+                    selectedTextColor = scheme.primary,
+                    indicatorColor = scheme.primary.copy(alpha = 0.16f),
+                    unselectedIconColor = scheme.onSurfaceVariant,
+                    unselectedTextColor = scheme.onSurfaceVariant,
+                )
+            )
         }
     }
 }

@@ -29,11 +29,13 @@ fun formatCountdown(ms: Long): String {
     return if (h > 0) "%d:%02d:%02d".format(h, m, s) else "%d:%02d".format(m, s)
 }
 
-/** A moon-ring dial: the amber arc shrinks as the sleep timer runs down. */
+/** A moon-ring dial: the moon-gold (night) or lavender (day) arc shrinks as the sleep timer runs down. */
 @Composable
 fun TimerDial(active: Boolean, fraction: Float, remainingMs: Long, modifier: Modifier = Modifier) {
-    val track = MaterialTheme.colorScheme.surfaceVariant
+    val cozy = com.kreativekoala.lullabyhaven.ui.theme.LocalCozyColors.current
+    val track = cozy.onSky.copy(alpha = 0.12f)
     val glow = MaterialTheme.colorScheme.primary
+    val halo = cozy.onSky.copy(alpha = 0.06f)
     val label = if (active) {
         stringResource(R.string.timer_dial_cd_active, formatCountdown(remainingMs))
     } else {
@@ -46,9 +48,10 @@ fun TimerDial(active: Boolean, fraction: Float, remainingMs: Long, modifier: Mod
         contentAlignment = Alignment.Center
     ) {
         Canvas(modifier = Modifier.size(220.dp)) {
-            val stroke = 14.dp.toPx()
+            val stroke = 12.dp.toPx()
             val inset = stroke / 2
             val sz = Size(size.width - stroke, size.height - stroke)
+            drawCircle(halo, radius = size.minDimension / 2 - stroke * 1.6f)
             drawArc(track, 0f, 360f, false, Offset(inset, inset), sz, style = Stroke(stroke))
             if (active) {
                 drawArc(glow, -90f, 360f * fraction.coerceIn(0f, 1f), false, Offset(inset, inset), sz,
@@ -58,13 +61,13 @@ fun TimerDial(active: Boolean, fraction: Float, remainingMs: Long, modifier: Mod
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 if (active) formatCountdown(remainingMs) else stringResource(R.string.timer_dial_title),
-                style = MaterialTheme.typography.headlineMedium,
-                color = MaterialTheme.colorScheme.onBackground
+                style = if (active) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineMedium,
+                color = cozy.onSky
             )
             Text(
                 stringResource(if (active) R.string.timer_dial_fades else R.string.timer_dial_choose),
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = cozy.onSkySoft
             )
         }
     }

@@ -1,8 +1,8 @@
 package com.kreativekoala.lullabyhaven.ui.paywall
 
 import androidx.compose.runtime.Composable
-import com.kreativekoala.lullabyhaven.ui.theme.LHAccent
-import com.kreativekoala.lullabyhaven.ui.theme.LHAccent2
+import com.kreativekoala.lullabyhaven.ui.theme.Lavender
+import com.kreativekoala.lullabyhaven.ui.theme.MoonGold
 import com.kreativekoala.paywallkit.models.PaywallFeature
 import com.kreativekoala.paywallkit.models.PaywallProduct
 import com.kreativekoala.paywallkit.models.PaywallTheme
@@ -28,7 +28,7 @@ fun PaywallScreen(onDismiss: () -> Unit) {
             PaywallFeature(icon = "timer", title = "Sleep Timer", description = "Smart timer to fade audio as baby drifts off"),
         ),
         products = emptyList<PaywallProduct>(), // TODO: wire real products once Billing is set up.
-        theme = PaywallTheme(accent = LHAccent, accent2 = LHAccent2),
+        theme = PaywallTheme(accent = Lavender, accent2 = MoonGold),
         showWinback = true,
         onPurchase = { _ ->
             // TODO: wire BillingClient/RevenueCat purchase flow.

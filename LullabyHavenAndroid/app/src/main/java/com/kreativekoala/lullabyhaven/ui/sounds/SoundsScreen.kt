@@ -3,7 +3,11 @@ package com.kreativekoala.lullabyhaven.ui.sounds
 
 import androidx.compose.ui.res.stringResource
 import com.kreativekoala.lullabyhaven.R
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -39,7 +43,22 @@ import com.kreativekoala.lullabyhaven.ui.night.NightViewModel
 fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
     val mix by viewModel.mix.collectAsState()
     com.kreativekoala.lullabyhaven.ui.ShowNotices(viewModel.notices)
+    SoundsContent(
+        mix = mix,
+        onTogglePlayback = viewModel::togglePlayback,
+        onToggleSound = viewModel::toggleSound,
+        onLevel = viewModel::setLevel,
+    )
+}
 
+/** The sounds mixer without its view model, so it can be previewed and screenshot-tested. */
+@Composable
+fun SoundsContent(
+    mix: com.kreativekoala.lullabyhaven.audio.MixerState,
+    onTogglePlayback: () -> Unit,
+    onToggleSound: (SoundKind) -> Unit,
+    onLevel: (SoundKind, Float) -> Unit,
+) {
     Column(Modifier.fillMaxSize()) {
         Row(
             Modifier
@@ -57,7 +76,7 @@ fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
                 )
             }
             if (mix.activeKinds.isNotEmpty()) {
-                FilledIconButton(onClick = viewModel::togglePlayback) {
+                FilledIconButton(onClick = onTogglePlayback, modifier = Modifier.size(56.dp)) {
                     Icon(
                         if (mix.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
                         contentDescription = stringResource(if (mix.isPlaying) R.string.sounds_pause_cd else R.string.sounds_play_cd)
@@ -67,7 +86,7 @@ fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
         }
         LazyColumn(
             contentPadding = PaddingValues(20.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
             modifier = Modifier.fillMaxSize()
         ) {
             items(SoundKind.values().toList(), key = { it.name }) { kind ->
@@ -75,11 +94,35 @@ fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
                 SoundCard(
                     kind = kind,
                     level = level,
-                    onToggle = { viewModel.toggleSound(kind) },
-                    onLevel = { viewModel.setLevel(kind, it) }
+                    onToggle = { onToggleSound(kind) },
+                    onLevel = { onLevel(kind, it) }
                 )
             }
         }
+    }
+}
+
+/** A sound's round pastel orb with its icon (BetterSleep-style sound tiles, our own colours). */
+@Composable
+fun SoundOrb(kind: SoundKind, size: androidx.compose.ui.unit.Dp = 52.dp, dimmed: Boolean = false) {
+    val color = com.kreativekoala.lullabyhaven.ui.theme.soundColor(kind)
+    androidx.compose.foundation.layout.Box(
+        Modifier
+            .size(size)
+            .clip(CircleShape)
+            .background(
+                androidx.compose.ui.graphics.Brush.radialGradient(
+                    listOf(color.copy(alpha = if (dimmed) 0.55f else 1f), color.copy(alpha = if (dimmed) 0.3f else 0.75f))
+                )
+            ),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(
+            com.kreativekoala.lullabyhaven.ui.theme.soundIcon(kind),
+            contentDescription = null,
+            tint = com.kreativekoala.lullabyhaven.ui.theme.OrbInk.copy(alpha = if (dimmed) 0.6f else 0.85f),
+            modifier = Modifier.size(size * 0.46f)
+        )
     }
 }
 
@@ -90,8 +133,11 @@ private fun SoundCard(kind: SoundKind, level: Float?, onToggle: () -> Unit, onLe
     val stateLabel = stringResource(if (on) R.string.sound_on else R.string.sound_off)
     val stateCd = stringResource(R.string.sound_state_cd, kindLabel, stateLabel)
     val volumeCd = stringResource(R.string.sound_volume_cd, kindLabel)
+    val orb = com.kreativekoala.lullabyhaven.ui.theme.soundColor(kind)
     Card(
         onClick = onToggle,
+        shape = MaterialTheme.shapes.large,
+        border = if (on) androidx.compose.foundation.BorderStroke(1.5.dp, orb.copy(alpha = 0.7f)) else null,
         modifier = Modifier
             .fillMaxWidth()
             .semantics(mergeDescendants = false) {
@@ -101,19 +147,20 @@ private fun SoundCard(kind: SoundKind, level: Float?, onToggle: () -> Unit, onLe
             containerColor = if (on) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface
         )
     ) {
-        Column(Modifier.padding(16.dp)) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                Column(Modifier.weight(1f)) {
-                    Text(kindLabel, style = MaterialTheme.typography.titleLarge)
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                SoundOrb(kind, dimmed = !on)
+                Column(Modifier.weight(1f).padding(horizontal = 14.dp)) {
+                    Text(kindLabel, style = MaterialTheme.typography.titleMedium)
                     Text(
                         stringResource(kind.blurbRes),
-                        style = MaterialTheme.typography.bodyMedium,
+                        style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
                 Text(
                     stateLabel,
-                    style = MaterialTheme.typography.labelSmall,
+                    style = MaterialTheme.typography.labelMedium,
                     color = if (on) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -122,8 +169,14 @@ private fun SoundCard(kind: SoundKind, level: Float?, onToggle: () -> Unit, onLe
                     value = level,
                     onValueChange = onLevel,
                     valueRange = 0.05f..1f,
+                    colors = androidx.compose.material3.SliderDefaults.colors(
+                        thumbColor = MaterialTheme.colorScheme.primary,
+                        activeTrackColor = MaterialTheme.colorScheme.primary,
+                        inactiveTrackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.18f),
+                    ),
                     modifier = Modifier
                         .fillMaxWidth()
+                        .padding(top = 4.dp)
                         .semantics { contentDescription = volumeCd }
                 )
             }
