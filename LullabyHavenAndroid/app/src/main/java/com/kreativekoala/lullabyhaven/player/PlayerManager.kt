@@ -130,13 +130,24 @@ class PlayerManager @Inject constructor(
             player.prepare()
             _state.value = _state.value.copy(currentStoryId = storyId)
         }
-        player.play()
+        resume()
     }
 
     fun pause() = player.pause()
 
     fun togglePlayPause() {
-        if (player.isPlaying) player.pause() else player.play()
+        if (player.isPlaying) player.pause() else resume()
+    }
+
+    /** Play from where it is; a story heard to the end starts again from the top (ExoPlayer ignores play() once ended). */
+    private fun resume() {
+        if (needsRewind(player.playbackState)) player.seekTo(0L)
+        player.play()
+    }
+
+    companion object {
+        /** True when Play must rewind first: the story already played to the end, so play() alone would do nothing. */
+        fun needsRewind(playbackState: Int): Boolean = playbackState == Player.STATE_ENDED
     }
 
     fun seekTo(positionMs: Long) = player.seekTo(positionMs)
