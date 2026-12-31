@@ -12,6 +12,13 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
@@ -119,99 +126,176 @@ fun TonightContent(
     bedtimeOffer: @Composable (Modifier) -> Unit = {},
     bedtimeSettings: @Composable () -> Unit = {},
 ) {
+    val cozy = com.kreativekoala.lullabyhaven.ui.theme.LocalCozyColors.current
+    val bg = MaterialTheme.colorScheme.background
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 20.dp, vertical = 24.dp),
+            .verticalScroll(rememberScrollState()),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text(
-            stringResource(R.string.tonight_title),
-            style = MaterialTheme.typography.headlineLarge,
-            modifier = Modifier.fillMaxWidth()
-        )
-        Text(
-            stringResource(R.string.tonight_subtitle),
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.fillMaxWidth()
-        )
-        bedtimeOffer(Modifier.padding(top = 16.dp))
-        Spacer(Modifier.height(24.dp))
-
-        TimerDial(timer.active, timer.fraction, timer.remainingMs)
-        Spacer(Modifier.height(16.dp))
-
-        FlowRow(
-            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            TIMER_CHOICES.forEach { m ->
-                FilterChip(
-                    selected = timer.active && timer.totalMs == m * 60_000L,
-                    onClick = { onStartTimer(m) },
-                    label = { Text(stringResource(R.string.timer_minutes, m)) }
-                )
-            }
-        }
-        if (timer.active) {
-            OutlinedButton(onClick = onCancelTimer, modifier = Modifier.padding(top = 8.dp)) {
-                Text(stringResource(R.string.timer_cancel))
-            }
-        }
-        Spacer(Modifier.height(24.dp))
-
-        Card(
-            modifier = Modifier.fillMaxWidth(),
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
-        ) {
-            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(stringResource(R.string.tab_sounds), style = MaterialTheme.typography.titleLarge)
-                val names = mix.activeKinds.map { stringResource(it.labelRes) }.joinToString(" + ")
+        // Painted sky header: moon, stars and a cloud band melting into the page (dusk pastels by day, navy by night).
+        Box(Modifier.fillMaxWidth()) {
+            com.kreativekoala.lullabyhaven.ui.theme.CozySky(Modifier.matchParentSize(), cozy, cloud = bg)
+            Column(
+                Modifier
+                    .fillMaxWidth()
+                    .statusBarsPadding()
+                    .padding(start = 24.dp, end = 24.dp, top = 20.dp, bottom = 44.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
                 Text(
-                    if (names.isEmpty()) stringResource(R.string.sounds_empty) else names,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    stringResource(R.string.tonight_title),
+                    style = MaterialTheme.typography.displaySmall,
+                    color = cozy.onSky,
+                    modifier = Modifier.fillMaxWidth()
                 )
-                if (mix.activeKinds.isEmpty()) {
-                    Button(onClick = onOpenSounds) { Text(stringResource(R.string.sounds_choose)) }
-                } else {
-                    Button(onClick = onTogglePlayback) {
-                        Icon(
-                            if (mix.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
-                            contentDescription = null
+                Text(
+                    stringResource(R.string.tonight_subtitle),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = cozy.onSkySoft,
+                    modifier = Modifier.fillMaxWidth().padding(top = 2.dp)
+                )
+                Spacer(Modifier.height(20.dp))
+                TimerDial(timer.active, timer.fraction, timer.remainingMs)
+                Spacer(Modifier.height(18.dp))
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    TIMER_CHOICES.forEach { m ->
+                        TimerPill(
+                            label = stringResource(R.string.timer_minutes, m),
+                            selected = timer.active && timer.totalMs == m * 60_000L,
+                            onClick = { onStartTimer(m) },
                         )
-                        Text(stringResource(if (mix.isPlaying) R.string.action_pause else R.string.action_play), modifier = Modifier.padding(start = 8.dp))
                     }
-                    OutlinedButton(onClick = onOpenSounds) { Text(stringResource(R.string.sounds_adjust)) }
+                }
+                if (timer.active) {
+                    androidx.compose.material3.TextButton(onClick = onCancelTimer, modifier = Modifier.padding(top = 4.dp)) {
+                        Text(stringResource(R.string.timer_cancel), color = cozy.onSky)
+                    }
                 }
             }
         }
-        Spacer(Modifier.height(12.dp))
-        Card(
-            onClick = onOpenStories,
-            modifier = Modifier.fillMaxWidth(),
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
-        ) {
-            Column(Modifier.padding(16.dp)) {
-                Text(stringResource(R.string.tonight_stories_title), style = MaterialTheme.typography.titleLarge)
-                Text(
-                    stringResource(R.string.tonight_stories_blurb),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
+
+        Column(Modifier.padding(horizontal = 20.dp)) {
+            bedtimeOffer(Modifier.padding(bottom = 12.dp))
+            // Sounds card: the chosen sounds as little coloured orbs, then Play/Pause.
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = MaterialTheme.shapes.large,
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+            ) {
+                Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(stringResource(R.string.tab_sounds), style = MaterialTheme.typography.titleLarge)
+                    val active = mix.activeKinds.toList()
+                    if (active.isEmpty()) {
+                        Text(
+                            stringResource(R.string.sounds_empty),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    } else {
+                        androidx.compose.foundation.layout.Row(
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            active.take(4).forEach { kind ->
+                                com.kreativekoala.lullabyhaven.ui.sounds.SoundOrb(kind, size = 36.dp)
+                            }
+                            Text(
+                                active.map { stringResource(it.labelRes) }.joinToString(" + "),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                    }
+                    androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        if (active.isEmpty()) {
+                            Button(onClick = onOpenSounds) { Text(stringResource(R.string.sounds_choose)) }
+                        } else {
+                            Button(onClick = onTogglePlayback) {
+                                Icon(
+                                    if (mix.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
+                                    contentDescription = null
+                                )
+                                Text(stringResource(if (mix.isPlaying) R.string.action_pause else R.string.action_play), modifier = Modifier.padding(start = 8.dp))
+                            }
+                            OutlinedButton(onClick = onOpenSounds) { Text(stringResource(R.string.sounds_adjust)) }
+                        }
+                    }
+                }
             }
+            Spacer(Modifier.height(14.dp))
+            // Stories card: three little covers as a peek into the library.
+            Card(
+                onClick = onOpenStories,
+                modifier = Modifier.fillMaxWidth(),
+                shape = MaterialTheme.shapes.large,
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+            ) {
+                androidx.compose.foundation.layout.Row(
+                    Modifier.padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                        Text(stringResource(R.string.tonight_stories_title), style = MaterialTheme.typography.titleLarge)
+                        Text(
+                            stringResource(R.string.tonight_stories_blurb),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Box(Modifier.size(width = 104.dp, height = 72.dp)) {
+                        listOf("story_sleepy_train", "story_owl_lighthouse", "story_sunflower_moon").forEachIndexed { i, id ->
+                            com.kreativekoala.lullabyhaven.ui.theme.StoryArt(
+                                id,
+                                Modifier
+                                    .padding(start = (i * 22).dp, top = ((2 - i) * 4).dp)
+                                    .size(width = 56.dp, height = 64.dp)
+                                    .clip(MaterialTheme.shapes.small)
+                            )
+                        }
+                    }
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            bedtimeSettings()
+            Spacer(Modifier.height(20.dp))
+            androidx.compose.material3.TextButton(onClick = onSendFeedback, modifier = Modifier.align(Alignment.CenterHorizontally)) {
+                Text(stringResource(R.string.feedback_send))
+            }
+            Text(
+                stringResource(R.string.app_version_line, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_NAME, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_CODE),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 24.dp)
+            )
         }
-        Spacer(Modifier.height(12.dp))
-        bedtimeSettings()
-        Spacer(Modifier.height(24.dp))
-        androidx.compose.material3.TextButton(onClick = onSendFeedback) { Text(stringResource(R.string.feedback_send)) }
-        Text(
-            stringResource(R.string.app_version_line, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_NAME, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_CODE),
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
+    }
+}
+
+/** A sleep-timer length on the sky: a soft translucent pill, filled when it is the running timer. */
+@Composable
+private fun TimerPill(label: String, selected: Boolean, onClick: () -> Unit) {
+    val cozy = com.kreativekoala.lullabyhaven.ui.theme.LocalCozyColors.current
+    val fill = when { selected -> MaterialTheme.colorScheme.primary; cozy.isNight -> cozy.onSky.copy(alpha = 0.10f); else -> androidx.compose.ui.graphics.Color.White.copy(alpha = 0.6f) }
+    val ink = if (selected) MaterialTheme.colorScheme.onPrimary else cozy.onSky
+    androidx.compose.material3.Surface(
+        onClick = onClick,
+        shape = androidx.compose.foundation.shape.CircleShape,
+        color = fill,
+        border = if (selected) null else androidx.compose.foundation.BorderStroke(1.dp, cozy.onSky.copy(alpha = 0.22f)),
+        modifier = Modifier
+            .heightIn(min = 40.dp)
+            .semantics { this.selected = selected }
+    ) {
+        Box(Modifier.padding(horizontal = 16.dp, vertical = 9.dp), contentAlignment = Alignment.Center) {
+            Text(label, style = MaterialTheme.typography.labelLarge, color = ink)
+        }
     }
 }
 

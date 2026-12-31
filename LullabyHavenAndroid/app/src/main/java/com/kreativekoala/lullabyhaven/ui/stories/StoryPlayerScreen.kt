@@ -3,7 +3,21 @@ package com.kreativekoala.lullabyhaven.ui.stories
 
 import androidx.compose.ui.res.stringResource
 import com.kreativekoala.lullabyhaven.R
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.TextButton
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
+import com.kreativekoala.lullabyhaven.ui.theme.PlayerBottom
+import com.kreativekoala.lullabyhaven.ui.theme.PlayerTop
+import com.kreativekoala.lullabyhaven.ui.theme.StoryArt
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -63,6 +77,15 @@ fun StoryPlayerScreen(
     LaunchedEffect(storyId) {
         viewModel.playStory(storyId)
     }
+    // The player is always dark: light status bar icons while it is open, the theme's setting again after.
+    val view = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.DisposableEffect(view) {
+        val window = (view.context as? android.app.Activity)?.window
+        val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, view) }
+        val before = controller?.isAppearanceLightStatusBars
+        controller?.isAppearanceLightStatusBars = false
+        onDispose { if (before != null) controller?.isAppearanceLightStatusBars = before }
+    }
 
     StoryPlayerContent(
         storyId = storyId,
@@ -96,126 +119,198 @@ fun StoryPlayerContent(
     onStartTimer: (Int) -> Unit,
     onCancelTimer: () -> Unit,
 ) {
-    Scaffold(
-        topBar = {
-            TopAppBar(
-                title = { Text(story?.title ?: stringResource(R.string.story_default_title)) },
-                navigationIcon = {
-                    IconButton(onClick = onBack) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.back_cd))
-                    }
-                }
-            )
-        }
-    ) { padding ->
-        Column(
-            modifier = Modifier
+    // Always the dim night look: the story is played in a dark room (Lunabi / Hatch players are night-only too).
+    com.kreativekoala.lullabyhaven.ui.theme.LullabyNightTheme {
+        val scheme = MaterialTheme.colorScheme
+        Box(
+            Modifier
                 .fillMaxSize()
-                .padding(padding)
-                .padding(24.dp)
-                .verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally
+                .background(Brush.verticalGradient(listOf(PlayerTop, PlayerBottom)))
         ) {
-            story?.let {
-                Text(it.summary, style = MaterialTheme.typography.bodyMedium)
-                Text(
-                    it.body,
-                    style = MaterialTheme.typography.bodyLarge,
-                    modifier = Modifier.padding(top = 16.dp)
-                )
-            }
-
-            when (narrationState.status) {
-                NarrationStatus.LOADING -> {
-                    // The first narration can take a while (the voice server wakes up): say so after a few seconds,
-                    // and always offer a way out so the screen never looks stuck.
-                    var slow by remember(storyId) { mutableStateOf(false) }
-                    LaunchedEffect(storyId) {
-                        kotlinx.coroutines.delay(NARRATION_SLOW_AFTER_MS)
-                        slow = true
-                    }
-                    CircularProgressIndicator(modifier = Modifier.padding(top = 24.dp))
-                    Text(
-                        stringResource(R.string.narration_preparing),
-                        style = MaterialTheme.typography.bodyMedium,
-                        modifier = Modifier.padding(top = 8.dp)
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                // Cover art across the top, fading into the night, with the title over its foot.
+                Box(Modifier.fillMaxWidth().height(340.dp)) {
+                    StoryArt(storyId, Modifier.matchParentSize())
+                    Box(
+                        Modifier
+                            .matchParentSize()
+                            .background(Brush.verticalGradient(0.45f to Color.Transparent, 1f to PlayerTop))
                     )
-                    if (slow) {
+                    Column(
+                        Modifier
+                            .align(Alignment.BottomStart)
+                            .padding(horizontal = 24.dp, vertical = 12.dp)
+                    ) {
                         Text(
-                            stringResource(R.string.narration_slow),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 4.dp)
+                            story?.title ?: stringResource(R.string.story_default_title),
+                            style = MaterialTheme.typography.headlineSmall,
+                            color = scheme.onBackground
                         )
-                    }
-                    OutlinedButton(onClick = onCancelNarration, modifier = Modifier.padding(top = 12.dp)) {
-                        Text(stringResource(R.string.action_cancel))
-                    }
-                }
-                NarrationStatus.FAILED -> {
-                    val failure = narrationState.failure ?: NarrationFailure.OTHER
-                    Text(
-                        stringResource(narrationFailureText(failure)),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.error,
-                        modifier = Modifier.padding(top = 24.dp)
-                    )
-                    // Every failure but a missing story can be tried again; before this the screen was a dead end.
-                    if (failure != NarrationFailure.NOT_FOUND) {
-                        OutlinedButton(onClick = onRetry, modifier = Modifier.padding(top = 12.dp)) {
-                            Text(stringResource(R.string.action_try_again))
-                        }
-                    }
-                }
-                NarrationStatus.READY -> {
-                    Slider(
-                        value = if (playbackState.durationMs > 0) {
-                            playbackState.positionMs.toFloat() / playbackState.durationMs.toFloat()
-                        } else 0f,
-                        onValueChange = { fraction ->
-                            if (playbackState.durationMs > 0) {
-                                onSeek((fraction * playbackState.durationMs).toLong())
-                            }
-                        },
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(top = 24.dp)
-                    )
-
-                    FilledIconButton(
-                        onClick = onTogglePlayPause,
-                        modifier = Modifier
-                            .padding(top = 8.dp)
-                            .size(72.dp)
-                    ) {
-                        Icon(
-                            imageVector = if (playbackState.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
-                            contentDescription = stringResource(if (playbackState.isPlaying) R.string.action_pause else R.string.action_play),
-                            modifier = Modifier.size(40.dp)
-                        )
-                    }
-                    Text(
-                        if (timer.active) stringResource(R.string.timer_remaining, formatCountdown(timer.remainingMs)) else stringResource(R.string.timer_dial_title),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(top = 16.dp)
-                    )
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        modifier = Modifier.padding(top = 8.dp)
-                    ) {
-                        listOf(15, 30, 45).forEach { m ->
-                            FilterChip(
-                                selected = timer.active && timer.totalMs == m * 60_000L,
-                                onClick = { onStartTimer(m) },
-                                label = { Text(stringResource(R.string.timer_minutes, m)) }
+                        story?.let {
+                            Text(
+                                stringResource(R.string.story_age_duration, stringResource(R.string.story_age_range, it.minAge, it.maxAge), it.estimatedMinutes),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = scheme.primary,
+                                modifier = Modifier.padding(top = 4.dp)
                             )
                         }
-                        if (timer.active) {
-                            OutlinedButton(onClick = onCancelTimer) { Text(stringResource(R.string.timer_off)) }
+                    }
+                }
+
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 24.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    when (narrationState.status) {
+                        NarrationStatus.LOADING -> {
+                            // The first narration can take a while (the voice server wakes up): say so after a few seconds,
+                            // and always offer a way out so the screen never looks stuck.
+                            var slow by remember(storyId) { mutableStateOf(false) }
+                            LaunchedEffect(storyId) {
+                                kotlinx.coroutines.delay(NARRATION_SLOW_AFTER_MS)
+                                slow = true
+                            }
+                            CircularProgressIndicator(color = scheme.primary, trackColor = scheme.primary.copy(alpha = 0.15f), modifier = Modifier.padding(top = 20.dp))
+                            Text(
+                                stringResource(R.string.narration_preparing),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = scheme.onBackground,
+                                modifier = Modifier.padding(top = 10.dp)
+                            )
+                            if (slow) {
+                                Text(
+                                    stringResource(R.string.narration_slow),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = scheme.onSurfaceVariant,
+                                    textAlign = TextAlign.Center,
+                                    modifier = Modifier.padding(top = 4.dp)
+                                )
+                            }
+                            OutlinedButton(onClick = onCancelNarration, modifier = Modifier.padding(top = 12.dp)) {
+                                Text(stringResource(R.string.action_cancel))
+                            }
+                        }
+                        NarrationStatus.FAILED -> {
+                            val failure = narrationState.failure ?: NarrationFailure.OTHER
+                            Text(
+                                stringResource(narrationFailureText(failure)),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = scheme.error,
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.padding(top = 20.dp)
+                            )
+                            // Every failure but a missing story can be tried again; before this the screen was a dead end.
+                            if (failure != NarrationFailure.NOT_FOUND) {
+                                OutlinedButton(onClick = onRetry, modifier = Modifier.padding(top = 12.dp)) {
+                                    Text(stringResource(R.string.action_try_again))
+                                }
+                            }
+                        }
+                        NarrationStatus.READY -> {
+                            Slider(
+                                value = if (playbackState.durationMs > 0) {
+                                    playbackState.positionMs.toFloat() / playbackState.durationMs.toFloat()
+                                } else 0f,
+                                onValueChange = { fraction ->
+                                    if (playbackState.durationMs > 0) {
+                                        onSeek((fraction * playbackState.durationMs).toLong())
+                                    }
+                                },
+                                colors = SliderDefaults.colors(
+                                    thumbColor = scheme.primary,
+                                    activeTrackColor = scheme.primary,
+                                    inactiveTrackColor = scheme.onBackground.copy(alpha = 0.15f),
+                                ),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(top = 8.dp)
+                            )
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text(formatCountdown(playbackState.positionMs), style = MaterialTheme.typography.labelSmall, color = scheme.onSurfaceVariant)
+                                Text(formatCountdown(playbackState.durationMs), style = MaterialTheme.typography.labelSmall, color = scheme.onSurfaceVariant)
+                            }
+
+                            // One big round moon-gold play button.
+                            Box(contentAlignment = Alignment.Center, modifier = Modifier.padding(top = 4.dp)) {
+                                Box(Modifier.size(104.dp).background(scheme.primary.copy(alpha = 0.12f), CircleShape))
+                                FilledIconButton(
+                                    onClick = onTogglePlayPause,
+                                    modifier = Modifier.size(80.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = if (playbackState.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
+                                        contentDescription = stringResource(if (playbackState.isPlaying) R.string.action_pause else R.string.action_play),
+                                        modifier = Modifier.size(42.dp)
+                                    )
+                                }
+                            }
+                            Text(
+                                if (timer.active) stringResource(R.string.timer_remaining, formatCountdown(timer.remainingMs)) else stringResource(R.string.timer_dial_title),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = scheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 8.dp)
+                            )
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                modifier = Modifier.padding(top = 8.dp)
+                            ) {
+                                listOf(15, 30, 45).forEach { m ->
+                                    FilterChip(
+                                        selected = timer.active && timer.totalMs == m * 60_000L,
+                                        onClick = { onStartTimer(m) },
+                                        label = { Text(stringResource(R.string.timer_minutes, m)) },
+                                        shape = CircleShape,
+                                        colors = FilterChipDefaults.filterChipColors(
+                                            selectedContainerColor = scheme.primary,
+                                            selectedLabelColor = scheme.onPrimary,
+                                            labelColor = scheme.onBackground,
+                                        ),
+                                    )
+                                }
+                                if (timer.active) {
+                                    TextButton(onClick = onCancelTimer) { Text(stringResource(R.string.timer_off)) }
+                                }
+                            }
+                        }
+                    }
+
+                    // The story itself, in a soft reading card (parents read along or read it aloud).
+                    story?.let {
+                        Column(
+                            Modifier
+                                .fillMaxWidth()
+                                .padding(top = 24.dp, bottom = 32.dp)
+                                .background(scheme.surface.copy(alpha = 0.55f), MaterialTheme.shapes.large)
+                                .padding(20.dp)
+                        ) {
+                            Text(it.summary, style = MaterialTheme.typography.titleMedium, color = scheme.primary)
+                            Text(
+                                it.body,
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = scheme.onBackground.copy(alpha = 0.9f),
+                                modifier = Modifier.padding(top = 10.dp)
+                            )
                         }
                     }
                 }
+            }
+            // Back, floating over the art.
+            IconButton(
+                onClick = onBack,
+                modifier = Modifier
+                    .statusBarsPadding()
+                    .padding(8.dp)
+                    .background(Color(0x55121A3D), CircleShape)
+            ) {
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.back_cd), tint = Color.White)
             }
         }
     }

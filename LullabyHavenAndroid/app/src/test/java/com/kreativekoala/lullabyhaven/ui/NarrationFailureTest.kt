@@ -37,7 +37,9 @@ class NarrationFailureTest {
     @Test fun preparingNarrationExplainsTheWaitAndCanBeCancelled() {
         val screen = src("ui/stories/StoryPlayerScreen.kt")
         val loading = screen.substringAfter("NarrationStatus.LOADING ->").substringBefore("NarrationStatus.FAILED ->")
-        assertTrue(loading.contains("viewModel::cancelNarration"))
+        // The stateless StoryPlayerContent takes onCancelNarration; StoryPlayerScreen wires it to the view model.
+        assertTrue(loading.contains("onClick = onCancelNarration"))
+        assertTrue(screen.contains("onCancelNarration = viewModel::cancelNarration"))
         assertTrue(loading.contains("R.string.action_cancel"))
         assertTrue(loading.contains("delay(NARRATION_SLOW_AFTER_MS)") && loading.contains("R.string.narration_slow"))
         assertTrue(com.kreativekoala.lullabyhaven.ui.stories.NARRATION_SLOW_AFTER_MS in 3_000L..10_000L)
