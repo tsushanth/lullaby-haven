@@ -75,18 +75,7 @@ fun LullabyHavenNavGraph(
     Scaffold(
         contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         bottomBar = {
-            if (showBar) {
-                NavigationBar {
-                    TABS.forEach { tab ->
-                        NavigationBarItem(
-                            selected = current == tab.route,
-                            onClick = { goTab(tab.route) },
-                            icon = { Icon(tab.icon, contentDescription = null) },
-                            label = { Text(stringResource(tab.labelRes)) }
-                        )
-                    }
-                }
-            }
+            if (showBar) LullabyBottomBar(current = current, onSelect = ::goTab)
         }
     ) { inner ->
         NavHost(
@@ -117,6 +106,21 @@ fun LullabyHavenNavGraph(
                 val storyId = entry.arguments?.getString("storyId").orEmpty()
                 StoryPlayerScreen(storyId = storyId, onBack = { navController.popBackStack() })
             }
+        }
+    }
+}
+
+/** The three-tab bar (Tonight, Sounds, Stories); public so screenshot tests can draw it under a tab. */
+@Composable
+fun LullabyBottomBar(current: String?, onSelect: (String) -> Unit) {
+    NavigationBar {
+        TABS.forEach { tab ->
+            NavigationBarItem(
+                selected = current == tab.route,
+                onClick = { onSelect(tab.route) },
+                icon = { Icon(tab.icon, contentDescription = null) },
+                label = { Text(stringResource(tab.labelRes)) }
+            )
         }
     }
 }

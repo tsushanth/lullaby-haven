@@ -37,7 +37,22 @@ fun BedtimeStoriesScreen(
     viewModel: StoriesViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsState()
+    BedtimeStoriesContent(
+        stories = uiState.stories,
+        favoriteIds = uiState.favoriteIds,
+        onStoryClick = onStoryClick,
+        onToggleFavorite = { id -> viewModel.toggleFavorite(id, !uiState.favoriteIds.contains(id)) },
+    )
+}
 
+/** The story list without its view model, so it can be previewed and screenshot-tested. */
+@Composable
+fun BedtimeStoriesContent(
+    stories: List<BedtimeStory>,
+    favoriteIds: Set<String>,
+    onStoryClick: (String) -> Unit,
+    onToggleFavorite: (String) -> Unit,
+) {
     Column(Modifier.fillMaxSize()) {
         Text(
             stringResource(R.string.stories_title),
@@ -58,12 +73,12 @@ fun BedtimeStoriesScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp),
             modifier = Modifier.fillMaxSize()
         ) {
-            items(uiState.stories, key = { it.id }) { story ->
+            items(stories, key = { it.id }) { story ->
                 StoryCard(
                     story = story,
-                    isFavorite = uiState.favoriteIds.contains(story.id),
+                    isFavorite = favoriteIds.contains(story.id),
                     onClick = { onStoryClick(story.id) },
-                    onToggleFavorite = { viewModel.toggleFavorite(story.id, !uiState.favoriteIds.contains(story.id)) }
+                    onToggleFavorite = { onToggleFavorite(story.id) }
                 )
             }
         }

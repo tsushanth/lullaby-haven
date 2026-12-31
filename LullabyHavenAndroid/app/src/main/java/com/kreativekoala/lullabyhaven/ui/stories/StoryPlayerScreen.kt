@@ -64,6 +64,38 @@ fun StoryPlayerScreen(
         viewModel.playStory(storyId)
     }
 
+    StoryPlayerContent(
+        storyId = storyId,
+        story = story,
+        playbackState = playbackState,
+        narrationState = narrationState,
+        timer = timer,
+        onBack = onBack,
+        onTogglePlayPause = viewModel::togglePlayPause,
+        onSeek = viewModel::seekTo,
+        onCancelNarration = viewModel::cancelNarration,
+        onRetry = { viewModel.playStory(storyId) },
+        onStartTimer = viewModel::startTimer,
+        onCancelTimer = viewModel::cancelTimer,
+    )
+}
+
+/** The player without its view model, so it can be previewed and screenshot-tested. */
+@Composable
+fun StoryPlayerContent(
+    storyId: String,
+    story: com.kreativekoala.lullabyhaven.domain.model.BedtimeStory?,
+    playbackState: com.kreativekoala.lullabyhaven.player.PlaybackState,
+    narrationState: NarrationUiState,
+    timer: com.kreativekoala.lullabyhaven.audio.SleepTimerState,
+    onBack: () -> Unit,
+    onTogglePlayPause: () -> Unit,
+    onSeek: (Long) -> Unit,
+    onCancelNarration: () -> Unit,
+    onRetry: () -> Unit,
+    onStartTimer: (Int) -> Unit,
+    onCancelTimer: () -> Unit,
+) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -116,7 +148,7 @@ fun StoryPlayerScreen(
                             modifier = Modifier.padding(top = 4.dp)
                         )
                     }
-                    OutlinedButton(onClick = viewModel::cancelNarration, modifier = Modifier.padding(top = 12.dp)) {
+                    OutlinedButton(onClick = onCancelNarration, modifier = Modifier.padding(top = 12.dp)) {
                         Text(stringResource(R.string.action_cancel))
                     }
                 }
@@ -130,7 +162,7 @@ fun StoryPlayerScreen(
                     )
                     // Every failure but a missing story can be tried again; before this the screen was a dead end.
                     if (failure != NarrationFailure.NOT_FOUND) {
-                        OutlinedButton(onClick = { viewModel.playStory(storyId) }, modifier = Modifier.padding(top = 12.dp)) {
+                        OutlinedButton(onClick = onRetry, modifier = Modifier.padding(top = 12.dp)) {
                             Text(stringResource(R.string.action_try_again))
                         }
                     }
@@ -142,7 +174,7 @@ fun StoryPlayerScreen(
                         } else 0f,
                         onValueChange = { fraction ->
                             if (playbackState.durationMs > 0) {
-                                viewModel.seekTo((fraction * playbackState.durationMs).toLong())
+                                onSeek((fraction * playbackState.durationMs).toLong())
                             }
                         },
                         modifier = Modifier
@@ -151,7 +183,7 @@ fun StoryPlayerScreen(
                     )
 
                     FilledIconButton(
-                        onClick = { viewModel.togglePlayPause() },
+                        onClick = onTogglePlayPause,
                         modifier = Modifier
                             .padding(top = 8.dp)
                             .size(72.dp)
@@ -175,12 +207,12 @@ fun StoryPlayerScreen(
                         listOf(15, 30, 45).forEach { m ->
                             FilterChip(
                                 selected = timer.active && timer.totalMs == m * 60_000L,
-                                onClick = { viewModel.startTimer(m) },
+                                onClick = { onStartTimer(m) },
                                 label = { Text(stringResource(R.string.timer_minutes, m)) }
                             )
                         }
                         if (timer.active) {
-                            OutlinedButton(onClick = viewModel::cancelTimer) { Text(stringResource(R.string.timer_off)) }
+                            OutlinedButton(onClick = onCancelTimer) { Text(stringResource(R.string.timer_off)) }
                         }
                     }
                 }

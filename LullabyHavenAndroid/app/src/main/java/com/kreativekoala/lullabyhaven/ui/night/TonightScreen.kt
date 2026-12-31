@@ -39,6 +39,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import com.kreativekoala.lullabyhaven.audio.MixerState
+import com.kreativekoala.lullabyhaven.audio.SleepTimerState
 
 private val TIMER_CHOICES = listOf(15, 30, 45, 60, 90)
 private const val SUPPORT_EMAIL = "support@kreativekoala.llc"
@@ -78,6 +80,45 @@ fun TonightScreen(
         onDispose { if (idle) com.kreativekoala.update.InAppUpdate.onHomeLeft() }
     }
 
+    val feedbackContext = LocalContext.current
+    TonightContent(
+        mix = mix,
+        timer = timer,
+        onStartTimer = viewModel::startTimer,
+        onCancelTimer = viewModel::cancelTimer,
+        onTogglePlayback = viewModel::togglePlayback,
+        onOpenSounds = onOpenSounds,
+        onOpenStories = onOpenStories,
+        onSendFeedback = {
+            // "Send feedback": one quick question (feedback/ExitFeedback.kt, exit_settings form).
+            // The question can be held back (answered, "don't ask again", quiet period): then offer email, and if
+            // there is no email app either, show the address.
+            if (!com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onSettingsFeedback(feedbackContext)) {
+                val mail = android.content.Intent(android.content.Intent.ACTION_SENDTO, android.net.Uri.parse("mailto:$SUPPORT_EMAIL"))
+                if (!com.kreativekoala.lullabyhaven.ui.TapFeedback.tryStart(feedbackContext, mail)) {
+                    com.kreativekoala.lullabyhaven.ui.TapFeedback.show(feedbackContext, R.string.feedback_no_email, SUPPORT_EMAIL)
+                }
+            }
+        },
+        bedtimeOffer = { if (idle) com.kreativekoala.lullabyhaven.bedtime.BedtimeOfferCard(bedtime, it) },
+        bedtimeSettings = { com.kreativekoala.lullabyhaven.bedtime.BedtimeSettingsCard(bedtime) },
+    )
+}
+
+/** Tonight without its view model, so it can be previewed and screenshot-tested. */
+@Composable
+fun TonightContent(
+    mix: MixerState,
+    timer: SleepTimerState,
+    onStartTimer: (Int) -> Unit,
+    onCancelTimer: () -> Unit,
+    onTogglePlayback: () -> Unit,
+    onOpenSounds: () -> Unit,
+    onOpenStories: () -> Unit,
+    onSendFeedback: () -> Unit,
+    bedtimeOffer: @Composable (Modifier) -> Unit = {},
+    bedtimeSettings: @Composable () -> Unit = {},
+) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -96,7 +137,7 @@ fun TonightScreen(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.fillMaxWidth()
         )
-        if (idle) com.kreativekoala.lullabyhaven.bedtime.BedtimeOfferCard(bedtime, Modifier.padding(top = 16.dp))
+        bedtimeOffer(Modifier.padding(top = 16.dp))
         Spacer(Modifier.height(24.dp))
 
         TimerDial(timer.active, timer.fraction, timer.remainingMs)
@@ -109,13 +150,13 @@ fun TonightScreen(
             TIMER_CHOICES.forEach { m ->
                 FilterChip(
                     selected = timer.active && timer.totalMs == m * 60_000L,
-                    onClick = { viewModel.startTimer(m) },
+                    onClick = { onStartTimer(m) },
                     label = { Text(stringResource(R.string.timer_minutes, m)) }
                 )
             }
         }
         if (timer.active) {
-            OutlinedButton(onClick = viewModel::cancelTimer, modifier = Modifier.padding(top = 8.dp)) {
+            OutlinedButton(onClick = onCancelTimer, modifier = Modifier.padding(top = 8.dp)) {
                 Text(stringResource(R.string.timer_cancel))
             }
         }
@@ -136,7 +177,7 @@ fun TonightScreen(
                 if (mix.activeKinds.isEmpty()) {
                     Button(onClick = onOpenSounds) { Text(stringResource(R.string.sounds_choose)) }
                 } else {
-                    Button(onClick = viewModel::togglePlayback) {
+                    Button(onClick = onTogglePlayback) {
                         Icon(
                             if (mix.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
                             contentDescription = null
@@ -163,22 +204,9 @@ fun TonightScreen(
             }
         }
         Spacer(Modifier.height(12.dp))
-        com.kreativekoala.lullabyhaven.bedtime.BedtimeSettingsCard(bedtime)
+        bedtimeSettings()
         Spacer(Modifier.height(24.dp))
-        // "Send feedback": one quick question (feedback/ExitFeedback.kt, exit_settings form).
-        val feedbackContext = LocalContext.current
-        androidx.compose.material3.TextButton(
-            onClick = {
-                // The question can be held back (answered, "don't ask again", quiet period): then offer email, and if
-                // there is no email app either, show the address.
-                if (!com.kreativekoala.lullabyhaven.feedback.ExitFeedback.onSettingsFeedback(feedbackContext)) {
-                    val mail = android.content.Intent(android.content.Intent.ACTION_SENDTO, android.net.Uri.parse("mailto:$SUPPORT_EMAIL"))
-                    if (!com.kreativekoala.lullabyhaven.ui.TapFeedback.tryStart(feedbackContext, mail)) {
-                        com.kreativekoala.lullabyhaven.ui.TapFeedback.show(feedbackContext, R.string.feedback_no_email, SUPPORT_EMAIL)
-                    }
-                }
-            }
-        ) { Text(stringResource(R.string.feedback_send)) }
+        androidx.compose.material3.TextButton(onClick = onSendFeedback) { Text(stringResource(R.string.feedback_send)) }
         Text(
             stringResource(R.string.app_version_line, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_NAME, com.kreativekoala.lullabyhaven.BuildConfig.VERSION_CODE),
             style = MaterialTheme.typography.labelSmall,

@@ -39,7 +39,22 @@ import com.kreativekoala.lullabyhaven.ui.night.NightViewModel
 fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
     val mix by viewModel.mix.collectAsState()
     com.kreativekoala.lullabyhaven.ui.ShowNotices(viewModel.notices)
+    SoundsContent(
+        mix = mix,
+        onTogglePlayback = viewModel::togglePlayback,
+        onToggleSound = viewModel::toggleSound,
+        onLevel = viewModel::setLevel,
+    )
+}
 
+/** The sounds mixer without its view model, so it can be previewed and screenshot-tested. */
+@Composable
+fun SoundsContent(
+    mix: com.kreativekoala.lullabyhaven.audio.MixerState,
+    onTogglePlayback: () -> Unit,
+    onToggleSound: (SoundKind) -> Unit,
+    onLevel: (SoundKind, Float) -> Unit,
+) {
     Column(Modifier.fillMaxSize()) {
         Row(
             Modifier
@@ -57,7 +72,7 @@ fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
                 )
             }
             if (mix.activeKinds.isNotEmpty()) {
-                FilledIconButton(onClick = viewModel::togglePlayback) {
+                FilledIconButton(onClick = onTogglePlayback) {
                     Icon(
                         if (mix.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
                         contentDescription = stringResource(if (mix.isPlaying) R.string.sounds_pause_cd else R.string.sounds_play_cd)
@@ -75,8 +90,8 @@ fun SoundsScreen(viewModel: NightViewModel = hiltViewModel()) {
                 SoundCard(
                     kind = kind,
                     level = level,
-                    onToggle = { viewModel.toggleSound(kind) },
-                    onLevel = { viewModel.setLevel(kind, it) }
+                    onToggle = { onToggleSound(kind) },
+                    onLevel = { onLevel(kind, it) }
                 )
             }
         }

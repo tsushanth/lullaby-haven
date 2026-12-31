@@ -81,6 +81,11 @@ android {
         buildConfig = true
     }
 
+    testOptions {
+        // Screenshot tests (ui/ScreenshotTest.kt) render the screens on the JVM with Robolectric and need R.string.*
+        unitTests.isIncludeAndroidResources = true
+    }
+
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
@@ -163,6 +168,10 @@ dependencies {
 
     // Testing
     testImplementation("junit:junit:4.13.2")
+    // Screenshot tests on the JVM (no phone): Robolectric native graphics + Compose test rule
+    testImplementation("org.robolectric:robolectric:4.15.1")
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation("androidx.compose.ui:ui-test-junit4")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
     androidTestImplementation(platform(libs.androidx.compose.bom))
