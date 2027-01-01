@@ -32,6 +32,10 @@ object EnjoyPrompt {
     fun init(app: Application, gate: () -> Boolean) {
         this.gate = gate
         Enjoy.init(app, config(app.getString(R.string.app_name)))
+        // What the person just did (story load / play, sleep timer, voice sample: outcome, short code, wait) rides on every
+        // Yes / No, so a No without reasons still says what happened (feedback/Trail.kt). Ids, codes and timings only.
+        com.kreativekoala.enjoy.SessionTrail.init(app)
+        Enjoy.setContextProvider { com.kreativekoala.enjoy.SessionTrail.snapshot() }
         // The one Enjoy event listener is set in feedback.RatingCounters.init (device log "EnjoyEvents" + id-free counters).
         // Enjoy keeps only the last listener, so none is set here.
     }

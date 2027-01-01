@@ -92,6 +92,7 @@ class SleepTimer @Inject constructor(
                 com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("timer_finished")
                 com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                 com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "timer_finished")
+                com.kreativekoala.lullabyhaven.feedback.Trail.ok(com.kreativekoala.lullabyhaven.feedback.Trail.SLEEP_TIMER, total)
                 recordForBedtime(total)
             }
             mixer.stop()
