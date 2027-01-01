@@ -76,6 +76,12 @@ android {
         jvmTarget = "17"
     }
 
+    // lifecycle 2.9 (pulled in by navigation-compose 2.9.8) ships a NullSafeMutableLiveData detector that crashes AGP 8.7's
+    // lint (IncompatibleClassChangeError on KaCallableMemberCall). The app has no MutableLiveData, so the check finds nothing.
+    lint {
+        disable += "NullSafeMutableLiveData"
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
