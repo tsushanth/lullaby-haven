@@ -85,6 +85,7 @@ fun VoiceRecordingScreen(
                         com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(
                             com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.voiceRecording(file?.length(), System.currentTimeMillis() - startedAt)
                         )
+                        com.kreativekoala.lullabyhaven.feedback.Trail.voice(file?.length(), System.currentTimeMillis() - startedAt)
                         if (file != null) onRecorded(file)
                     } else {
                         try {
@@ -95,6 +96,7 @@ fun VoiceRecordingScreen(
                             // The microphone could not start (busy or unavailable): count it instead of crashing.
                             recorder.cancel()
                             com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.VOICE_RECORD_FAIL)
+                            com.kreativekoala.lullabyhaven.feedback.Trail.failed(com.kreativekoala.lullabyhaven.feedback.Trail.VOICE_RECORD, 0, "mic_start")
                         }
                     }
                 }) {

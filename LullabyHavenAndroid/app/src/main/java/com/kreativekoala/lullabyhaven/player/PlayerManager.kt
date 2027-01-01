@@ -86,12 +86,16 @@ class PlayerManager @Inject constructor(
                     com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_finished")
                     com.kreativekoala.lullabyhaven.rating.NightSuccess.record(context)
                     com.kreativekoala.lullabyhaven.EnjoyPrompt.recordSuccess(context, "story_finished")
+                    com.kreativekoala.lullabyhaven.feedback.Trail.ok(com.kreativekoala.lullabyhaven.feedback.Trail.STORY_PLAY, player.duration.coerceAtLeast(0L))
                 }
             }
 
             override fun onPlayerError(error: androidx.media3.common.PlaybackException) {
                 // Forget the item so the next play() prepares it again, and tell the screen.
                 com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track("story_play_error")
+                com.kreativekoala.lullabyhaven.feedback.Trail.failed(
+                    com.kreativekoala.lullabyhaven.feedback.Trail.STORY_PLAY, player.currentPosition.coerceAtLeast(0L), "playback_${error.errorCode}"
+                )
                 val id = _state.value.currentStoryId
                 _state.value = _state.value.copy(isPlaying = false, currentStoryId = null, failedStoryId = id)
             }

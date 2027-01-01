@@ -1,5 +1,6 @@
 package com.kreativekoala.lullabyhaven.ui.stories
 
+import com.kreativekoala.lullabyhaven.feedback.Trail
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.kreativekoala.lullabyhaven.audio.SleepTimer
@@ -99,6 +100,7 @@ class StoryPlayerViewModel @Inject constructor(
         shownStoryId = storyId
         val story = storyRepository.story(storyId) ?: run {
             com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.STORY_LOAD_FAILED)
+            Trail.failed(Trail.STORY_LOAD, 0, Trail.code(NarrationFailure.NOT_FOUND))
             _narrationState.value = NarrationUiState(NarrationStatus.FAILED, "Story not found", NarrationFailure.NOT_FOUND)
             return
         }
@@ -107,8 +109,10 @@ class StoryPlayerViewModel @Inject constructor(
 
         narrationJob?.cancel() // a second tap restarts, never runs two downloads
         narrationJob = viewModelScope.launch {
+            val startedAt = android.os.SystemClock.elapsedRealtime()
             narrationRepository.narrationFor(storyId, story.body)
                 .onSuccess { file ->
+                    Trail.ok(Trail.STORY_LOAD, android.os.SystemClock.elapsedRealtime() - startedAt)
                     _narrationState.value = NarrationUiState(NarrationStatus.READY)
                     playerManager.play(storyId, file.toURI().toString(), story.title)
                 }
@@ -116,6 +120,7 @@ class StoryPlayerViewModel @Inject constructor(
                     // Failure counts: narration did not load (network, quota, backend down). No error text is sent.
                     com.kreativekoala.lullabyhaven.feedback.FeatureEvents.track(com.kreativekoala.lullabyhaven.feedback.FeatureOutcomes.STORY_LOAD_FAILED)
                     RatingKit.reportError()
+                    Trail.failed(Trail.STORY_LOAD, android.os.SystemClock.elapsedRealtime() - startedAt, Trail.code(narrationFailureOf(e)))
                     _narrationState.value = NarrationUiState(
                         NarrationStatus.FAILED,
                         e.message ?: "Narration is unavailable right now",
